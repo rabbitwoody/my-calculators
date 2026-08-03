@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Проверка числа на простоту онлайн — множители</title>
+  <meta name="description" content="Проверьте, является ли число простым, онлайн. Разложение на простые множители, список всех делителей и ближайшее простое число. Бесплатно и мгновенно.">
+  <link rel="canonical" href="https://calc-space.online/ru/math/prime/">
+  <link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/math/prime/">
+  <link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/math/prime/">
+  <link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/math/prime/">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Проверка числа на простоту онлайн — разложение на множители">
+  <meta property="og:description" content="Проверьте, является ли число простым. Разложение на простые множители и список делителей онлайн. Бесплатно.">
+  <meta property="og:url" content="https://calc-space.online/ru/math/prime/">
+  <meta property="og:site_name" content="CalcSpace">
+  <meta property="og:locale" content="ru_UA">
+  <meta property="og:image" content="https://calc-space.online/assets/img/og/ru-math-prime.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Проверка числа на простоту онлайн">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Проверка числа на простоту онлайн | CalcSpace">
+  <meta name="twitter:description" content="Проверьте число на простоту и разложите на множители онлайн и бесплатно.">
+  <meta name="twitter:image" content="https://calc-space.online/assets/img/og/ru-math-prime.png">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","name":"Проверка числа на простоту онлайн","url":"https://calc-space.online/ru/math/prime/","description":"Онлайн калькулятор для проверки числа на простоту, разложения на простые множители и поиска всех делителей.","applicationCategory":"UtilitiesApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript","inLanguage":"ru","isAccessibleForFree":true,"featureList":["Проверка числа на простоту","Разложение на простые множители","Список всех делителей","Поиск следующего простого числа"],"offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Что такое простое число?","acceptedAnswer":{"@type":"Answer","text":"Простое число — натуральное число больше 1, которое делится без остатка только на 1 и на само себя. Например: 2, 3, 5, 7, 11, 13. Число 1 не является ни простым, ни составным по определению."}},{"@type":"Question","name":"Как проверить число на простоту вручную?","acceptedAnswer":{"@type":"Answer","text":"Проверьте деление числа на все простые числа от 2 до квадратного корня из него. Если ни одно не делит число без остатка — оно простое. Например, для проверки 97 достаточно проверить делители до 9 (√97 ≈ 9,8)."}},{"@type":"Question","name":"Что такое разложение на простые множители?","acceptedAnswer":{"@type":"Answer","text":"Это представление числа в виде произведения простых чисел. Например: 60 = 2² × 3 × 5. Каждое составное число имеет единственное разложение на простые множители (основная теорема арифметики)."}},{"@type":"Question","name":"Является ли 1 простым числом?","acceptedAnswer":{"@type":"Answer","text":"Нет. По определению простое число имеет ровно два делителя: 1 и само себя. Число 1 имеет только один делитель, поэтому оно не является ни простым, ни составным."}}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Главная","item":"https://calc-space.online/ru/"},
+    {"@type":"ListItem","position":2,"name":"Математика","item":"https://calc-space.online/ru/math/"},
+    {"@type":"ListItem","position":3,"name":"Проверка на простоту"}
+  ]}
+  </script>
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header-inner">
+    <a href="/ru/" class="logo">Calc<span>Space</span></a>
+    <nav class="nav" id="mainNav">
+      <div class="nav-item">
+        <div class="nav-link"><span class="dot" style="background:#1a6eb5"></span>Финансы</div>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/finance/mortgage/">🏠 Ипотека</a>
+          <a href="/ru/finance/credit/">💳 Кредит</a>
+          <a href="/ru/finance/vat/">🧾 НДС</a>
+          <a href="/ru/finance/salary/">💵 Зарплата</a>
+          <a href="/ru/finance/deposit/">🏦 Депозит</a>
+          <a href="/ru/finance/">→</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <div class="nav-link"><span class="dot" style="background:#c0392b"></span>Здоровье</div>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/health/bmi/">⚖️ ИМТ</a>
+          <a href="/ru/health/calories/">🥗 Калории</a>
+          <a href="/ru/health/">→</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <div class="nav-link"><span class="dot" style="background:#d35400"></span>Строительство</div>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/construction/tiles/">🏗️ Плитка</a>
+          <a href="/ru/construction/floor/">🪵 Ламинат</a>
+          <a href="/ru/construction/area/">📐 Площадь</a>
+          <a href="/ru/construction/">→</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <div class="nav-link"><span class="dot" style="background:#6c3483"></span>Математика</div>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/math/percentage/">📊 Проценты</a>
+          <a href="/ru/math/fractions/">➗ Дроби</a>
+          <a href="/ru/math/power/">⚡ Степени</a>
+          <a href="/ru/math/prime/">🔢 Простые числа</a>
+          <a href="/ru/math/">→</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <div class="nav-link"><span class="dot" style="background:#0e7f6a"></span>Конвертеры</div>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/converter/length/">📏 Длина</a>
+          <a href="/ru/converter/area/">📐 Площадь</a>
+          <a href="/ru/converter/">→</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <div class="nav-link"><span class="dot" style="background:#7d6608"></span>Другие</div>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/other/discount/">🏷️ Скидка</a>
+          <a href="/ru/other/fuel/">⛽ Топливо</a>
+          <a href="/ru/other/gpa/">🎓 Средний балл</a>
+          <a href="/ru/other/tip/">🍽️ Чаевые</a>
+          <a href="/ru/other/">→</a>
+        </div></div>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switcher">
+        <div class="lang-current"><span class="lang-flag">🇷🇺</span>РУС<span class="arrow">▼</span></div>
+        <div class="lang-dropdown"><div class="lang-dropdown-inner">
+          <a class="lang-btn" href="/uk/math/prime/"><span class="lang-flag">🇺🇦</span> Українська</a>
+          <a class="lang-btn active" href="/ru/math/prime/"><span class="lang-flag">🇷🇺</span> Русский <span class="lang-check">✓</span></a>
+        </div></div>
+      </div>
+      <div class="burger" id="burger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+    </div>
+  </div>
+</header>
+<div class="breadcrumb-bar">
+  <nav class="breadcrumb">
+    <a href="/ru/">Главная</a><span class="sep">›</span>
+    <a href="/ru/math/">Математика</a><span class="sep">›</span>
+    <span>Проверка на простоту</span>
+  </nav>
+</div>
+<div style="background:linear-gradient(135deg,var(--math-light),#fff);border-bottom:2px solid var(--math-primary);padding:36px 24px 28px;">
+  <div style="max-width:1200px;margin:0 auto;">
+    <div style="font-size:44px;margin-bottom:10px;">🔢</div>
+    <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--math-primary);margin-bottom:8px;">Проверка числа на простоту онлайн</h1>
+    <p style="font-size:16px;color:var(--text-mid);max-width:580px;">Узнайте, является ли число простым, и получите разложение на множители</p>
+  </div>
+</div>
+<main class="main">
+  <div class="calc-layout">
+    <div class="calc-card"><h2>Параметры</h2>
+      <div class="form-group"><label>Число</label><input type="number" id="pnNum" value="97" min="2" max="9999999999" step="1"></div>
+      <button class="calc-btn" style="background:linear-gradient(135deg,var(--math-primary),var(--math-accent))" onclick="calcPrime()">Проверить число</button></div>
+    <div class="result-card"><h2>Результат</h2>
+      <div class="result-main" id="pnResult" style="display:none;background:var(--math-light);color:var(--math-primary)">
+        <div class="result-label" id="pnLabel">Число</div>
+        <div class="result-value" id="pnValue">—</div>
+      </div>
+      <div class="result-row"><span>Разложение на множители</span><span id="pnFactors">—</span></div>
+      <div class="result-row"><span>Количество делителей</span><span id="pnDivCount">—</span></div>
+      <div class="result-row"><span>Все делители</span><span id="pnDivList" style="text-align:right;max-width:60%;font-size:13px">—</span></div>
+      <div class="result-row"><span>Следующее простое число</span><span id="pnNext" style="color:var(--math-primary);font-weight:700">—</span></div></div>
+  </div>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Частые вопросы</h2>
+    <div class="faq-item">
+      <div class="faq-question">Что такое простое число?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Простое число — натуральное число больше 1, которое делится без остатка только на 1 и на само себя. Например: 2, 3, 5, 7, 11, 13. Число 1 не является ни простым, ни составным по определению.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Как проверить число на простоту вручную?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Проверьте деление числа на все простые числа от 2 до квадратного корня из него. Если ни одно не делит число без остатка — оно простое. Например, для проверки 97 достаточно проверить делители до 9 (√97 ≈ 9,8).</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Что такое разложение на простые множители?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Это представление числа в виде произведения простых чисел. Например: 60 = 2² × 3 × 5. Каждое составное число имеет единственное разложение на простые множители (основная теорема арифметики).</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Является ли 1 простым числом?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Нет. По определению простое число имеет ровно два делителя: 1 и само себя. Число 1 имеет только один делитель, поэтому оно не является ни простым, ни составным.</div>
+    </div>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;"><h2>Первые 30 простых чисел</h2><p>2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97, 101, 103, 107, 109, 113…</p><p>Простых чисел существует бесконечно много (это доказано ещё Евклидом более 2000 лет назад). Самое большое известное на сегодня простое число содержит десятки миллионов цифр и находится с помощью распределённых вычислений.</p></section>
+  <h2 class="section-title">Похожие калькуляторы</h2>
+  <div class="related-grid" style="margin-bottom:48px;">    <a href="/ru/math/percentage/" class="related-card">
+      <div class="related-icon">📊</div>
+      <div class="related-name">Проценты</div>
+    </a>
+    <a href="/ru/math/fractions/" class="related-card">
+      <div class="related-icon">➗</div>
+      <div class="related-name">Дроби</div>
+    </a>
+    <a href="/ru/math/power/" class="related-card">
+      <div class="related-icon">⚡</div>
+      <div class="related-name">Степени</div>
+    </a>
+    <a href="/ru/math/average/" class="related-card">
+      <div class="related-icon">📉</div>
+      <div class="related-name">Среднее</div>
+    </a></div>
+</main>
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="logo">Calc<span>Space</span></div>
+        <p>Бесплатные онлайн калькуляторы.</p>
+      </div>
+      <div class="footer-col"><h4>Математика</h4>
+        <a href="/ru/math/percentage/">Проценты</a>
+        <a href="/ru/math/fractions/">Дроби</a>
+        <a href="/ru/math/prime/">Простые числа</a>
+        <a href="/ru/math/">Все →</a>
+      </div>
+      <div class="footer-col"><h4>Другие</h4>
+        <a href="/ru/other/gpa/">Средний балл</a>
+        <a href="/ru/other/discount/">Скидка</a>
+        <a href="/ru/other/">Все →</a>
+      </div>
+      <div class="footer-col"><h4>Информация</h4>
+        <a href="/ru/about/">О нас</a>
+        <a href="/ru/privacy/">Конфиденциальность</a>
+        <a href="/sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CalcSpace.</span>
+      <div class="footer-langs"><a href="/uk/">🇺🇦 Українська</a><a href="/ru/">🇷🇺 Русский</a></div>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/main.js"></script>
+<script>
+function isPrimeNum(n){
+  if(n<2) return false;
+  if(n%2===0) return n===2;
+  for(var i=3;i*i<=n;i+=2){ if(n%i===0) return false; }
+  return true;
+}
+function factorize(n){
+  var f=[]; var d=2;
+  while(d*d<=n){
+    var count=0;
+    while(n%d===0){ n/=d; count++; }
+    if(count>0) f.push([d,count]);
+    d++;
+  }
+  if(n>1) f.push([n,1]);
+  return f;
+}
+function divisorsFromFactors(f){
+  var divs=[1];
+  f.forEach(function(pair){
+    var p=pair[0], e=pair[1];
+    var newDivs=[];
+    var pk=1;
+    for(var i=0;i<=e;i++){
+      divs.forEach(function(d){ newDivs.push(d*pk); });
+      pk*=p;
+    }
+    divs=newDivs;
+  });
+  return divs.sort(function(a,b){return a-b;});
+}
+function nextPrime(n){
+  var c=n+1;
+  while(!isPrimeNum(c)) c++;
+  return c;
+}
+function calcPrime(){
+  var n=parseInt(document.getElementById('pnNum').value,10);
+  if(!n||n<2) return;
+  var prime=isPrimeNum(n);
+  var factors=factorize(n);
+  var factorStr=factors.map(function(p){return p[1]>1?p[0]+'^'+p[1]:''+p[0];}).join(' × ');
+  var divs=divisorsFromFactors(factors);
+  document.getElementById('pnResult').style.display='block';
+  document.getElementById('pnResult').style.background=prime?'var(--math-light)':'#fdecea';
+  document.getElementById('pnLabel').textContent=n;
+  document.getElementById('pnValue').textContent=prime?'Простое число ✓':'Составное число';
+  document.getElementById('pnFactors').textContent=prime?(n+' (простое)'):factorStr;
+  document.getElementById('pnDivCount').textContent=divs.length+' шт';
+  document.getElementById('pnDivList').textContent=divs.length<=20?divs.join(', '):(divs.slice(0,20).join(', ')+'…');
+  document.getElementById('pnNext').textContent=nextPrime(n);
+}</script>
+</body>
+</html>

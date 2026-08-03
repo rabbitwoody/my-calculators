@@ -588,6 +588,24 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://calc-space.online/uk/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/privacy/"/>
+    <lastmod>2026-08-03</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://calc-space.online/ru/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/privacy/"/>
+    <lastmod>2026-08-03</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
     <loc>https://calc-space.online/ru/about/</loc>
     <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/about/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/about/"/>
@@ -739,6 +757,132 @@
     <lastmod>2026-04-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://calc-space.online/uk/construction/floor/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/construction/floor/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/construction/floor/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/construction/floor/"/>
+    <lastmod>2026-08-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://calc-space.online/ru/construction/floor/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/construction/floor/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/construction/floor/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/construction/floor/"/>
+    <lastmod>2026-08-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://calc-space.online/uk/converter/area/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/converter/area/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/converter/area/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/converter/area/"/>
+    <lastmod>2026-08-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://calc-space.online/ru/converter/area/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/converter/area/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/converter/area/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/converter/area/"/>
+    <lastmod>2026-08-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://calc-space.online/uk/converter/speed/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/converter/speed/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/converter/speed/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/converter/speed/"/>
+    <lastmod>2026-08-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://calc-space.online/ru/converter/speed/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/converter/speed/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/converter/speed/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/converter/speed/"/>
+    <lastmod>2026-08-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://calc-space.online/uk/converter/time/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/converter/time/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/converter/time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/converter/time/"/>
+    <lastmod>2026-08-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://calc-space.online/ru/converter/time/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/converter/time/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/converter/time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/converter/time/"/>
+    <lastmod>2026-08-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://calc-space.online/uk/math/prime/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/math/prime/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/math/prime/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/math/prime/"/>
+    <lastmod>2026-08-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://calc-space.online/ru/math/prime/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/math/prime/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/math/prime/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/math/prime/"/>
+    <lastmod>2026-08-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://calc-space.online/uk/other/tip/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/other/tip/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/other/tip/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/other/tip/"/>
+    <lastmod>2026-08-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://calc-space.online/ru/other/tip/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/other/tip/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/other/tip/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/other/tip/"/>
+    <lastmod>2026-08-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://calc-space.online/uk/other/gpa/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/other/gpa/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/other/gpa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/other/gpa/"/>
+    <lastmod>2026-08-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://calc-space.online/ru/other/gpa/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/other/gpa/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/other/gpa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/other/gpa/"/>
+    <lastmod>2026-08-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
 
 </urlset>
