@@ -884,5 +884,23 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://calc-space.online/uk/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/contact/"/>
+    <lastmod>2026-08-03</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://calc-space.online/ru/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/contact/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/contact/"/>
+    <lastmod>2026-08-03</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
 
 </urlset>
