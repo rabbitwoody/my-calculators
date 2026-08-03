@@ -579,22 +579,22 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://calc-space.online/uk/converter/currency/</loc>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/converter/currency/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/converter/currency/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/converter/currency/"/>
+    <loc>https://calc-space.online/uk/about/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/about/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/about/"/>
     <lastmod>2026-04-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://calc-space.online/ru/converter/currency/</loc>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/converter/currency/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/converter/currency/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/converter/currency/"/>
+    <loc>https://calc-space.online/ru/about/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/about/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/about/"/>
     <lastmod>2026-04-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
   <url>
     <loc>https://calc-space.online/uk/converter/temperature/</loc>
