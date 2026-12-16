@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Калькулятор часу онлайн — додати, відняти, різниця</title>
+  <meta name="description" content="Калькулятор часу онлайн: різниця між двома моментами (зокрема через північ), додавання й віднімання годин і хвилин, переведення десяткових годин у год:хв.">
+  <link rel="canonical" href="https://calc-space.online/uk/other/time/">
+  <link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/other/time/">
+  <link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/other/time/">
+  <link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/other/time/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Калькулятор часу">
+  <meta property="og:description" content="Калькулятор часу онлайн: різниця між двома моментами (зокрема через північ), додавання й віднімання годин і хвилин, переведення десяткових годин у год:хв.">
+  <meta property="og:url" content="https://calc-space.online/uk/other/time/">
+  <meta property="og:site_name" content="CalcSpace">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://calc-space.online/assets/img/og/uk-other-time.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Калькулятор часу">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","dateModified":"2026-12-16","publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},"name":"Калькулятор часу","url":"https://calc-space.online/uk/other/time/","description":"Калькулятор часу онлайн: різниця між двома моментами (зокрема через північ), додавання й віднімання годин і хвилин, переведення десяткових годин у год:хв.","applicationCategory":"UtilitiesApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript","inLanguage":"uk","isAccessibleForFree":true,"featureList":["Різниця між двома моментами","Нічні зміни через північ","Додавання і віднімання часу","Десяткові години ↔ год:хв"],"offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Як порахувати, скільки годин я відпрацював?","acceptedAnswer":{"@type":"Answer","text":"Оберіть режим «Різниця між двома моментами», вкажіть час початку і кінця роботи та тривалість перерви. Наприклад, з 09:00 до 18:00 з обідом 60 хвилин — 8 годин. Якщо зміна закінчується після півночі, калькулятор врахує перехід на наступний день."}},{"@type":"Question","name":"Як перевести десяткові години в години та хвилини?","acceptedAnswer":{"@type":"Answer","text":"Ціла частина — це години, а дробову частину помножте на 60. Наприклад, 7,75 години = 7 годин і 0,75 × 60 = 45 хвилин. Навпаки: 7 год 45 хв = 7 + 45 / 60 = 7,75 години."}},{"@type":"Question","name":"Навіщо десяткові години?","acceptedAnswer":{"@type":"Answer","text":"У табелях обліку робочого часу, рахунках фрилансерів і погодинній оплаті час зручно множити на ставку саме в десятковому вигляді: 7,75 год × 200 ₴ = 1 550 ₴."}},{"@type":"Question","name":"Як додати час до певної години?","acceptedAnswer":{"@type":"Answer","text":"У режимі «Додати або відняти час» вкажіть початковий час і скільки годин та хвилин додати чи відняти. Якщо результат переходить через північ, калькулятор покаже, що це вже наступний або попередній день."}}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Головна","item":"https://calc-space.online/uk/"},{"@type":"ListItem","position":2,"name":"Інші","item":"https://calc-space.online/uk/other/"},{"@type":"ListItem","position":3,"name":"Калькулятор часу"}]}
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1a6eb5">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header-inner">
+    <a href="/uk/" class="logo" aria-label="Головна CalcSpace">Calc<span>Space</span></a>
+    <nav class="nav" id="mainNav">
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/finance/"><span class="dot" style="background:#1a6eb5"></span>Фінанси</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/finance/mortgage/">🏠 Іпотека</a>
+          <a href="/uk/finance/credit/">💳 Кредит</a>
+          <a href="/uk/finance/deposit/">🏦 Депозит</a>
+          <a href="/uk/finance/salary/">💵 Зарплата</a>
+          <a href="/uk/finance/vat/">🧾 ПДВ</a>
+          <a href="/uk/finance/fop/">🧑‍💼 Податки ФОП</a>
+          <a href="/uk/finance/customs/">🚗 Розмитнення авто</a>
+          <a href="/uk/finance/" class="dropdown-all">Усі фінансові →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/health/"><span class="dot" style="background:#c0392b"></span>Здоров'я</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/health/bmi/">⚖️ ІМТ</a>
+          <a href="/uk/health/calories/">🥗 Калорії</a>
+          <a href="/uk/health/weight/">📏 Ідеальна вага</a>
+          <a href="/uk/health/body-fat/">💪 Відсоток жиру</a>
+          <a href="/uk/health/pregnancy/">🤰 Вагітність</a>
+          <a href="/uk/health/ovulation/">🌸 Овуляція</a>
+          <a href="/uk/health/" class="dropdown-all">Усі медичні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/construction/"><span class="dot" style="background:#d35400"></span>Будівництво</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/construction/tiles/">🏗️ Плитка</a>
+          <a href="/uk/construction/concrete/">🧱 Бетон</a>
+          <a href="/uk/construction/floor/">📐 Ламінат</a>
+          <a href="/uk/construction/wallpaper/">🖼️ Шпалери</a>
+          <a href="/uk/construction/plaster/">🪣 Штукатурка</a>
+          <a href="/uk/construction/drywall/">🧰 Гіпсокартон</a>
+          <a href="/uk/construction/" class="dropdown-all">Усі будівельні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/math/"><span class="dot" style="background:#6c3483"></span>Математика</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/math/percentage/">📊 Відсотки</a>
+          <a href="/uk/math/fractions/">➗ Дроби</a>
+          <a href="/uk/math/proportion/">⚖️ Пропорції</a>
+          <a href="/uk/math/quadratic/">🧮 Квадратні рівняння</a>
+          <a href="/uk/math/power/">⚡ Степені та корені</a>
+          <a href="/uk/math/" class="dropdown-all">Усі математичні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/converter/"><span class="dot" style="background:#0e7f6a"></span>Конвертери</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/converter/currency/">💱 Валюта (курс НБУ)</a>
+          <a href="/uk/converter/length/">📏 Довжина</a>
+          <a href="/uk/converter/weight/">⚖️ Вага</a>
+          <a href="/uk/converter/temperature/">🌡️ Температура</a>
+          <a href="/uk/converter/area/">📐 Площа</a>
+          <a href="/uk/converter/number-system/">💻 Системи числення</a>
+          <a href="/uk/converter/" class="dropdown-all">Усі конвертери →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/other/" aria-current="true"><span class="dot" style="background:#7d6608"></span>Інші</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/other/fuel/">⛽ Витрата палива</a>
+          <a href="/uk/other/electricity/">⚡ Електроенергія</a>
+          <a href="/uk/other/date/">📅 Дати</a>
+          <a href="/uk/other/workdays/">🗓️ Робочі дні</a>
+          <a href="/uk/other/time/">⏱️ Калькулятор часу</a>
+          <a href="/uk/other/discount/">🏷️ Знижка</a>
+          <a href="/uk/other/" class="dropdown-all">Усі інші →</a>
+        </div></div>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switcher">
+        <button type="button" class="lang-current" aria-haspopup="true" aria-expanded="false" aria-label="Мова"><span class="lang-flag">🇺🇦</span>УКР<span class="arrow">▼</span></button>
+        <div class="lang-dropdown"><div class="lang-dropdown-inner">
+          <a class="lang-btn active" href="/uk/other/time/" hreflang="uk" lang="uk"><span class="lang-flag">🇺🇦</span> Українська <span class="lang-check">✓</span></a>
+          <a class="lang-btn" href="/ru/other/time/" hreflang="ru" lang="ru"><span class="lang-flag">🇷🇺</span> Русский</a>
+        </div></div>
+      </div>
+      <button type="button" class="burger" id="burger" aria-label="Меню" aria-controls="mainNav" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="breadcrumb-bar">
+  <nav class="breadcrumb">
+    <a href="/uk/">Головна</a><span class="sep">›</span>
+    <a href="/uk/other/">Інші</a><span class="sep">›</span>
+    <span>Калькулятор часу</span>
+  </nav>
+</div>
+<div style="background:linear-gradient(135deg,var(--other-light),#fff);border-bottom:2px solid var(--other-primary);padding:36px 24px 28px;">
+  <div style="max-width:1152px;margin:0 auto;">
+    <div style="font-size:44px;margin-bottom:10px;">⏱️</div>
+    <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--other-primary);margin-bottom:8px;">Калькулятор часу</h1>
+    <p style="font-size:16px;color:var(--text-mid);max-width:620px;">Скільки часу пройшло, котра буде година через N хвилин і скільки це в десяткових годинах</p>
+  </div>
+</div>
+<main class="main">
+  <div class="calc-layout">
+    <div class="calc-card"><h2>Параметри</h2>
+      <div class="form-group"><label for="tMode">Що порахувати</label><select id="tMode"><option value="diff" selected>Різницю між двома моментами часу</option><option value="add">Додати або відняти час</option><option value="conv">Перевести десяткові години в год:хв</option></select></div>
+      <div class="form-group" id="grpA"><label for="tA">Початок</label><input type="time" id="tA" value="09:00" ></div>
+      <div class="form-group" id="grpB"><label for="tB">Кінець</label><input type="time" id="tB" value="18:00" ></div>
+      <div class="form-group" id="grpBreak"><label for="tBreak">Перерва (хвилин)</label><input type="number" id="tBreak" value="60" min="0" step="1"></div>
+      <div class="form-group" id="grpBase"><label for="tBase">Початковий час</label><input type="time" id="tBase" value="08:30" ></div>
+      <div class="form-group" id="grpOp"><label for="tOp">Дія</label><select id="tOp"><option value="1" selected>Додати</option><option value="-1">Відняти</option></select></div>
+      <div class="form-group" id="grpH"><label for="tH">Години</label><input type="number" id="tH" value="2" min="0" step="1"></div>
+      <div class="form-group" id="grpM"><label for="tM">Хвилини</label><input type="number" id="tM" value="45" min="0" step="1"></div>
+      <div class="form-group" id="grpDec"><label for="tDec">Десяткові години</label><input type="number" id="tDec" value="7.75" min="0" step="any"></div>
+      <div id="cErr" style="display:none;color:#c0392b;font-size:14px;margin:4px 0 12px;"></div>
+      <button class="calc-btn" style="background:linear-gradient(135deg,var(--other-primary),var(--other-accent))" onclick="calc()">Розрахувати</button>
+    </div>
+    <div class="result-card"><h2>Результат</h2>
+      <div class="result-main" id="cResult" style="display:none;background:var(--other-light);color:var(--other-primary)">
+        <div class="result-label">Результат</div>
+        <div class="result-value" id="tRes">—</div>
+      </div>
+      <div class="result-row"><span>Тривалість (год:хв)</span><span id="tHM">—</span></div>
+      <div class="result-row"><span>У десяткових годинах</span><span id="tDecOut">—</span></div>
+      <div class="result-row"><span>У хвилинах</span><span id="tMin">—</span></div>
+      <div class="result-row" id="rowDay"><span>Зміна дати</span><span id="tDay">—</span></div>
+
+    </div>
+  </div>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Часті запитання</h2>
+    <div class="faq-item">
+      <div class="faq-question">Як порахувати, скільки годин я відпрацював?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Оберіть режим «Різниця між двома моментами», вкажіть час початку і кінця роботи та тривалість перерви. Наприклад, з 09:00 до 18:00 з обідом 60 хвилин — 8 годин. Якщо зміна закінчується після півночі, калькулятор врахує перехід на наступний день.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Як перевести десяткові години в години та хвилини?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Ціла частина — це години, а дробову частину помножте на 60. Наприклад, 7,75 години = 7 годин і 0,75 × 60 = 45 хвилин. Навпаки: 7 год 45 хв = 7 + 45 / 60 = 7,75 години.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Навіщо десяткові години?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">У табелях обліку робочого часу, рахунках фрилансерів і погодинній оплаті час зручно множити на ставку саме в десятковому вигляді: 7,75 год × 200 ₴ = 1 550 ₴.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Як додати час до певної години?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">У режимі «Додати або відняти час» вкажіть початковий час і скільки годин та хвилин додати чи відняти. Якщо результат переходить через північ, калькулятор покаже, що це вже наступний або попередній день.</div>
+    </div>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Переведення хвилин у десяткові години</h2>
+    <div style="overflow-x:auto;margin-bottom:16px">
+      <table style="width:100%;border-collapse:collapse;font-size:14px">
+        <thead><tr style="background:var(--other-primary);color:#fff"><th style="padding:12px 16px;text-align:left">Хвилини</th><th style="padding:12px 16px;text-align:left">Частка години</th><th style="padding:12px 16px;text-align:left">Приклад</th></tr></thead>
+        <tbody>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">15 хв</td><td style="padding:11px 16px">0,25</td><td style="padding:11px 16px">8 год 15 хв = 8,25 год</td></tr>
+          <tr style="background:var(--bg-page)"><td style="padding:11px 16px;font-weight:700">20 хв</td><td style="padding:11px 16px">0,33</td><td style="padding:11px 16px">6 год 20 хв = 6,33 год</td></tr>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">30 хв</td><td style="padding:11px 16px">0,5</td><td style="padding:11px 16px">7 год 30 хв = 7,5 год</td></tr>
+          <tr style="background:var(--bg-page)"><td style="padding:11px 16px;font-weight:700">40 хв</td><td style="padding:11px 16px">0,67</td><td style="padding:11px 16px">2 год 40 хв = 2,67 год</td></tr>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">45 хв</td><td style="padding:11px 16px">0,75</td><td style="padding:11px 16px">7 год 45 хв = 7,75 год</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Для чого потрібен калькулятор часу</h2>
+    <p>Він допомагає заповнити табель і порахувати зарплату за годинами, спланувати поїздку чи готування, дізнатися тривалість нічної зміни або перевести час із трекера в десятковий формат для рахунку. Для підрахунку днів між датами скористайтеся <a href="/uk/other/date/">калькулятором дат</a>, а для робочих днів за період — <a href="/uk/other/workdays/">калькулятором робочих днів</a>.</p>
+  </section>
+  <h2 class="section-title">Схожі калькулятори</h2>
+  <div class="related-grid" style="margin-bottom:48px;">
+    <a href="/uk/other/date/" class="related-card">
+      <div class="related-icon">📅</div>
+      <div class="related-name">Калькулятор дат</div>
+    </a>
+    <a href="/uk/other/workdays/" class="related-card">
+      <div class="related-icon">🗓️</div>
+      <div class="related-name">Робочі дні</div>
+    </a>
+    <a href="/uk/converter/time/" class="related-card">
+      <div class="related-icon">⏰</div>
+      <div class="related-name">Конвертер часу</div>
+    </a>
+    <a href="/uk/finance/salary/" class="related-card">
+      <div class="related-icon">💵</div>
+      <div class="related-name">Зарплата</div>
+    </a>
+  </div>
+  <section class="seo-block page-meta">
+    <p class="page-updated">Оновлено: <time datetime="2026-12-16">16 грудня 2026</time> · Команда CalcSpace</p>
+  </section>
+</main>
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="logo">Calc<span>Space</span></div>
+        <p>Безкоштовні онлайн калькулятори для щоденних задач: фінанси, здоров'я, ремонт, навчання.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Популярні</h4>
+        <a href="/uk/converter/currency/">Валюта (курс НБУ)</a>
+        <a href="/uk/finance/mortgage/">Іпотека</a>
+        <a href="/uk/finance/salary/">Зарплата</a>
+        <a href="/uk/finance/fop/">Податки ФОП</a>
+        <a href="/uk/health/bmi/">ІМТ</a>
+        <a href="/uk/math/percentage/">Відсотки</a>
+        <a href="/uk/construction/tiles/">Плитка</a>
+      </div>
+      <div class="footer-col">
+        <h4>Категорії</h4>
+        <a href="/uk/finance/">Фінанси</a>
+        <a href="/uk/health/">Здоров'я</a>
+        <a href="/uk/construction/">Будівництво</a>
+        <a href="/uk/math/">Математика</a>
+        <a href="/uk/converter/">Конвертери</a>
+        <a href="/uk/other/">Інші</a>
+      </div>
+      <div class="footer-col">
+        <h4>Інформація</h4>
+        <a href="/uk/about/">Про нас</a>
+        <a href="/uk/contact/">Контакти</a>
+        <a href="/uk/privacy/">Конфіденційність</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CalcSpace. Усі права захищені.</span>
+      <div class="footer-langs"><a href="/uk/" hreflang="uk">🇺🇦 Українська</a><a href="/ru/" hreflang="ru">🇷🇺 Русский</a></div>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/main.js"></script>
+<script>
+var T={"err":"Перевірте введений час.","h":" год ","m":" хв","next":"наступний день","prev":"попередній день","days":" дн."};
+var LOC='uk-UA';
+function fmt(n,d){d=d||0;return Number(n).toLocaleString(LOC,{minimumFractionDigits:d,maximumFractionDigits:d});}
+function val(id){var e=document.getElementById(id);return e?parseFloat(String(e.value).replace(',','.')):NaN;}
+function setT(id,t){var e=document.getElementById(id);if(e)e.textContent=t;}
+function show(id,on){var e=document.getElementById(id);if(e)e.style.display=on?'':'none';}
+function err(msg){var e=document.getElementById('cErr');e.textContent=msg||'';e.style.display=msg?'block':'none';if(msg)document.getElementById('cResult').style.display='none';return !msg;}
+function done(){document.getElementById('cResult').style.display='block';}
+
+function toggleMode(){var m=document.getElementById('tMode').value;
+  ['grpA','grpB','grpBreak'].forEach(function(g){show(g,m==='diff');});
+  ['grpBase','grpOp','grpH','grpM'].forEach(function(g){show(g,m==='add');});
+  show('grpDec',m==='conv');}
+document.getElementById('tMode').addEventListener('change',toggleMode);toggleMode();
+function pt(id){var v=document.getElementById(id).value;if(!/^\d{1,2}:\d{2}/.test(v))return NaN;var p=v.split(':');return +p[0]*60+(+p[1]);}
+function hm(min){var s=min<0?'−':'';min=Math.abs(Math.round(min));return s+Math.floor(min/60)+':'+('0'+min%60).slice(-2);}
+function hmText(min){min=Math.round(min);return Math.floor(min/60)+T.h+(min%60)+T.m;}
+function out(min){setT('tHM',hm(min));setT('tDecOut',fmt(min/60,2));setT('tMin',fmt(min,0));}
+function calc(){
+  var m=document.getElementById('tMode').value;show('rowDay',false);
+  if(m==='diff'){
+    var a=pt('tA'),b=pt('tB'),br=val('tBreak')||0;if(isNaN(a)||isNaN(b)) return err(T.err);
+    var d=b-a;if(d<0){d+=1440;show('rowDay',true);setT('tDay',T.next);} d-=br;if(d<0) return err(T.err);
+    err('');done();setT('tRes',hmText(d));out(d);
+  } else if(m==='add'){
+    var base=pt('tBase'),h=val('tH')||0,mi=val('tM')||0,op=+document.getElementById('tOp').value;if(isNaN(base)||h<0||mi<0) return err(T.err);
+    var delta=h*60+mi,r=base+op*delta,dd=Math.floor(r/1440);r=((r%1440)+1440)%1440;
+    err('');done();setT('tRes',hm(r));out(delta);
+    if(dd!==0){show('rowDay',true);setT('tDay',(dd>0?'+':'−')+Math.abs(dd)+T.days+' ('+(dd>0?T.next:T.prev)+')');}
+  } else {
+    var x=val('tDec');if(!(x>=0)) return err(T.err);
+    err('');done();setT('tRes',hmText(x*60));out(x*60);
+  }
+}
+</script>
+</body>
+</html>

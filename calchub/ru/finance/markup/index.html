@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Калькулятор наценки и маржи онлайн</title>
+  <meta name="description" content="Рассчитайте цену продажи, наценку и маржу онлайн: от себестоимости и процента наценки, от цены или от желаемой маржинальности. Прибыль с единицы и партии.">
+  <link rel="canonical" href="https://calc-space.online/ru/finance/markup/">
+  <link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/finance/markup/">
+  <link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/finance/markup/">
+  <link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/finance/markup/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Калькулятор наценки и маржи">
+  <meta property="og:description" content="Рассчитайте цену продажи, наценку и маржу онлайн: от себестоимости и процента наценки, от цены или от желаемой маржинальности. Прибыль с единицы и партии.">
+  <meta property="og:url" content="https://calc-space.online/ru/finance/markup/">
+  <meta property="og:site_name" content="CalcSpace">
+  <meta property="og:locale" content="ru_UA">
+  <meta property="og:image" content="https://calc-space.online/assets/img/og/ru-finance-markup.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Калькулятор наценки и маржи">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","dateModified":"2026-12-16","publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},"name":"Калькулятор наценки и маржи","url":"https://calc-space.online/ru/finance/markup/","description":"Рассчитайте цену продажи, наценку и маржу онлайн: от себестоимости и процента наценки, от цены или от желаемой маржинальности. Прибыль с единицы и партии.","applicationCategory":"FinanceApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript","inLanguage":"ru","isAccessibleForFree":true,"featureList":["Цена от наценки или маржи","Наценка и маржа по цене","Прибыль с единицы и партии","Таблица перевода наценки в маржу"],"offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Чем наценка отличается от маржи?","acceptedAnswer":{"@type":"Answer","text":"Наценка считается от себестоимости, а маржа — от цены продажи. Если товар куплен за 1 000 ₴ и продан за 1 500 ₴, прибыль 500 ₴: наценка = 500 / 1 000 = 50%, а маржа = 500 / 1 500 = 33,3%. Маржа всегда меньше наценки и не может достичь 100%."}},{"@type":"Question","name":"Как перевести наценку в маржу?","acceptedAnswer":{"@type":"Answer","text":"Маржа = наценка / (1 + наценка). Например, наценка 25% даёт маржу 0,25 / 1,25 = 20%. Обратно: наценка = маржа / (1 − маржа), поэтому маржа 20% соответствует наценке 25%."}},{"@type":"Question","name":"Как посчитать цену, чтобы получить нужную маржу?","acceptedAnswer":{"@type":"Answer","text":"Цена = себестоимость / (1 − маржа). Чтобы иметь маржу 30% на товаре за 1 000 ₴, цена должна быть 1 000 / 0,7 = 1 428,57 ₴. Частая ошибка — прибавить 30% к себестоимости: тогда маржа будет лишь 23%."}},{"@type":"Question","name":"Учитывать ли НДС в расчёте?","acceptedAnswer":{"@type":"Answer","text":"Считайте себестоимость и цену в одинаковой базе: обе без НДС или обе с НДС. Плательщикам НДС удобнее считать без налога, а затем начислить НДС на цену продажи калькулятором НДС."}}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://calc-space.online/ru/"},{"@type":"ListItem","position":2,"name":"Финансы","item":"https://calc-space.online/ru/finance/"},{"@type":"ListItem","position":3,"name":"Наценка и маржа"}]}
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1a6eb5">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header-inner">
+    <a href="/ru/" class="logo" aria-label="Главная CalcSpace">Calc<span>Space</span></a>
+    <nav class="nav" id="mainNav">
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/finance/" aria-current="true"><span class="dot" style="background:#1a6eb5"></span>Финансы</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/finance/mortgage/">🏠 Ипотека</a>
+          <a href="/ru/finance/credit/">💳 Кредит</a>
+          <a href="/ru/finance/deposit/">🏦 Депозит</a>
+          <a href="/ru/finance/salary/">💵 Зарплата</a>
+          <a href="/ru/finance/vat/">🧾 НДС</a>
+          <a href="/ru/finance/fop/">🧑‍💼 Налоги ФЛП</a>
+          <a href="/ru/finance/customs/">🚗 Растаможка авто</a>
+          <a href="/ru/finance/" class="dropdown-all">Все финансовые →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/health/"><span class="dot" style="background:#c0392b"></span>Здоровье</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/health/bmi/">⚖️ ИМТ</a>
+          <a href="/ru/health/calories/">🥗 Калории</a>
+          <a href="/ru/health/weight/">📏 Идеальный вес</a>
+          <a href="/ru/health/body-fat/">💪 Процент жира</a>
+          <a href="/ru/health/pregnancy/">🤰 Беременность</a>
+          <a href="/ru/health/ovulation/">🌸 Овуляция</a>
+          <a href="/ru/health/" class="dropdown-all">Все медицинские →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/construction/"><span class="dot" style="background:#d35400"></span>Строительство</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/construction/tiles/">🏗️ Плитка</a>
+          <a href="/ru/construction/concrete/">🧱 Бетон</a>
+          <a href="/ru/construction/floor/">📐 Ламинат</a>
+          <a href="/ru/construction/wallpaper/">🖼️ Обои</a>
+          <a href="/ru/construction/plaster/">🪣 Штукатурка</a>
+          <a href="/ru/construction/drywall/">🧰 Гипсокартон</a>
+          <a href="/ru/construction/" class="dropdown-all">Все строительные →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/math/"><span class="dot" style="background:#6c3483"></span>Математика</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/math/percentage/">📊 Проценты</a>
+          <a href="/ru/math/fractions/">➗ Дроби</a>
+          <a href="/ru/math/proportion/">⚖️ Пропорции</a>
+          <a href="/ru/math/quadratic/">🧮 Квадратные уравнения</a>
+          <a href="/ru/math/power/">⚡ Степени и корни</a>
+          <a href="/ru/math/" class="dropdown-all">Все математические →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/converter/"><span class="dot" style="background:#0e7f6a"></span>Конвертеры</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/converter/currency/">💱 Валюта (курс НБУ)</a>
+          <a href="/ru/converter/length/">📏 Длина</a>
+          <a href="/ru/converter/weight/">⚖️ Вес</a>
+          <a href="/ru/converter/temperature/">🌡️ Температура</a>
+          <a href="/ru/converter/area/">📐 Площадь</a>
+          <a href="/ru/converter/number-system/">💻 Системы счисления</a>
+          <a href="/ru/converter/" class="dropdown-all">Все конвертеры →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/other/"><span class="dot" style="background:#7d6608"></span>Другие</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/other/fuel/">⛽ Расход топлива</a>
+          <a href="/ru/other/electricity/">⚡ Электроэнергия</a>
+          <a href="/ru/other/date/">📅 Даты</a>
+          <a href="/ru/other/workdays/">🗓️ Рабочие дни</a>
+          <a href="/ru/other/time/">⏱️ Калькулятор времени</a>
+          <a href="/ru/other/discount/">🏷️ Скидка</a>
+          <a href="/ru/other/" class="dropdown-all">Все другие →</a>
+        </div></div>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switcher">
+        <button type="button" class="lang-current" aria-haspopup="true" aria-expanded="false" aria-label="Язык"><span class="lang-flag">🇷🇺</span>РУС<span class="arrow">▼</span></button>
+        <div class="lang-dropdown"><div class="lang-dropdown-inner">
+          <a class="lang-btn" href="/uk/finance/markup/" hreflang="uk" lang="uk"><span class="lang-flag">🇺🇦</span> Українська</a>
+          <a class="lang-btn active" href="/ru/finance/markup/" hreflang="ru" lang="ru"><span class="lang-flag">🇷🇺</span> Русский <span class="lang-check">✓</span></a>
+        </div></div>
+      </div>
+      <button type="button" class="burger" id="burger" aria-label="Меню" aria-controls="mainNav" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="breadcrumb-bar">
+  <nav class="breadcrumb">
+    <a href="/ru/">Главная</a><span class="sep">›</span>
+    <a href="/ru/finance/">Финансы</a><span class="sep">›</span>
+    <span>Наценка и маржа</span>
+  </nav>
+</div>
+<div style="background:linear-gradient(135deg,var(--finance-light),#fff);border-bottom:2px solid var(--finance-primary);padding:36px 24px 28px;">
+  <div style="max-width:1152px;margin:0 auto;">
+    <div style="font-size:44px;margin-bottom:10px;">💹</div>
+    <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--finance-primary);margin-bottom:8px;">Калькулятор наценки и маржи</h1>
+    <p style="font-size:16px;color:var(--text-mid);max-width:620px;">Цена продажи, прибыль, наценка и маржинальность товара за несколько секунд</p>
+  </div>
+</div>
+<main class="main">
+  <div class="calc-layout">
+    <div class="calc-card"><h2>Параметры</h2>
+      <div class="form-group"><label for="mMode">Что известно</label><select id="mMode"><option value="markup" selected>Себестоимость и наценка</option><option value="price">Себестоимость и цена продажи</option><option value="margin">Себестоимость и желаемая маржа</option></select></div>
+      <div class="form-group"><label for="mCost">Себестоимость / закупочная цена (₴)</label><input type="number" id="mCost" value="1000" min="0" step="any"></div>
+      <div class="form-group" id="grpMarkup"><label for="mMarkup">Наценка (%)</label><input type="number" id="mMarkup" value="50" min="0" step="any"></div>
+      <div class="form-group" id="grpPrice"><label for="mPrice">Цена продажи (₴)</label><input type="number" id="mPrice" value="1500" min="0" step="any"></div>
+      <div class="form-group" id="grpMargin"><label for="mMargin">Маржа (%)</label><input type="number" id="mMargin" value="30" min="0" max="99.9" step="any"></div>
+      <div class="form-group"><label for="mQty">Количество, шт (необязательно)</label><input type="number" id="mQty" value="1" min="0" step="1"></div>
+      <div id="cErr" style="display:none;color:#c0392b;font-size:14px;margin:4px 0 12px;"></div>
+      <button class="calc-btn" style="background:linear-gradient(135deg,var(--finance-primary),var(--finance-accent))" onclick="calc()">Рассчитать</button>
+    </div>
+    <div class="result-card"><h2>Результат</h2>
+      <div class="result-main" id="cResult" style="display:none;background:var(--finance-light);color:var(--finance-primary)">
+        <div class="result-label">Цена продажи</div>
+        <div class="result-value" id="mResPrice">—</div>
+      </div>
+      <div class="result-row"><span>Прибыль с единицы</span><span id="mProfit">—</span></div>
+      <div class="result-row"><span>Наценка</span><span id="mMk">—</span></div>
+      <div class="result-row"><span>Маржа (маржинальность)</span><span id="mMg">—</span></div>
+      <div class="result-row" id="rowTotal"><span>Прибыль за партию</span><span id="mTotal">—</span></div>
+
+    </div>
+  </div>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Частые вопросы</h2>
+    <div class="faq-item">
+      <div class="faq-question">Чем наценка отличается от маржи?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Наценка считается от себестоимости, а маржа — от цены продажи. Если товар куплен за 1 000 ₴ и продан за 1 500 ₴, прибыль 500 ₴: наценка = 500 / 1 000 = 50%, а маржа = 500 / 1 500 = 33,3%. Маржа всегда меньше наценки и не может достичь 100%.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Как перевести наценку в маржу?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Маржа = наценка / (1 + наценка). Например, наценка 25% даёт маржу 0,25 / 1,25 = 20%. Обратно: наценка = маржа / (1 − маржа), поэтому маржа 20% соответствует наценке 25%.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Как посчитать цену, чтобы получить нужную маржу?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Цена = себестоимость / (1 − маржа). Чтобы иметь маржу 30% на товаре за 1 000 ₴, цена должна быть 1 000 / 0,7 = 1 428,57 ₴. Частая ошибка — прибавить 30% к себестоимости: тогда маржа будет лишь 23%.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Учитывать ли НДС в расчёте?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Считайте себестоимость и цену в одинаковой базе: обе без НДС или обе с НДС. Плательщикам НДС удобнее считать без налога, а затем начислить НДС на цену продажи <a href="/ru/finance/vat/">калькулятором НДС</a>.</div>
+    </div>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Формулы наценки и маржи</h2>
+    <p>Наценка = (цена − себестоимость) / себестоимость × 100%. Маржа = (цена − себестоимость) / цена × 100%. Цена при известной наценке = себестоимость × (1 + наценка), при известной марже = себестоимость / (1 − маржа).</p>
+    <div style="overflow-x:auto;margin-bottom:16px">
+      <table style="width:100%;border-collapse:collapse;font-size:14px">
+        <thead><tr style="background:var(--finance-primary);color:#fff"><th style="padding:12px 16px;text-align:left">Наценка</th><th style="padding:12px 16px;text-align:left">Маржа</th><th style="padding:12px 16px;text-align:left">Цена товара себестоимостью 1 000 ₴</th></tr></thead>
+        <tbody>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">10%</td><td style="padding:11px 16px">9,09%</td><td style="padding:11px 16px">1 100 ₴</td></tr>
+          <tr style="background:var(--bg-page)"><td style="padding:11px 16px;font-weight:700">20%</td><td style="padding:11px 16px">16,67%</td><td style="padding:11px 16px">1 200 ₴</td></tr>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">25%</td><td style="padding:11px 16px">20%</td><td style="padding:11px 16px">1 250 ₴</td></tr>
+          <tr style="background:var(--bg-page)"><td style="padding:11px 16px;font-weight:700">30%</td><td style="padding:11px 16px">23,08%</td><td style="padding:11px 16px">1 300 ₴</td></tr>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">50%</td><td style="padding:11px 16px">33,33%</td><td style="padding:11px 16px">1 500 ₴</td></tr>
+          <tr style="background:var(--bg-page)"><td style="padding:11px 16px;font-weight:700">100%</td><td style="padding:11px 16px">50%</td><td style="padding:11px 16px">2 000 ₴</td></tr>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">200%</td><td style="padding:11px 16px">66,67%</td><td style="padding:11px 16px">3 000 ₴</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Для чего нужен калькулятор наценки</h2>
+    <p>Предприниматели и продавцы маркетплейсов используют его, чтобы быстро сформировать цену, проверить, покрывает ли наценка расходы на доставку, рекламу и комиссии, и сравнить прибыльность товаров. Маржинальность удобна для сравнения товаров между собой, а наценка — для установления цены от закупки.</p>
+  </section>
+  <h2 class="section-title">Похожие калькуляторы</h2>
+  <div class="related-grid" style="margin-bottom:48px;">
+    <a href="/ru/finance/vat/" class="related-card">
+      <div class="related-icon">🧾</div>
+      <div class="related-name">НДС</div>
+    </a>
+    <a href="/ru/other/discount/" class="related-card">
+      <div class="related-icon">🏷️</div>
+      <div class="related-name">Скидка</div>
+    </a>
+    <a href="/ru/math/percentage/" class="related-card">
+      <div class="related-icon">📊</div>
+      <div class="related-name">Проценты</div>
+    </a>
+    <a href="/ru/finance/fop/" class="related-card">
+      <div class="related-icon">🧑‍💼</div>
+      <div class="related-name">Налоги ФЛП</div>
+    </a>
+  </div>
+  <section class="seo-block page-meta">
+    <p class="page-updated">Обновлено: <time datetime="2026-12-16">16 декабря 2026</time> · Команда CalcSpace</p>
+    <p class="page-disclaimer">Результаты носят справочный характер. Точные суммы уточняйте в бухгалтерии, налоговой или у таможенного брокера.</p>
+  </section>
+</main>
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="logo">Calc<span>Space</span></div>
+        <p>Бесплатные онлайн калькуляторы для повседневных задач: финансы, здоровье, ремонт, учёба.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Популярные</h4>
+        <a href="/ru/converter/currency/">Валюта (курс НБУ)</a>
+        <a href="/ru/finance/mortgage/">Ипотека</a>
+        <a href="/ru/finance/salary/">Зарплата</a>
+        <a href="/ru/finance/fop/">Налоги ФЛП</a>
+        <a href="/ru/health/bmi/">ИМТ</a>
+        <a href="/ru/math/percentage/">Проценты</a>
+        <a href="/ru/construction/tiles/">Плитка</a>
+      </div>
+      <div class="footer-col">
+        <h4>Категории</h4>
+        <a href="/ru/finance/">Финансы</a>
+        <a href="/ru/health/">Здоровье</a>
+        <a href="/ru/construction/">Строительство</a>
+        <a href="/ru/math/">Математика</a>
+        <a href="/ru/converter/">Конвертеры</a>
+        <a href="/ru/other/">Другие</a>
+      </div>
+      <div class="footer-col">
+        <h4>Информация</h4>
+        <a href="/ru/about/">О нас</a>
+        <a href="/ru/contact/">Контакты</a>
+        <a href="/ru/privacy/">Конфиденциальность</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CalcSpace. Все права защищены.</span>
+      <div class="footer-langs"><a href="/uk/" hreflang="uk">🇺🇦 Українська</a><a href="/ru/" hreflang="ru">🇷🇺 Русский</a></div>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/main.js"></script>
+<script>
+var T={"err":"Проверьте данные: себестоимость должна быть больше нуля, а маржа — меньше 100%.","cur":" ₴"};
+var LOC='ru-RU';
+function fmt(n,d){d=d||0;return Number(n).toLocaleString(LOC,{minimumFractionDigits:d,maximumFractionDigits:d});}
+function val(id){var e=document.getElementById(id);return e?parseFloat(String(e.value).replace(',','.')):NaN;}
+function setT(id,t){var e=document.getElementById(id);if(e)e.textContent=t;}
+function show(id,on){var e=document.getElementById(id);if(e)e.style.display=on?'':'none';}
+function err(msg){var e=document.getElementById('cErr');e.textContent=msg||'';e.style.display=msg?'block':'none';if(msg)document.getElementById('cResult').style.display='none';return !msg;}
+function done(){document.getElementById('cResult').style.display='block';}
+
+function toggleMode(){var m=document.getElementById('mMode').value;show('grpMarkup',m==='markup');show('grpPrice',m==='price');show('grpMargin',m==='margin');}
+document.getElementById('mMode').addEventListener('change',toggleMode);toggleMode();
+function calc(){
+  var m=document.getElementById('mMode').value,c=val('mCost'),q=val('mQty'),p;
+  if(!(c>0)) return err(T.err);
+  if(m==='markup'){var k=val('mMarkup');if(!(k>=0)) return err(T.err);p=c*(1+k/100);}
+  else if(m==='price'){p=val('mPrice');if(!(p>=0)) return err(T.err);}
+  else {var g=val('mMargin');if(!(g>=0&&g<100)) return err(T.err);p=c/(1-g/100);}
+  err('');done();
+  var pr=p-c;
+  setT('mResPrice',fmt(p,2)+T.cur);setT('mProfit',fmt(pr,2)+T.cur);
+  setT('mMk',fmt(pr/c*100,2)+'%');setT('mMg',p>0?fmt(pr/p*100,2)+'%':'—');
+  show('rowTotal',q>1);if(q>1)setT('mTotal',fmt(pr*q,2)+T.cur);
+}
+</script>
+</body>
+</html>

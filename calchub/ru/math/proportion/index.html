@@ -18,11 +18,17 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Калькулятор пропорций">
+  <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"WebApplication","name":"Калькулятор пропорций","url":"https://calc-space.online/ru/math/proportion/","applicationCategory":"EducationalApplication","inLanguage":"ru","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0"}}
+  {"@context":"https://schema.org","@type":"WebApplication", "dateModified":"2026-12-16", "publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},"name":"Калькулятор пропорций","url":"https://calc-space.online/ru/math/proportion/","applicationCategory":"EducationalApplication","inLanguage":"ru","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0"}}
   </script>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Что такое пропорция?","acceptedAnswer":{"@type":"Answer","text":"Пропорция — равенство двух отношений: a/b = c/d. Используется для масштабирования, рецептов, карт."}},{"@type":"Question","name":"Как найти четвёртый пропорциональный?","acceptedAnswer":{"@type":"Answer","text":"Если a/b = c/x, то x = b×c/a. Пример: 3/4 = 9/x → x = 4×9/3 = 12."}},{"@type":"Question","name":"Как распределить сумму по пропорции 3:2?","acceptedAnswer":{"@type":"Answer","text":"1000 грн в пропорции 3:2: сумма частей=5. Первая = 1000×3/5 = 600 грн, вторая = 400 грн."}}]}
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+    {"@type":"Question","name":"Что такое пропорция и как она записывается?","acceptedAnswer":{"@type":"Answer","text":"Пропорция — равенство двух отношений: a/b = c/d, или a:b = c:d. Используется для масштабирования, рецептов, карт, курсов валют и других расчётов."}},
+    {"@type":"Question","name":"Как найти четвёртый пропорциональный?","acceptedAnswer":{"@type":"Answer","text":"Если a:b = c:x, то x = b × c ÷ a. Например: 3:4 = 9:x → x = 4 × 9 ÷ 3 = 12. Проверка: 3/4 = 9/12 = 0,75."}},
+    {"@type":"Question","name":"Как разделить сумму пропорционально?","acceptedAnswer":{"@type":"Answer","text":"Для разделения суммы S в отношении a:b: первая часть = S × a ÷ (a + b), вторая = S × b ÷ (a + b). Например, 1000 грн в пропорции 3:2: первая = 600 грн, вторая = 400 грн."}},
+    {"@type":"Question","name":"Где используются пропорции на практике?","acceptedAnswer":{"@type":"Answer","text":"Пропорции применяются для масштабирования рецептов, расчётов на карте, курсов валют, распределения прибыли между партнёрами и смешивания растворов в заданном соотношении."}}
+  ]}
   </script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -31,89 +37,100 @@
     {"@type":"ListItem","position":3,"name":"Калькулятор пропорций"}
   ]}
   </script>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1a6eb5">
   <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body>
 <header class="header">
   <div class="header-inner">
-    <a href="/ru/" class="logo">Calc<span>Space</span></a>
+    <a href="/ru/" class="logo" aria-label="Главная CalcSpace">Calc<span>Space</span></a>
     <nav class="nav" id="mainNav">
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#1a6eb5"></span>Финансы</div>
+        <a class="nav-link" href="/ru/finance/"><span class="dot" style="background:#1a6eb5"></span>Финансы</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/ru/finance/mortgage/">🏠 Ипотека</a>
           <a href="/ru/finance/credit/">💳 Кредит</a>
-          <a href="/ru/finance/vat/">🧾 НДС</a>
-          <a href="/ru/finance/salary/">💵 Зарплата</a>
           <a href="/ru/finance/deposit/">🏦 Депозит</a>
-          <a href="/ru/finance/">→</a>
+          <a href="/ru/finance/salary/">💵 Зарплата</a>
+          <a href="/ru/finance/vat/">🧾 НДС</a>
+          <a href="/ru/finance/fop/">🧑‍💼 Налоги ФЛП</a>
+          <a href="/ru/finance/customs/">🚗 Растаможка авто</a>
+          <a href="/ru/finance/" class="dropdown-all">Все финансовые →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#c0392b"></span>Здоровье</div>
+        <a class="nav-link" href="/ru/health/"><span class="dot" style="background:#c0392b"></span>Здоровье</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/ru/health/bmi/">⚖️ ИМТ</a>
           <a href="/ru/health/calories/">🥗 Калории</a>
+          <a href="/ru/health/weight/">📏 Идеальный вес</a>
+          <a href="/ru/health/body-fat/">💪 Процент жира</a>
           <a href="/ru/health/pregnancy/">🤰 Беременность</a>
-          <a href="/ru/health/">→</a>
+          <a href="/ru/health/ovulation/">🌸 Овуляция</a>
+          <a href="/ru/health/" class="dropdown-all">Все медицинские →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#d35400"></span>Строительство</div>
+        <a class="nav-link" href="/ru/construction/"><span class="dot" style="background:#d35400"></span>Строительство</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/ru/construction/tiles/">🏗️ Плитка</a>
           <a href="/ru/construction/concrete/">🧱 Бетон</a>
-          <a href="/ru/construction/paint/">🎨 Краска</a>
-          <a href="/ru/construction/floor/">🪵 Ламинат</a>
-          <a href="/ru/construction/">→</a>
+          <a href="/ru/construction/floor/">📐 Ламинат</a>
+          <a href="/ru/construction/wallpaper/">🖼️ Обои</a>
+          <a href="/ru/construction/plaster/">🪣 Штукатурка</a>
+          <a href="/ru/construction/drywall/">🧰 Гипсокартон</a>
+          <a href="/ru/construction/" class="dropdown-all">Все строительные →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#6c3483"></span>Математика</div>
+        <a class="nav-link" href="/ru/math/" aria-current="true"><span class="dot" style="background:#6c3483"></span>Математика</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/ru/math/percentage/">📊 Проценты</a>
           <a href="/ru/math/fractions/">➗ Дроби</a>
-          <a href="/ru/math/power/">⚡ Степени и корни</a>
           <a href="/ru/math/proportion/">⚖️ Пропорции</a>
-          <a href="/ru/math/average/">📈 Среднее значение</a>
-          <a href="/ru/math/prime/">🔢 Простые числа</a>
-          <a href="/ru/math/">→</a>
+          <a href="/ru/math/quadratic/">🧮 Квадратные уравнения</a>
+          <a href="/ru/math/power/">⚡ Степени и корни</a>
+          <a href="/ru/math/" class="dropdown-all">Все математические →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#0e7f6a"></span>Конвертеры</div>
+        <a class="nav-link" href="/ru/converter/"><span class="dot" style="background:#0e7f6a"></span>Конвертеры</a>
         <div class="dropdown"><div class="dropdown-inner">
-          <a href="/ru/converter/temperature/">🌡️ Температура</a>
+          <a href="/ru/converter/currency/">💱 Валюта (курс НБУ)</a>
           <a href="/ru/converter/length/">📏 Длина</a>
           <a href="/ru/converter/weight/">⚖️ Вес</a>
+          <a href="/ru/converter/temperature/">🌡️ Температура</a>
           <a href="/ru/converter/area/">📐 Площадь</a>
-          <a href="/ru/converter/speed/">🚀 Скорость</a>
-          <a href="/ru/converter/time/">⏰ Время</a>
-          <a href="/ru/converter/">→</a>
+          <a href="/ru/converter/number-system/">💻 Системы счисления</a>
+          <a href="/ru/converter/" class="dropdown-all">Все конвертеры →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#7d6608"></span>Другие</div>
+        <a class="nav-link" href="/ru/other/"><span class="dot" style="background:#7d6608"></span>Другие</a>
         <div class="dropdown"><div class="dropdown-inner">
-          <a href="/ru/other/discount/">🏷️ Скидка</a>
-          <a href="/ru/other/fuel/">⛽ Топливо</a>
+          <a href="/ru/other/fuel/">⛽ Расход топлива</a>
+          <a href="/ru/other/electricity/">⚡ Электроэнергия</a>
           <a href="/ru/other/date/">📅 Даты</a>
-          <a href="/ru/other/electricity/">⚡ Электрика</a>
-          <a href="/ru/other/tip/">🍽️ Чаевые</a>
-          <a href="/ru/other/gpa/">🎓 Средний балл</a>
-          <a href="/ru/other/">→</a>
+          <a href="/ru/other/workdays/">🗓️ Рабочие дни</a>
+          <a href="/ru/other/time/">⏱️ Калькулятор времени</a>
+          <a href="/ru/other/discount/">🏷️ Скидка</a>
+          <a href="/ru/other/" class="dropdown-all">Все другие →</a>
         </div></div>
       </div>
     </nav>
     <div class="header-actions">
       <div class="lang-switcher">
-        <div class="lang-current"><span class="lang-flag">🇷🇺</span>РУС<span class="arrow">▼</span></div>
+        <button type="button" class="lang-current" aria-haspopup="true" aria-expanded="false" aria-label="Язык"><span class="lang-flag">🇷🇺</span>РУС<span class="arrow">▼</span></button>
         <div class="lang-dropdown"><div class="lang-dropdown-inner">
-          <a class="lang-btn" href="/uk/math/proportion/"><span class="lang-flag">🇺🇦</span> Українська </a>
-          <a class="lang-btn active" href="/ru/math/proportion/"><span class="lang-flag">🇷🇺</span> Русский <span class="lang-check">✓</span></a>
+          <a class="lang-btn" href="/uk/math/proportion/" hreflang="uk" lang="uk"><span class="lang-flag">🇺🇦</span> Українська</a>
+          <a class="lang-btn active" href="/ru/math/proportion/" hreflang="ru" lang="ru"><span class="lang-flag">🇷🇺</span> Русский <span class="lang-check">✓</span></a>
         </div></div>
       </div>
-      <div class="burger" id="burger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+      <button type="button" class="burger" id="burger" aria-label="Меню" aria-controls="mainNav" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
     </div>
   </div>
 </header>
@@ -125,7 +142,7 @@
   </nav>
 </div>
 <div style="background:linear-gradient(135deg,var(--math-light),#fff);border-bottom:2px solid var(--math-primary);padding:36px 24px 28px;">
-  <div style="max-width:1200px;margin:0 auto;">
+  <div style="max-width:1152px;margin:0 auto;">
     <div style="font-size:44px;margin-bottom:10px;">⚖️</div>
     <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--math-primary);margin-bottom:8px;">Калькулятор пропорций</h1>
     <p style="font-size:16px;color:var(--text-mid);max-width:580px;">Неизвестное в пропорции, масштабирование и распределение</p>
@@ -173,20 +190,25 @@
   <section class="seo-block" style="margin-bottom:40px;">
     <h2>Частые вопросы</h2>
     <div class="faq-item">
-      <div class="faq-question">Что такое пропорция?<span class="faq-arrow">▼</span></div>
-      <div class="faq-answer">Пропорция — равенство двух отношений: a/b = c/d. Используется для масштабирования, рецептов, карт.</div>
+      <div class="faq-question">Что такое пропорция и как она записывается?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Пропорция — равенство двух отношений: a/b = c/d, или a:b = c:d. Используется для масштабирования, рецептов, карт, курсов валют и других расчётов.</div>
     </div>
     <div class="faq-item">
       <div class="faq-question">Как найти четвёртый пропорциональный?<span class="faq-arrow">▼</span></div>
-      <div class="faq-answer">Если a/b = c/x, то x = b×c/a. Пример: 3/4 = 9/x → x = 4×9/3 = 12.</div>
+      <div class="faq-answer">Если a:b = c:x, то x = b × c ÷ a. Например: 3:4 = 9:x → x = 4 × 9 ÷ 3 = 12. Проверка: 3/4 = 9/12 = 0,75.</div>
     </div>
     <div class="faq-item">
-      <div class="faq-question">Как распределить сумму по пропорции 3:2?<span class="faq-arrow">▼</span></div>
-      <div class="faq-answer">1000 грн в пропорции 3:2: сумма частей=5. Первая = 1000×3/5 = 600 грн, вторая = 400 грн.</div>
+      <div class="faq-question">Как разделить сумму пропорционально?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Для разделения суммы S в отношении a:b: первая часть = S × a ÷ (a + b), вторая = S × b ÷ (a + b). Например, 1000 грн в пропорции 3:2: первая = 600 грн, вторая = 400 грн.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Где используются пропорции на практике?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Пропорции применяются для масштабирования рецептов, расчётов на карте, курсов валют, распределения прибыли между партнёрами и смешивания растворов в заданном соотношении.</div>
     </div>
   </section>
-  <section class="seo-block" style="margin-bottom:40px;"><h2>Калькулятор пропорций онлайн</h2>
-    <p>Найдите неизвестное в пропорции, масштабируйте значение или распределите сумму по заданной пропорции.</p></section>
+  <section class="seo-block" style="margin-bottom:40px;"><h2>Как пользоваться калькулятором пропорций</h2>
+    <p>Выберите тип расчёта: нахождение четвёртого пропорционального (a:b = c:x), масштабирование значения или разделение суммы в заданном отношении. Введите известные числа — калькулятор мгновенно найдёт неизвестную величину.</p>
+    <p>Пропорции широко используются в кулинарии (увеличение количества порций), строительстве (масштаб чертежей), финансах (распределение прибыли) и науке (смешивание растворов).</p></section>
   <h2 class="section-title">Похожие калькуляторы</h2>
   <div class="related-grid" style="margin-bottom:48px;">    <a href="/ru/math/percentage/" class="related-card">
       <div class="related-icon">📊</div>
@@ -204,33 +226,45 @@
       <div class="related-icon">📈</div>
       <div class="related-name">Среднее значение</div>
     </a></div>
+  <section class="seo-block page-meta">
+    <p class="page-updated">Обновлено: <time datetime="2026-12-16">16 декабря 2026</time> · Команда CalcSpace</p>
+  </section>
 </main>
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-grid">
       <div class="footer-brand"><div class="logo">Calc<span>Space</span></div>
-        <p>Бесплатные онлайн калькуляторы.</p>
+        <p>Бесплатные онлайн калькуляторы для повседневных задач: финансы, здоровье, ремонт, учёба.</p>
       </div>
-      <div class="footer-col"><h4>Финансы</h4>
+      <div class="footer-col">
+        <h4>Популярные</h4>
+        <a href="/ru/converter/currency/">Валюта (курс НБУ)</a>
         <a href="/ru/finance/mortgage/">Ипотека</a>
-        <a href="/ru/finance/vat/">НДС</a>
-        <a href="/ru/finance/">→</a>
-      </div>
-      <div class="footer-col"><h4>Математика</h4>
+        <a href="/ru/finance/salary/">Зарплата</a>
+        <a href="/ru/finance/fop/">Налоги ФЛП</a>
+        <a href="/ru/health/bmi/">ИМТ</a>
         <a href="/ru/math/percentage/">Проценты</a>
-        <a href="/ru/math/fractions/">Дроби</a>
-        <a href="/ru/math/power/">Степени</a>
-        <a href="/ru/math/">→</a>
+        <a href="/ru/construction/tiles/">Плитка</a>
       </div>
-      <div class="footer-col"><h4>Информация</h4>
+      <div class="footer-col">
+        <h4>Категории</h4>
+        <a href="/ru/finance/">Финансы</a>
+        <a href="/ru/health/">Здоровье</a>
+        <a href="/ru/construction/">Строительство</a>
+        <a href="/ru/math/">Математика</a>
+        <a href="/ru/converter/">Конвертеры</a>
+        <a href="/ru/other/">Другие</a>
+      </div>
+      <div class="footer-col">
+        <h4>Информация</h4>
         <a href="/ru/about/">О нас</a>
+        <a href="/ru/contact/">Контакты</a>
         <a href="/ru/privacy/">Конфиденциальность</a>
-        <a href="/sitemap.xml">Sitemap</a>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 CalcSpace.</span>
-      <div class="footer-langs"><a href="/uk/">🇺🇦 Українська</a><a href="/ru/">🇷🇺 Русский</a></div>
+      <span>© 2026 CalcSpace. Все права защищены.</span>
+      <div class="footer-langs"><a href="/uk/" hreflang="uk">🇺🇦 Українська</a><a href="/ru/" hreflang="ru">🇷🇺 Русский</a></div>
     </div>
   </div>
 </footer>

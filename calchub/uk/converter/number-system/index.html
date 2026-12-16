@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Конвертер систем числення онлайн — двійкова, hex</title>
+  <meta name="description" content="Переведення чисел між системами числення онлайн: двійкова, вісімкова, десяткова, шістнадцяткова та будь-яка основа від 2 до 36, без втрати точності.">
+  <link rel="canonical" href="https://calc-space.online/uk/converter/number-system/">
+  <link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/converter/number-system/">
+  <link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/converter/number-system/">
+  <link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/converter/number-system/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Конвертер систем числення">
+  <meta property="og:description" content="Переведення чисел між системами числення онлайн: двійкова, вісімкова, десяткова, шістнадцяткова та будь-яка основа від 2 до 36, без втрати точності.">
+  <meta property="og:url" content="https://calc-space.online/uk/converter/number-system/">
+  <meta property="og:site_name" content="CalcSpace">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://calc-space.online/assets/img/og/uk-converter-number-system.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Конвертер систем числення">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","dateModified":"2026-12-16","publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},"name":"Конвертер систем числення","url":"https://calc-space.online/uk/converter/number-system/","description":"Переведення чисел між системами числення онлайн: двійкова, вісімкова, десяткова, шістнадцяткова та будь-яка основа від 2 до 36, без втрати точності.","applicationCategory":"UtilitiesApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript","inLanguage":"uk","isAccessibleForFree":true,"featureList":["BIN, OCT, DEC, HEX одночасно","Будь-яка основа від 2 до 36","Довільно великі числа","Від'ємні числа"],"offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Як перевести число з десяткової системи в двійкову?","acceptedAnswer":{"@type":"Answer","text":"Ділимо число на 2 і записуємо остачі, доки частка не стане нулем, а потім читаємо остачі знизу вгору. Наприклад, 13: 13/2 = 6 ост. 1, 6/2 = 3 ост. 0, 3/2 = 1 ост. 1, 1/2 = 0 ост. 1 → 1101."}},{"@type":"Question","name":"Як перевести двійкове число в десяткове?","acceptedAnswer":{"@type":"Answer","text":"Кожну цифру множимо на 2 у степені її позиції (справа наліво, починаючи з нуля) і додаємо: 1101₂ = 1·8 + 1·4 + 0·2 + 1·1 = 13."}},{"@type":"Question","name":"Що означають літери A–F у шістнадцятковій системі?","acceptedAnswer":{"@type":"Answer","text":"Це цифри зі значеннями від 10 до 15: A = 10, B = 11, C = 12, D = 13, E = 14, F = 15. Так, FF₁₆ = 15 · 16 + 15 = 255. У системах з основою до 36 використовуються літери до Z."}},{"@type":"Question","name":"Де використовуються різні системи числення?","acceptedAnswer":{"@type":"Answer","text":"Двійкова — основа роботи комп'ютерів, шістнадцяткова — для запису кольорів (#FF8800), адрес пам'яті та байтів, вісімкова — для прав доступу до файлів у Linux (chmod 755)."}}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Головна","item":"https://calc-space.online/uk/"},{"@type":"ListItem","position":2,"name":"Конвертери","item":"https://calc-space.online/uk/converter/"},{"@type":"ListItem","position":3,"name":"Системи числення"}]}
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1a6eb5">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header-inner">
+    <a href="/uk/" class="logo" aria-label="Головна CalcSpace">Calc<span>Space</span></a>
+    <nav class="nav" id="mainNav">
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/finance/"><span class="dot" style="background:#1a6eb5"></span>Фінанси</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/finance/mortgage/">🏠 Іпотека</a>
+          <a href="/uk/finance/credit/">💳 Кредит</a>
+          <a href="/uk/finance/deposit/">🏦 Депозит</a>
+          <a href="/uk/finance/salary/">💵 Зарплата</a>
+          <a href="/uk/finance/vat/">🧾 ПДВ</a>
+          <a href="/uk/finance/fop/">🧑‍💼 Податки ФОП</a>
+          <a href="/uk/finance/customs/">🚗 Розмитнення авто</a>
+          <a href="/uk/finance/" class="dropdown-all">Усі фінансові →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/health/"><span class="dot" style="background:#c0392b"></span>Здоров'я</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/health/bmi/">⚖️ ІМТ</a>
+          <a href="/uk/health/calories/">🥗 Калорії</a>
+          <a href="/uk/health/weight/">📏 Ідеальна вага</a>
+          <a href="/uk/health/body-fat/">💪 Відсоток жиру</a>
+          <a href="/uk/health/pregnancy/">🤰 Вагітність</a>
+          <a href="/uk/health/ovulation/">🌸 Овуляція</a>
+          <a href="/uk/health/" class="dropdown-all">Усі медичні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/construction/"><span class="dot" style="background:#d35400"></span>Будівництво</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/construction/tiles/">🏗️ Плитка</a>
+          <a href="/uk/construction/concrete/">🧱 Бетон</a>
+          <a href="/uk/construction/floor/">📐 Ламінат</a>
+          <a href="/uk/construction/wallpaper/">🖼️ Шпалери</a>
+          <a href="/uk/construction/plaster/">🪣 Штукатурка</a>
+          <a href="/uk/construction/drywall/">🧰 Гіпсокартон</a>
+          <a href="/uk/construction/" class="dropdown-all">Усі будівельні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/math/"><span class="dot" style="background:#6c3483"></span>Математика</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/math/percentage/">📊 Відсотки</a>
+          <a href="/uk/math/fractions/">➗ Дроби</a>
+          <a href="/uk/math/proportion/">⚖️ Пропорції</a>
+          <a href="/uk/math/quadratic/">🧮 Квадратні рівняння</a>
+          <a href="/uk/math/power/">⚡ Степені та корені</a>
+          <a href="/uk/math/" class="dropdown-all">Усі математичні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/converter/" aria-current="true"><span class="dot" style="background:#0e7f6a"></span>Конвертери</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/converter/currency/">💱 Валюта (курс НБУ)</a>
+          <a href="/uk/converter/length/">📏 Довжина</a>
+          <a href="/uk/converter/weight/">⚖️ Вага</a>
+          <a href="/uk/converter/temperature/">🌡️ Температура</a>
+          <a href="/uk/converter/area/">📐 Площа</a>
+          <a href="/uk/converter/number-system/">💻 Системи числення</a>
+          <a href="/uk/converter/" class="dropdown-all">Усі конвертери →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/other/"><span class="dot" style="background:#7d6608"></span>Інші</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/other/fuel/">⛽ Витрата палива</a>
+          <a href="/uk/other/electricity/">⚡ Електроенергія</a>
+          <a href="/uk/other/date/">📅 Дати</a>
+          <a href="/uk/other/workdays/">🗓️ Робочі дні</a>
+          <a href="/uk/other/time/">⏱️ Калькулятор часу</a>
+          <a href="/uk/other/discount/">🏷️ Знижка</a>
+          <a href="/uk/other/" class="dropdown-all">Усі інші →</a>
+        </div></div>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switcher">
+        <button type="button" class="lang-current" aria-haspopup="true" aria-expanded="false" aria-label="Мова"><span class="lang-flag">🇺🇦</span>УКР<span class="arrow">▼</span></button>
+        <div class="lang-dropdown"><div class="lang-dropdown-inner">
+          <a class="lang-btn active" href="/uk/converter/number-system/" hreflang="uk" lang="uk"><span class="lang-flag">🇺🇦</span> Українська <span class="lang-check">✓</span></a>
+          <a class="lang-btn" href="/ru/converter/number-system/" hreflang="ru" lang="ru"><span class="lang-flag">🇷🇺</span> Русский</a>
+        </div></div>
+      </div>
+      <button type="button" class="burger" id="burger" aria-label="Меню" aria-controls="mainNav" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="breadcrumb-bar">
+  <nav class="breadcrumb">
+    <a href="/uk/">Головна</a><span class="sep">›</span>
+    <a href="/uk/converter/">Конвертери</a><span class="sep">›</span>
+    <span>Системи числення</span>
+  </nav>
+</div>
+<div style="background:linear-gradient(135deg,var(--converter-light),#fff);border-bottom:2px solid var(--converter-primary);padding:36px 24px 28px;">
+  <div style="max-width:1152px;margin:0 auto;">
+    <div style="font-size:44px;margin-bottom:10px;">💻</div>
+    <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--converter-primary);margin-bottom:8px;">Конвертер систем числення</h1>
+    <p style="font-size:16px;color:var(--text-mid);max-width:620px;">Переведення чисел між двійковою, вісімковою, десятковою, шістнадцятковою та іншими системами</p>
+  </div>
+</div>
+<main class="main">
+  <div class="calc-layout">
+    <div class="calc-card"><h2>Параметри</h2>
+      <div class="form-group"><label for="nIn">Число</label><input type="text" id="nIn" value="255" autocomplete="off" spellcheck="false" maxlength="200"></div>
+      <div class="form-group"><label for="nFrom">З системи числення</label><select id="nFrom"><option value="2">Двійкова (2)</option><option value="8">Вісімкова (8)</option><option value="10" selected>Десяткова (10)</option><option value="16">Шістнадцяткова (16)</option><option value="c">Інша основа…</option></select></div>
+      <div class="form-group" id="grpFromC"><label for="nFromC">Основа вихідної системи (2–36)</label><input type="number" id="nFromC" value="3" min="2" max="36" step="1"></div>
+      <div class="form-group"><label for="nTo">У систему числення</label><select id="nTo"><option value="2" selected>Двійкова (2)</option><option value="8">Вісімкова (8)</option><option value="10">Десяткова (10)</option><option value="16">Шістнадцяткова (16)</option><option value="c">Інша основа…</option></select></div>
+      <div class="form-group" id="grpToC"><label for="nToC">Основа цільової системи (2–36)</label><input type="number" id="nToC" value="3" min="2" max="36" step="1"></div>
+      <div id="cErr" style="display:none;color:#c0392b;font-size:14px;margin:4px 0 12px;"></div>
+      <button class="calc-btn" style="background:linear-gradient(135deg,var(--converter-primary),var(--converter-accent))" onclick="calc()">Перевести</button>
+    </div>
+    <div class="result-card"><h2>Результат</h2>
+      <div class="result-main" id="cResult" style="display:none;background:var(--converter-light);color:var(--converter-primary)">
+        <div class="result-label">Результат</div>
+        <div class="result-value" id="nOut">—</div>
+      </div>
+      <div class="result-row"><span>Двійкова (BIN)</span><span id="nBin">—</span></div>
+      <div class="result-row"><span>Вісімкова (OCT)</span><span id="nOct">—</span></div>
+      <div class="result-row"><span>Десяткова (DEC)</span><span id="nDec">—</span></div>
+      <div class="result-row"><span>Шістнадцяткова (HEX)</span><span id="nHex">—</span></div>
+
+    </div>
+  </div>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Часті запитання</h2>
+    <div class="faq-item">
+      <div class="faq-question">Як перевести число з десяткової системи в двійкову?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Ділимо число на 2 і записуємо остачі, доки частка не стане нулем, а потім читаємо остачі знизу вгору. Наприклад, 13: 13/2 = 6 ост. 1, 6/2 = 3 ост. 0, 3/2 = 1 ост. 1, 1/2 = 0 ост. 1 → 1101.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Як перевести двійкове число в десяткове?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Кожну цифру множимо на 2 у степені її позиції (справа наліво, починаючи з нуля) і додаємо: 1101₂ = 1·8 + 1·4 + 0·2 + 1·1 = 13.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Що означають літери A–F у шістнадцятковій системі?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Це цифри зі значеннями від 10 до 15: A = 10, B = 11, C = 12, D = 13, E = 14, F = 15. Так, FF₁₆ = 15 · 16 + 15 = 255. У системах з основою до 36 використовуються літери до Z.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Де використовуються різні системи числення?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Двійкова — основа роботи комп'ютерів, шістнадцяткова — для запису кольорів (#FF8800), адрес пам'яті та байтів, вісімкова — для прав доступу до файлів у Linux (chmod 755).</div>
+    </div>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Таблиця відповідності систем числення</h2>
+    <div style="overflow-x:auto;margin-bottom:16px">
+      <table style="width:100%;border-collapse:collapse;font-size:14px">
+        <thead><tr style="background:var(--converter-primary);color:#fff"><th style="padding:12px 16px;text-align:left">Десяткова</th><th style="padding:12px 16px;text-align:left">Двійкова</th><th style="padding:12px 16px;text-align:left">Вісімкова</th><th style="padding:12px 16px;text-align:left">Шістнадцяткова</th></tr></thead>
+        <tbody>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">1</td><td style="padding:11px 16px">1</td><td style="padding:11px 16px">1</td><td style="padding:11px 16px">1</td></tr>
+          <tr style="background:var(--bg-page)"><td style="padding:11px 16px;font-weight:700">2</td><td style="padding:11px 16px">10</td><td style="padding:11px 16px">2</td><td style="padding:11px 16px">2</td></tr>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">7</td><td style="padding:11px 16px">111</td><td style="padding:11px 16px">7</td><td style="padding:11px 16px">7</td></tr>
+          <tr style="background:var(--bg-page)"><td style="padding:11px 16px;font-weight:700">8</td><td style="padding:11px 16px">1000</td><td style="padding:11px 16px">10</td><td style="padding:11px 16px">8</td></tr>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">10</td><td style="padding:11px 16px">1010</td><td style="padding:11px 16px">12</td><td style="padding:11px 16px">A</td></tr>
+          <tr style="background:var(--bg-page)"><td style="padding:11px 16px;font-weight:700">15</td><td style="padding:11px 16px">1111</td><td style="padding:11px 16px">17</td><td style="padding:11px 16px">F</td></tr>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">16</td><td style="padding:11px 16px">1 0000</td><td style="padding:11px 16px">20</td><td style="padding:11px 16px">10</td></tr>
+          <tr style="background:var(--bg-page)"><td style="padding:11px 16px;font-weight:700">100</td><td style="padding:11px 16px">110 0100</td><td style="padding:11px 16px">144</td><td style="padding:11px 16px">64</td></tr>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">255</td><td style="padding:11px 16px">1111 1111</td><td style="padding:11px 16px">377</td><td style="padding:11px 16px">FF</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Як користуватися конвертером</h2>
+    <p>Введіть ціле число, оберіть систему, в якій його записано, і систему, в яку потрібно перевести. Калькулятор одразу покаже результат і запис числа у чотирьох найпоширеніших системах. Префікси 0x, 0b і 0o можна не прибирати — вони розпізнаються автоматично. Обчислення виконуються з довільною точністю, тому можна перекладати навіть дуже великі числа.</p>
+  </section>
+  <h2 class="section-title">Схожі калькулятори</h2>
+  <div class="related-grid" style="margin-bottom:48px;">
+    <a href="/uk/converter/roman/" class="related-card">
+      <div class="related-icon">🏛️</div>
+      <div class="related-name">Римські цифри</div>
+    </a>
+    <a href="/uk/math/power/" class="related-card">
+      <div class="related-icon">√</div>
+      <div class="related-name">Степені та корені</div>
+    </a>
+    <a href="/uk/math/prime/" class="related-card">
+      <div class="related-icon">🔢</div>
+      <div class="related-name">Прості числа</div>
+    </a>
+    <a href="/uk/math/fractions/" class="related-card">
+      <div class="related-icon">➗</div>
+      <div class="related-name">Дроби</div>
+    </a>
+  </div>
+  <section class="seo-block page-meta">
+    <p class="page-updated">Оновлено: <time datetime="2026-12-16">16 грудня 2026</time> · Команда CalcSpace</p>
+  </section>
+</main>
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="logo">Calc<span>Space</span></div>
+        <p>Безкоштовні онлайн калькулятори для щоденних задач: фінанси, здоров'я, ремонт, навчання.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Популярні</h4>
+        <a href="/uk/converter/currency/">Валюта (курс НБУ)</a>
+        <a href="/uk/finance/mortgage/">Іпотека</a>
+        <a href="/uk/finance/salary/">Зарплата</a>
+        <a href="/uk/finance/fop/">Податки ФОП</a>
+        <a href="/uk/health/bmi/">ІМТ</a>
+        <a href="/uk/math/percentage/">Відсотки</a>
+        <a href="/uk/construction/tiles/">Плитка</a>
+      </div>
+      <div class="footer-col">
+        <h4>Категорії</h4>
+        <a href="/uk/finance/">Фінанси</a>
+        <a href="/uk/health/">Здоров'я</a>
+        <a href="/uk/construction/">Будівництво</a>
+        <a href="/uk/math/">Математика</a>
+        <a href="/uk/converter/">Конвертери</a>
+        <a href="/uk/other/">Інші</a>
+      </div>
+      <div class="footer-col">
+        <h4>Інформація</h4>
+        <a href="/uk/about/">Про нас</a>
+        <a href="/uk/contact/">Контакти</a>
+        <a href="/uk/privacy/">Конфіденційність</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CalcSpace. Усі права захищені.</span>
+      <div class="footer-langs"><a href="/uk/" hreflang="uk">🇺🇦 Українська</a><a href="/ru/" hreflang="ru">🇷🇺 Русский</a></div>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/main.js"></script>
+<script>
+var T={"err":"Число містить цифри, яких немає в обраній системі числення. Підтримуються цілі числа.","errB":"Основа має бути від 2 до 36."};
+var LOC='uk-UA';
+function fmt(n,d){d=d||0;return Number(n).toLocaleString(LOC,{minimumFractionDigits:d,maximumFractionDigits:d});}
+function val(id){var e=document.getElementById(id);return e?parseFloat(String(e.value).replace(',','.')):NaN;}
+function setT(id,t){var e=document.getElementById(id);if(e)e.textContent=t;}
+function show(id,on){var e=document.getElementById(id);if(e)e.style.display=on?'':'none';}
+function err(msg){var e=document.getElementById('cErr');e.textContent=msg||'';e.style.display=msg?'block':'none';if(msg)document.getElementById('cResult').style.display='none';return !msg;}
+function done(){document.getElementById('cResult').style.display='block';}
+
+function tg(){show('grpFromC',document.getElementById('nFrom').value==='c');show('grpToC',document.getElementById('nTo').value==='c');}
+['nFrom','nTo'].forEach(function(id){document.getElementById(id).addEventListener('change',tg);});tg();
+var DG='0123456789abcdefghijklmnopqrstuvwxyz';
+function base(sel,c){var v=document.getElementById(sel).value;return v==='c'?Math.round(val(c)):+v;}
+function parse(s,b){s=s.trim().toLowerCase().replace(/[\s_]/g,'');var neg=false;if(s[0]==='-'||s[0]==='−'){neg=true;s=s.slice(1);}
+  if(b===16)s=s.replace(/^0x/,'');else if(b===2)s=s.replace(/^0b/,'');else if(b===8)s=s.replace(/^0o/,'');
+  if(!s)return null;var r=0n,B=BigInt(b);for(var i=0;i<s.length;i++){var d=DG.indexOf(s[i]);if(d<0||d>=b)return null;r=r*B+BigInt(d);}return neg?-r:r;}
+function fmtB(x,b){var neg=x<0n;if(neg)x=-x;var s=x.toString(b).toUpperCase();if(b===2)s=s.replace(/\B(?=(\d{4})+$)/g,' ');return (neg?'−':'')+s;}
+function calc(){
+  var bf=base('nFrom','nFromC'),bt=base('nTo','nToC');if(!(bf>=2&&bf<=36&&bt>=2&&bt<=36))return err(T.errB);
+  var x=parse(document.getElementById('nIn').value,bf);if(x===null)return err(T.err);
+  err('');done();
+  setT('nOut',fmtB(x,bt)+' ('+bt+')');setT('nBin',fmtB(x,2));setT('nOct',fmtB(x,8));setT('nDec',x.toLocaleString(LOC).replace('-','−'));setT('nHex',fmtB(x,16));
+}
+</script>
+</body>
+</html>

@@ -18,11 +18,18 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Калькулятор краски">
+  <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"WebApplication","name":"Калькулятор краски","url":"https://calc-space.online/ru/construction/paint/","applicationCategory":"UtilitiesApplication","inLanguage":"ru","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0"}}
+  {"@context":"https://schema.org","@type":"WebApplication", "dateModified":"2026-12-16", "publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},"name":"Калькулятор краски","url":"https://calc-space.online/ru/construction/paint/","applicationCategory":"UtilitiesApplication","inLanguage":"ru","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0"}}
   </script>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Какой расход краски на 1 м²?","acceptedAnswer":{"@type":"Answer","text":"Стандартная водоэмульсионная краска — 100–150 мл/м² за слой. Для 2 слоёв — 200–300 мл/м²."}},{"@type":"Question","name":"Сколько слоёв краски нужно?","acceptedAnswer":{"@type":"Answer","text":"Минимум 2 слоя. При перекраске тёмного в светлый — 3 слоя."}},{"@type":"Question","name":"Как рассчитать площадь стен?","acceptedAnswer":{"@type":"Answer","text":"Периметр × высота потолка − площадь дверей и окон."}}]}
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+    {"@type":"Question","name":"Какой расход краски на 1 м²?","acceptedAnswer":{"@type":"Answer","text":"Расход зависит от типа краски: водоэмульсионная — 100–130 мл/м² на слой, фасадная — 150 мл/м², текстурная — 200 мл/м². Для 2 слоёв стандартной краски расход составляет 200–260 мл/м². Точный расход всегда указывает производитель на упаковке."}},
+    {"@type":"Question","name":"Сколько слоёв краски нужно?","acceptedAnswer":{"@type":"Answer","text":"Минимум 2 слоя для равномерного покрытия. При перекраске тёмной поверхности в светлую — 3 слоя. Первый слой наносят после грунтования, каждый следующий — после полного высыхания предыдущего (обычно 2–4 часа)."}},
+    {"@type":"Question","name":"Как рассчитать площадь стен под покраску?","acceptedAnswer":{"@type":"Answer","text":"Площадь стен = периметр комнаты × высота потолка − площадь дверей и окон. Например, комната 5×4 м с высотой 2,7 м: периметр 18 м × 2,7 м = 48,6 м². Минус 5 м² проёмов = 43,6 м² под покраску."}},
+    {"@type":"Question","name":"Нужно ли грунтовать стены перед покраской?","acceptedAnswer":{"@type":"Answer","text":"Да, грунтование обязательно. Грунтовка уменьшает расход краски на 10–15%, улучшает адгезию и предотвращает отслаивание. Для гипсокартона и новой штукатурки — обязательно. Для повторной покраски хорошо подготовленной поверхности — желательно."}},
+    {"@type":"Question","name":"Какую краску выбрать для комнаты?","acceptedAnswer":{"@type":"Answer","text":"Для стен в гостиной и спальне — водоэмульсионная матовая или полуматовая. Для кухни и ванной — влагостойкая полуглянцевая. Для фасада — фасадная с защитой от UV и влаги. Для декора — текстурная или структурная краска."}}
+  ]}
   </script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -31,89 +38,100 @@
     {"@type":"ListItem","position":3,"name":"Калькулятор краски"}
   ]}
   </script>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1a6eb5">
   <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body>
 <header class="header">
   <div class="header-inner">
-    <a href="/ru/" class="logo">Calc<span>Space</span></a>
+    <a href="/ru/" class="logo" aria-label="Главная CalcSpace">Calc<span>Space</span></a>
     <nav class="nav" id="mainNav">
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#1a6eb5"></span>Финансы</div>
+        <a class="nav-link" href="/ru/finance/"><span class="dot" style="background:#1a6eb5"></span>Финансы</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/ru/finance/mortgage/">🏠 Ипотека</a>
           <a href="/ru/finance/credit/">💳 Кредит</a>
-          <a href="/ru/finance/vat/">🧾 НДС</a>
-          <a href="/ru/finance/salary/">💵 Зарплата</a>
           <a href="/ru/finance/deposit/">🏦 Депозит</a>
-          <a href="/ru/finance/">→</a>
+          <a href="/ru/finance/salary/">💵 Зарплата</a>
+          <a href="/ru/finance/vat/">🧾 НДС</a>
+          <a href="/ru/finance/fop/">🧑‍💼 Налоги ФЛП</a>
+          <a href="/ru/finance/customs/">🚗 Растаможка авто</a>
+          <a href="/ru/finance/" class="dropdown-all">Все финансовые →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#c0392b"></span>Здоровье</div>
+        <a class="nav-link" href="/ru/health/"><span class="dot" style="background:#c0392b"></span>Здоровье</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/ru/health/bmi/">⚖️ ИМТ</a>
           <a href="/ru/health/calories/">🥗 Калории</a>
+          <a href="/ru/health/weight/">📏 Идеальный вес</a>
+          <a href="/ru/health/body-fat/">💪 Процент жира</a>
           <a href="/ru/health/pregnancy/">🤰 Беременность</a>
-          <a href="/ru/health/">→</a>
+          <a href="/ru/health/ovulation/">🌸 Овуляция</a>
+          <a href="/ru/health/" class="dropdown-all">Все медицинские →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#d35400"></span>Строительство</div>
+        <a class="nav-link" href="/ru/construction/" aria-current="true"><span class="dot" style="background:#d35400"></span>Строительство</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/ru/construction/tiles/">🏗️ Плитка</a>
           <a href="/ru/construction/concrete/">🧱 Бетон</a>
-          <a href="/ru/construction/paint/">🎨 Краска</a>
-          <a href="/ru/construction/brick/">🧱 Кирпич</a>
+          <a href="/ru/construction/floor/">📐 Ламинат</a>
           <a href="/ru/construction/wallpaper/">🖼️ Обои</a>
-          <a href="/ru/construction/area/">📐 Площадь</a>
-          <a href="/ru/construction/floor/">🪵 Ламинат</a>
-          <a href="/ru/construction/">→</a>
+          <a href="/ru/construction/plaster/">🪣 Штукатурка</a>
+          <a href="/ru/construction/drywall/">🧰 Гипсокартон</a>
+          <a href="/ru/construction/" class="dropdown-all">Все строительные →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#6c3483"></span>Математика</div>
+        <a class="nav-link" href="/ru/math/"><span class="dot" style="background:#6c3483"></span>Математика</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/ru/math/percentage/">📊 Проценты</a>
           <a href="/ru/math/fractions/">➗ Дроби</a>
-          <a href="/ru/math/power/">⚡ Степени</a>
-          <a href="/ru/math/prime/">🔢 Простые числа</a>
-          <a href="/ru/math/">→</a>
+          <a href="/ru/math/proportion/">⚖️ Пропорции</a>
+          <a href="/ru/math/quadratic/">🧮 Квадратные уравнения</a>
+          <a href="/ru/math/power/">⚡ Степени и корни</a>
+          <a href="/ru/math/" class="dropdown-all">Все математические →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#0e7f6a"></span>Конвертеры</div>
+        <a class="nav-link" href="/ru/converter/"><span class="dot" style="background:#0e7f6a"></span>Конвертеры</a>
         <div class="dropdown"><div class="dropdown-inner">
-          <a href="/ru/converter/temperature/">🌡️ Температура</a>
+          <a href="/ru/converter/currency/">💱 Валюта (курс НБУ)</a>
           <a href="/ru/converter/length/">📏 Длина</a>
+          <a href="/ru/converter/weight/">⚖️ Вес</a>
+          <a href="/ru/converter/temperature/">🌡️ Температура</a>
           <a href="/ru/converter/area/">📐 Площадь</a>
-          <a href="/ru/converter/speed/">🚀 Скорость</a>
-          <a href="/ru/converter/time/">⏰ Время</a>
-          <a href="/ru/converter/">→</a>
+          <a href="/ru/converter/number-system/">💻 Системы счисления</a>
+          <a href="/ru/converter/" class="dropdown-all">Все конвертеры →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#7d6608"></span>Другие</div>
+        <a class="nav-link" href="/ru/other/"><span class="dot" style="background:#7d6608"></span>Другие</a>
         <div class="dropdown"><div class="dropdown-inner">
-          <a href="/ru/other/discount/">🏷️ Скидка</a>
-          <a href="/ru/other/fuel/">⛽ Топливо</a>
+          <a href="/ru/other/fuel/">⛽ Расход топлива</a>
+          <a href="/ru/other/electricity/">⚡ Электроэнергия</a>
           <a href="/ru/other/date/">📅 Даты</a>
-          <a href="/ru/other/electricity/">⚡ Электрика</a>
-          <a href="/ru/other/tip/">🍽️ Чаевые</a>
-          <a href="/ru/other/gpa/">🎓 Средний балл</a>
-          <a href="/ru/other/">→</a>
+          <a href="/ru/other/workdays/">🗓️ Рабочие дни</a>
+          <a href="/ru/other/time/">⏱️ Калькулятор времени</a>
+          <a href="/ru/other/discount/">🏷️ Скидка</a>
+          <a href="/ru/other/" class="dropdown-all">Все другие →</a>
         </div></div>
       </div>
     </nav>
     <div class="header-actions">
       <div class="lang-switcher">
-        <div class="lang-current"><span class="lang-flag">🇷🇺</span>РУС<span class="arrow">▼</span></div>
+        <button type="button" class="lang-current" aria-haspopup="true" aria-expanded="false" aria-label="Язык"><span class="lang-flag">🇷🇺</span>РУС<span class="arrow">▼</span></button>
         <div class="lang-dropdown"><div class="lang-dropdown-inner">
-          <a class="lang-btn" href="/uk/construction/paint/"><span class="lang-flag">🇺🇦</span> Українська </a>
-          <a class="lang-btn active" href="/ru/construction/paint/"><span class="lang-flag">🇷🇺</span> Русский <span class="lang-check">✓</span></a>
+          <a class="lang-btn" href="/uk/construction/paint/" hreflang="uk" lang="uk"><span class="lang-flag">🇺🇦</span> Українська</a>
+          <a class="lang-btn active" href="/ru/construction/paint/" hreflang="ru" lang="ru"><span class="lang-flag">🇷🇺</span> Русский <span class="lang-check">✓</span></a>
         </div></div>
       </div>
-      <div class="burger" id="burger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+      <button type="button" class="burger" id="burger" aria-label="Меню" aria-controls="mainNav" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
     </div>
   </div>
 </header>
@@ -125,7 +143,7 @@
   </nav>
 </div>
 <div style="background:linear-gradient(135deg,var(--construction-light),#fff);border-bottom:2px solid var(--construction-primary);padding:36px 24px 28px;">
-  <div style="max-width:1200px;margin:0 auto;">
+  <div style="max-width:1152px;margin:0 auto;">
     <div style="font-size:44px;margin-bottom:10px;">🎨</div>
     <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--construction-primary);margin-bottom:8px;">Калькулятор краски</h1>
     <p style="font-size:16px;color:var(--text-mid);max-width:580px;">Количество краски для стен и потолка</p>
@@ -155,22 +173,40 @@
       <div class="result-row"><span>Общий расход</span><span id="ptTotal">—</span></div>
       <div class="result-row"><span>На один слой</span><span id="ptPerLayer">—</span></div></div>
   </div>
-  <section class="seo-block" style="margin-bottom:40px;">
+  <section class="seo-block" style="margin-bottom:40px;" aria-label="О калькуляторе краски">
+    <h2>Калькулятор краски для стен и потолка онлайн</h2>
+    <p>Онлайн калькулятор краски поможет точно рассчитать количество банок для покраски стен, потолка или фасада. Введите площадь поверхности, выберите тип краски и количество слоёв — и узнайте, сколько литров и банок нужно купить.</p>
+    <p>Калькулятор учитывает расход для разных типов краски: водоэмульсионной, стандартной, фасадной и текстурной. Вы можете выбрать удобный объём тары — 1, 3, 5 или 10 литров. Это поможет избежать переплаты за лишний материал или нехватки краски в процессе ремонта.</p>
+  </section>
+
+  <section class="seo-block" style="margin-bottom:40px;" aria-label="Частые вопросы о расчёте краски">
     <h2>Частые вопросы</h2>
+
     <div class="faq-item">
       <div class="faq-question">Какой расход краски на 1 м²?<span class="faq-arrow">▼</span></div>
-      <div class="faq-answer">Стандартная водоэмульсионная краска — 100–150 мл/м² за слой. Для 2 слоёв — 200–300 мл/м².</div>
+      <div class="faq-answer">Расход зависит от типа краски: водоэмульсионная — 100–130 мл/м² на слой, фасадная — 150 мл/м², текстурная — 200 мл/м². Для 2 слоёв стандартной краски расход составляет 200–260 мл/м². Точный расход всегда указывает производитель на упаковке.</div>
     </div>
+
     <div class="faq-item">
       <div class="faq-question">Сколько слоёв краски нужно?<span class="faq-arrow">▼</span></div>
-      <div class="faq-answer">Минимум 2 слоя. При перекраске тёмного в светлый — 3 слоя.</div>
+      <div class="faq-answer">Минимум 2 слоя для равномерного покрытия. При перекраске тёмной поверхности в светлую — 3 слоя. Первый слой наносят после грунтования, каждый следующий — после полного высыхания предыдущего (обычно 2–4 часа).</div>
     </div>
+
     <div class="faq-item">
-      <div class="faq-question">Как рассчитать площадь стен?<span class="faq-arrow">▼</span></div>
-      <div class="faq-answer">Периметр × высота потолка − площадь дверей и окон.</div>
+      <div class="faq-question">Как рассчитать площадь стен под покраску?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Площадь стен = периметр комнаты × высота потолка − площадь дверей и окон. Например, комната 5×4 м с высотой 2,7 м: периметр 18 м × 2,7 м = 48,6 м². Минус 5 м² проёмов = 43,6 м² под покраску.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">Нужно ли грунтовать стены перед покраской?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Да, грунтование обязательно. Грунтовка уменьшает расход краски на 10–15%, улучшает адгезию и предотвращает отслаивание. Для гипсокартона и новой штукатурки — обязательно. Для повторной покраски хорошо подготовленной поверхности — желательно.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">Какую краску выбрать для комнаты?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Для стен в гостиной и спальне — водоэмульсионная матовая или полуматовая. Для кухни и ванной — влагостойкая полуглянцевая. Для фасада — фасадная с защитой от UV и влаги. Для декора — текстурная или структурная краска.</div>
     </div>
   </section>
-  <section class="seo-block" style="margin-bottom:40px;"><h2>Калькулятор краски онлайн</h2><p>Рассчитайте количество банок краски для стен и потолка.</p></section>
   <h2 class="section-title">Похожие калькуляторы</h2>
   <div class="related-grid" style="margin-bottom:48px;">    <a href="/ru/construction/tiles/" class="related-card">
       <div class="related-icon">🏗️</div>
@@ -188,34 +224,45 @@
       <div class="related-icon">🧱</div>
       <div class="related-name">Бетон</div>
     </a></div>
+  <section class="seo-block page-meta">
+    <p class="page-updated">Обновлено: <time datetime="2026-12-16">16 декабря 2026</time> · Команда CalcSpace</p>
+  </section>
 </main>
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-grid">
       <div class="footer-brand"><div class="logo">Calc<span>Space</span></div>
-        <p>Бесплатные онлайн калькуляторы.</p>
+        <p>Бесплатные онлайн калькуляторы для повседневных задач: финансы, здоровье, ремонт, учёба.</p>
       </div>
-      <div class="footer-col"><h4>Финансы</h4>
+      <div class="footer-col">
+        <h4>Популярные</h4>
+        <a href="/ru/converter/currency/">Валюта (курс НБУ)</a>
         <a href="/ru/finance/mortgage/">Ипотека</a>
-        <a href="/ru/finance/vat/">НДС</a>
         <a href="/ru/finance/salary/">Зарплата</a>
-        <a href="/ru/finance/">Все →</a>
-      </div>
-      <div class="footer-col"><h4>Строительство</h4>
+        <a href="/ru/finance/fop/">Налоги ФЛП</a>
+        <a href="/ru/health/bmi/">ИМТ</a>
+        <a href="/ru/math/percentage/">Проценты</a>
         <a href="/ru/construction/tiles/">Плитка</a>
-        <a href="/ru/construction/concrete/">Бетон</a>
-        <a href="/ru/construction/paint/">Краска</a>
-        <a href="/ru/construction/">Все →</a>
       </div>
-      <div class="footer-col"><h4>Информация</h4>
+      <div class="footer-col">
+        <h4>Категории</h4>
+        <a href="/ru/finance/">Финансы</a>
+        <a href="/ru/health/">Здоровье</a>
+        <a href="/ru/construction/">Строительство</a>
+        <a href="/ru/math/">Математика</a>
+        <a href="/ru/converter/">Конвертеры</a>
+        <a href="/ru/other/">Другие</a>
+      </div>
+      <div class="footer-col">
+        <h4>Информация</h4>
         <a href="/ru/about/">О нас</a>
+        <a href="/ru/contact/">Контакты</a>
         <a href="/ru/privacy/">Конфиденциальность</a>
-        <a href="/sitemap.xml">Sitemap</a>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 CalcSpace.</span>
-      <div class="footer-langs"><a href="/uk/">🇺🇦 Українська</a><a href="/ru/">🇷🇺 Русский</a></div>
+      <span>© 2026 CalcSpace. Все права защищены.</span>
+      <div class="footer-langs"><a href="/uk/" hreflang="uk">🇺🇦 Українська</a><a href="/ru/" hreflang="ru">🇷🇺 Русский</a></div>
     </div>
   </div>
 </footer>

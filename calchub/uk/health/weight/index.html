@@ -34,8 +34,7 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:site" content="@calcspace">
-  <meta name="twitter:title" content="Калькулятор ідеальної ваги онлайн 2026 — формули Брока, Девіна та ІМТ | CalcSpace">
+  <meta name="twitter:title" content="Калькулятор ідеальної ваги онлайн — формули Брока, Девіна та ІМТ | CalcSpace">
   <meta name="twitter:description" content="Розрахуйте ідеальну вагу тіла онлайн і безкоштовно за формулами Брока, Девіна та ІМТ.">
   <meta name="twitter:image" content="https://calc-space.online/assets/img/og/uk-health-weight.png">
   <meta name="twitter:image:alt" content="Калькулятор ідеальної ваги — CalcSpace">
@@ -44,7 +43,7 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebApplication",
+    "@type": "WebApplication", "dateModified":"2026-12-16", "publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},
     "name": "Калькулятор ідеальної ваги онлайн",
     "url": "https://calc-space.online/uk/health/weight/",
     "applicationCategory": "HealthApplication",
@@ -117,47 +116,6 @@
   </script>
 
   <!-- Schema: HowTo -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "HowTo",
-    "name": "Як розрахувати ідеальну вагу онлайн",
-    "description": "Покрокова інструкція для розрахунку ідеальної ваги за допомогою калькулятора CalcSpace.",
-    "totalTime": "PT1M",
-    "tool": [
-      {
-        "@type": "HowToTool",
-        "name": "Калькулятор ідеальної ваги CalcSpace"
-      }
-    ],
-    "step": [
-      {
-        "@type": "HowToStep",
-        "position": 1,
-        "name": "Введіть зріст",
-        "text": "Вкажіть ваш зріст у сантиметрах у відповідне поле калькулятора."
-      },
-      {
-        "@type": "HowToStep",
-        "position": 2,
-        "name": "Оберіть стать",
-        "text": "Виберіть чоловічу або жіночу стать — це впливає на розрахунок за всіма формулами."
-      },
-      {
-        "@type": "HowToStep",
-        "position": 3,
-        "name": "Оберіть тип статури",
-        "text": "Вкажіть тип статури: дрібна (астенічна), середня (нормостенічна) або велика (гіперстенічна)."
-      },
-      {
-        "@type": "HowToStep",
-        "position": 4,
-        "name": "Натисніть «Розрахувати вагу»",
-        "text": "Калькулятор миттєво покаже ідеальну вагу за формулами Брока і Девіна, а також норму за ІМТ."
-      }
-    ]
-  }
-  </script>
 
   <!-- Schema: BreadcrumbList -->
   <script type="application/ld+json">
@@ -172,80 +130,100 @@
   }
   </script>
 
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1a6eb5">
   <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body>
 <header class="header">
   <div class="header-inner">
-    <a href="/uk/" class="logo">Calc<span>Space</span></a>
+    <a href="/uk/" class="logo" aria-label="Головна CalcSpace">Calc<span>Space</span></a>
     <nav class="nav" id="mainNav">
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#1a6eb5"></span>Фінанси</div>
+        <a class="nav-link" href="/uk/finance/"><span class="dot" style="background:#1a6eb5"></span>Фінанси</a>
         <div class="dropdown"><div class="dropdown-inner">
-          <a href="/uk/finance/mortgage/">🏠 Іпотечний калькулятор</a>
-          <a href="/uk/finance/credit/">💳 Кредитний калькулятор</a>
-          <a href="/uk/finance/deposit/">🏦 Калькулятор депозиту</a>
-          <a href="/uk/finance/vat/">🧾 Калькулятор ПДВ</a>
-          <a href="/uk/finance/salary/">💵 Калькулятор зарплати</a>
-          <a href="/uk/finance/leasing/">🚗 Калькулятор лізингу</a>
-          <a href="/uk/finance/">Всі фінансові →</a>
+          <a href="/uk/finance/mortgage/">🏠 Іпотека</a>
+          <a href="/uk/finance/credit/">💳 Кредит</a>
+          <a href="/uk/finance/deposit/">🏦 Депозит</a>
+          <a href="/uk/finance/salary/">💵 Зарплата</a>
+          <a href="/uk/finance/vat/">🧾 ПДВ</a>
+          <a href="/uk/finance/fop/">🧑‍💼 Податки ФОП</a>
+          <a href="/uk/finance/customs/">🚗 Розмитнення авто</a>
+          <a href="/uk/finance/" class="dropdown-all">Усі фінансові →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#c0392b"></span>Здоров'я</div>
+        <a class="nav-link" href="/uk/health/" aria-current="true"><span class="dot" style="background:#c0392b"></span>Здоров'я</a>
         <div class="dropdown"><div class="dropdown-inner">
-          <a href="/uk/health/bmi/">⚖️ Калькулятор ІМТ</a>
-          <a href="/uk/health/calories/">🥗 Калькулятор калорій</a>
+          <a href="/uk/health/bmi/">⚖️ ІМТ</a>
+          <a href="/uk/health/calories/">🥗 Калорії</a>
           <a href="/uk/health/weight/">📏 Ідеальна вага</a>
-          <a href="/uk/health/pregnancy/">🤰 Калькулятор вагітності</a>
-          <a href="/uk/health/water/">💧 Норма води</a>
-          <a href="/uk/health/pulse/">❤️ Калькулятор пульсу</a>
-          <a href="/uk/health/age/">🎂 Калькулятор віку</a>
-          <a href="/uk/health/">Всі медичні →</a>
+          <a href="/uk/health/body-fat/">💪 Відсоток жиру</a>
+          <a href="/uk/health/pregnancy/">🤰 Вагітність</a>
+          <a href="/uk/health/ovulation/">🌸 Овуляція</a>
+          <a href="/uk/health/" class="dropdown-all">Усі медичні →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#d35400"></span>Будівництво</div>
+        <a class="nav-link" href="/uk/construction/"><span class="dot" style="background:#d35400"></span>Будівництво</a>
         <div class="dropdown"><div class="dropdown-inner">
-          <a href="/uk/construction/tiles/">🏗️ Калькулятор плитки</a>
-          <a href="/uk/construction/concrete/">🧱 Калькулятор бетону</a>
-          <a href="/uk/construction/paint/">🎨 Калькулятор фарби</a>
-          <a href="/uk/construction/brick/">🧱 Калькулятор цегли</a>
-          <a href="/uk/construction/floor/">🪵 Ламінат</a>
-          <a href="/uk/construction/">Всі будівельні →</a>
+          <a href="/uk/construction/tiles/">🏗️ Плитка</a>
+          <a href="/uk/construction/concrete/">🧱 Бетон</a>
+          <a href="/uk/construction/floor/">📐 Ламінат</a>
+          <a href="/uk/construction/wallpaper/">🖼️ Шпалери</a>
+          <a href="/uk/construction/plaster/">🪣 Штукатурка</a>
+          <a href="/uk/construction/drywall/">🧰 Гіпсокартон</a>
+          <a href="/uk/construction/" class="dropdown-all">Усі будівельні →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#6c3483"></span>Математика</div>
+        <a class="nav-link" href="/uk/math/"><span class="dot" style="background:#6c3483"></span>Математика</a>
         <div class="dropdown"><div class="dropdown-inner">
-          <a href="/uk/math/percentage/">📊 Калькулятор відсотків</a>
-          <a href="/uk/math/fractions/">➗ Калькулятор дробів</a>
+          <a href="/uk/math/percentage/">📊 Відсотки</a>
+          <a href="/uk/math/fractions/">➗ Дроби</a>
+          <a href="/uk/math/proportion/">⚖️ Пропорції</a>
+          <a href="/uk/math/quadratic/">🧮 Квадратні рівняння</a>
           <a href="/uk/math/power/">⚡ Степені та корені</a>
-          <a href="/uk/math/prime/">🔢 Прості числа</a>
-          <a href="/uk/math/">Всі математичні →</a>
+          <a href="/uk/math/" class="dropdown-all">Усі математичні →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#0e7f6a"></span>Конвертери</div>
+        <a class="nav-link" href="/uk/converter/"><span class="dot" style="background:#0e7f6a"></span>Конвертери</a>
         <div class="dropdown"><div class="dropdown-inner">
-          <a href="/uk/converter/temperature/">🌡️ Конвертер температур</a>
-          <a href="/uk/converter/length/">📏 Конвертер довжини</a>
+          <a href="/uk/converter/currency/">💱 Валюта (курс НБУ)</a>
+          <a href="/uk/converter/length/">📏 Довжина</a>
+          <a href="/uk/converter/weight/">⚖️ Вага</a>
+          <a href="/uk/converter/temperature/">🌡️ Температура</a>
           <a href="/uk/converter/area/">📐 Площа</a>
-          <a href="/uk/converter/speed/">🚀 Швидкість</a>
-          <a href="/uk/converter/time/">⏰ Час</a>
-          <a href="/uk/converter/">Всі конвертери →</a>
+          <a href="/uk/converter/number-system/">💻 Системи числення</a>
+          <a href="/uk/converter/" class="dropdown-all">Усі конвертери →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/other/"><span class="dot" style="background:#7d6608"></span>Інші</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/other/fuel/">⛽ Витрата палива</a>
+          <a href="/uk/other/electricity/">⚡ Електроенергія</a>
+          <a href="/uk/other/date/">📅 Дати</a>
+          <a href="/uk/other/workdays/">🗓️ Робочі дні</a>
+          <a href="/uk/other/time/">⏱️ Калькулятор часу</a>
+          <a href="/uk/other/discount/">🏷️ Знижка</a>
+          <a href="/uk/other/" class="dropdown-all">Усі інші →</a>
         </div></div>
       </div>
     </nav>
     <div class="header-actions">
       <div class="lang-switcher">
-        <div class="lang-current"><span class="lang-flag">🇺🇦</span>УКР<span class="arrow">▼</span></div>
+        <button type="button" class="lang-current" aria-haspopup="true" aria-expanded="false" aria-label="Мова"><span class="lang-flag">🇺🇦</span>УКР<span class="arrow">▼</span></button>
         <div class="lang-dropdown"><div class="lang-dropdown-inner">
-          <a class="lang-btn active" href="/uk/health/weight/"><span class="lang-flag">🇺🇦</span> Українська <span class="lang-check">✓</span></a>
-          <a class="lang-btn" href="/ru/health/weight/"><span class="lang-flag">🇷🇺</span> Русский </a>
+          <a class="lang-btn active" href="/uk/health/weight/" hreflang="uk" lang="uk"><span class="lang-flag">🇺🇦</span> Українська <span class="lang-check">✓</span></a>
+          <a class="lang-btn" href="/ru/health/weight/" hreflang="ru" lang="ru"><span class="lang-flag">🇷🇺</span> Русский</a>
         </div></div>
       </div>
-      <div class="burger" id="burger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+      <button type="button" class="burger" id="burger" aria-label="Меню" aria-controls="mainNav" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
     </div>
   </div>
 </header>
@@ -257,7 +235,7 @@
   </nav>
 </div>
 <div style="background:linear-gradient(135deg,var(--health-light),#fff);border-bottom:2px solid var(--health-primary);padding:36px 24px 28px;">
-  <div style="max-width:1200px;margin:0 auto;">
+  <div style="max-width:1152px;margin:0 auto;">
     <div style="font-size:44px;margin-bottom:10px;">📏</div>
     <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--health-primary);margin-bottom:8px;">Ідеальна вага</h1>
     <p style="font-size:16px;color:var(--text-mid);max-width:580px;">Розрахунок за формулами Брока, Девіна та ІМТ</p>
@@ -310,6 +288,14 @@
       <div class="faq-question">Що таке тип статури?<span class="faq-arrow">▼</span></div>
       <div class="faq-answer">Тип статури (соматотип) визначається шириною кісток. Дрібна (астенічна) — вузькі кістки, ідеальна вага менша. Середня (нормостенічна) — стандарт. Велика (гіперстенічна) — широкі кістки, вага більша.</div>
     </div>
+    <div class="faq-item">
+      <div class="faq-question">Чи відрізняється ідеальна вага для чоловіків і жінок?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Так. За формулою Брока для чоловіків вага = зріст – 100, для жінок = зріст – 110. За формулою Девіна базою є 50 кг для чоловіків і 45.5 кг для жінок при зрості 152 см, з додаванням 2.3 кг на кожні 2.54 см вище.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Який ІМТ вважається нормою?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">За класифікацією ВООЗ нормальний індекс маси тіла (ІМТ) — від 18.5 до 24.9 кг/м². Нижче 18.5 — недостатня вага, 25–29.9 — надлишкова вага, від 30 — ожиріння.</div>
+    </div>
   </section>
   <section class="seo-block" style="margin-bottom:40px;"><h2>Калькулятор ідеальної ваги онлайн</h2>
     <p>Розрахуйте ідеальну вагу тіла за трьома формулами: Брока, Девіна та ІМТ. Калькулятор враховує зріст, стать та тип статури.</p></section>
@@ -330,40 +316,51 @@
       <div class="related-icon">❤️</div>
       <div class="related-name">Калькулятор пульсу</div>
     </a></div>
+  <section class="seo-block page-meta">
+    <p class="page-updated">Оновлено: <time datetime="2026-12-16">16 грудня 2026</time> · Команда CalcSpace</p>
+    <h3>Джерела та методика</h3>
+    <ul>
+      <li>Формула Девіна (B.J. Devine, 1974)</li>
+      <li>ВООЗ — нормальний діапазон ІМТ 18,5–24,9</li>
+    </ul>
+    <p class="page-disclaimer">Результати мають довідковий характер і не замінюють консультацію лікаря.</p>
+  </section>
 </main>
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-grid">
-      <div class="footer-brand">
-        <div class="logo">Calc<span>Space</span></div>
-        <p>Безкоштовні онлайн калькулятори для вирішення щоденних задач.</p>
+      <div class="footer-brand"><div class="logo">Calc<span>Space</span></div>
+        <p>Безкоштовні онлайн калькулятори для щоденних задач: фінанси, здоров'я, ремонт, навчання.</p>
       </div>
       <div class="footer-col">
-        <h4>Фінанси</h4>
+        <h4>Популярні</h4>
+        <a href="/uk/converter/currency/">Валюта (курс НБУ)</a>
         <a href="/uk/finance/mortgage/">Іпотека</a>
-        <a href="/uk/finance/credit/">Кредит</a>
-        <a href="/uk/finance/vat/">ПДВ</a>
         <a href="/uk/finance/salary/">Зарплата</a>
-        <a href="/uk/finance/">Всі →</a>
+        <a href="/uk/finance/fop/">Податки ФОП</a>
+        <a href="/uk/health/bmi/">ІМТ</a>
+        <a href="/uk/math/percentage/">Відсотки</a>
+        <a href="/uk/construction/tiles/">Плитка</a>
       </div>
       <div class="footer-col">
-        <h4>Здоров'я</h4>
-        <a href="/uk/health/bmi/">ІМТ</a>
-        <a href="/uk/health/calories/">Калорії</a>
-        <a href="/uk/health/weight/">Вага</a>
-        <a href="/uk/health/pregnancy/">Вагітність</a>
-        <a href="/uk/health/">Всі →</a>
+        <h4>Категорії</h4>
+        <a href="/uk/finance/">Фінанси</a>
+        <a href="/uk/health/">Здоров'я</a>
+        <a href="/uk/construction/">Будівництво</a>
+        <a href="/uk/math/">Математика</a>
+        <a href="/uk/converter/">Конвертери</a>
+        <a href="/uk/other/">Інші</a>
       </div>
       <div class="footer-col">
         <h4>Інформація</h4>
         <a href="/uk/about/">Про нас</a>
+        <a href="/uk/contact/">Контакти</a>
         <a href="/uk/privacy/">Конфіденційність</a>
-        <a href="/sitemap.xml">Sitemap</a>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 CalcSpace. Всі права захищені.</span>
-      <div class="footer-langs"><a href="/uk/">🇺🇦 Українська</a><a href="/ru/">🇷🇺 Русский</a></div>
+      <span>© 2026 CalcSpace. Усі права захищені.</span>
+      <div class="footer-langs"><a href="/uk/" hreflang="uk">🇺🇦 Українська</a><a href="/ru/" hreflang="ru">🇷🇺 Русский</a></div>
     </div>
   </div>
 </footer>

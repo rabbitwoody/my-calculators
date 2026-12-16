@@ -18,11 +18,17 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Калькулятор обоев">
+  <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"WebApplication","name":"Калькулятор обоев","url":"https://calc-space.online/ru/construction/wallpaper/","applicationCategory":"UtilitiesApplication","inLanguage":"ru","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0"}}
+  {"@context":"https://schema.org","@type":"WebApplication", "dateModified":"2026-12-16", "publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},"name":"Калькулятор обоев","url":"https://calc-space.online/ru/construction/wallpaper/","applicationCategory":"UtilitiesApplication","inLanguage":"ru","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0"}}
   </script>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Как рассчитать обои?","acceptedAnswer":{"@type":"Answer","text":"Периметр ÷ ширина рулона = количество полос. Длина рулона ÷ высота потолка = полос из рулона. Полосы ÷ полосы из рулона = рулоны."}},{"@type":"Question","name":"Что такое раппорт обоев?","acceptedAnswer":{"@type":"Answer","text":"Раппорт — расстояние между повторами рисунка. При раппорте 30 см на каждую полосу расходуется больше материала."}},{"@type":"Question","name":"Сколько рулонов взять с запасом?","acceptedAnswer":{"@type":"Answer","text":"Всегда берите 1–2 лишних рулона. Цвет между партиями может отличаться."}}]}
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+    {"@type":"Question","name":"Как рассчитать количество рулонов обоев на комнату?","acceptedAnswer":{"@type":"Answer","text":"Разделите периметр комнаты на ширину рулона — получите количество полос. Затем разделите длину рулона на высоту потолка — узнаете, сколько полос в одном рулоне. Общее количество полос разделите на полосы из рулона и округлите вверх. Например: периметр 18 м, рулон 106 см × 15 м, высота 2,7 м: 18 ÷ 1,06 = 17 полос; 15 ÷ 2,7 = 5 полос из рулона; 17 ÷ 5 = 4 рулона."}},
+    {"@type":"Question","name":"Что такое раппорт обоев и как он влияет на расчёт?","acceptedAnswer":{"@type":"Answer","text":"Раппорт — это расстояние между повторами рисунка. При раппорте 30 см каждую полосу нужно смещать для совпадения узора, поэтому из рулона выходит меньше полос и рулонов нужно больше. Обои без рисунка имеют раппорт 0."}},
+    {"@type":"Question","name":"Сколько рулонов обоев брать с запасом?","acceptedAnswer":{"@type":"Answer","text":"Берите 1–2 лишних рулона сверх расчётного количества. Цвет и фактура обоев разных партий (batch number) могут отличаться, поэтому покупайте все рулоны сразу из одной партии."}},
+    {"@type":"Question","name":"Сколько рулонов обоев нужно на комнату 18 м²?","acceptedAnswer":{"@type":"Answer","text":"Для комнаты с периметром 18 м и высотой потолка 2,7 м при рулоне 106 см × 15 м без раппорта понадобится около 4 рулонов. С учётом запаса рекомендуется взять 5–6 рулонов."}}
+  ]}
   </script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -31,89 +37,100 @@
     {"@type":"ListItem","position":3,"name":"Калькулятор обоев"}
   ]}
   </script>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1a6eb5">
   <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body>
 <header class="header">
   <div class="header-inner">
-    <a href="/ru/" class="logo">Calc<span>Space</span></a>
+    <a href="/ru/" class="logo" aria-label="Главная CalcSpace">Calc<span>Space</span></a>
     <nav class="nav" id="mainNav">
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#1a6eb5"></span>Финансы</div>
+        <a class="nav-link" href="/ru/finance/"><span class="dot" style="background:#1a6eb5"></span>Финансы</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/ru/finance/mortgage/">🏠 Ипотека</a>
           <a href="/ru/finance/credit/">💳 Кредит</a>
-          <a href="/ru/finance/vat/">🧾 НДС</a>
-          <a href="/ru/finance/salary/">💵 Зарплата</a>
           <a href="/ru/finance/deposit/">🏦 Депозит</a>
-          <a href="/ru/finance/">→</a>
+          <a href="/ru/finance/salary/">💵 Зарплата</a>
+          <a href="/ru/finance/vat/">🧾 НДС</a>
+          <a href="/ru/finance/fop/">🧑‍💼 Налоги ФЛП</a>
+          <a href="/ru/finance/customs/">🚗 Растаможка авто</a>
+          <a href="/ru/finance/" class="dropdown-all">Все финансовые →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#c0392b"></span>Здоровье</div>
+        <a class="nav-link" href="/ru/health/"><span class="dot" style="background:#c0392b"></span>Здоровье</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/ru/health/bmi/">⚖️ ИМТ</a>
           <a href="/ru/health/calories/">🥗 Калории</a>
+          <a href="/ru/health/weight/">📏 Идеальный вес</a>
+          <a href="/ru/health/body-fat/">💪 Процент жира</a>
           <a href="/ru/health/pregnancy/">🤰 Беременность</a>
-          <a href="/ru/health/">→</a>
+          <a href="/ru/health/ovulation/">🌸 Овуляция</a>
+          <a href="/ru/health/" class="dropdown-all">Все медицинские →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#d35400"></span>Строительство</div>
+        <a class="nav-link" href="/ru/construction/" aria-current="true"><span class="dot" style="background:#d35400"></span>Строительство</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/ru/construction/tiles/">🏗️ Плитка</a>
           <a href="/ru/construction/concrete/">🧱 Бетон</a>
-          <a href="/ru/construction/paint/">🎨 Краска</a>
-          <a href="/ru/construction/brick/">🧱 Кирпич</a>
+          <a href="/ru/construction/floor/">📐 Ламинат</a>
           <a href="/ru/construction/wallpaper/">🖼️ Обои</a>
-          <a href="/ru/construction/area/">📐 Площадь</a>
-          <a href="/ru/construction/floor/">🪵 Ламинат</a>
-          <a href="/ru/construction/">→</a>
+          <a href="/ru/construction/plaster/">🪣 Штукатурка</a>
+          <a href="/ru/construction/drywall/">🧰 Гипсокартон</a>
+          <a href="/ru/construction/" class="dropdown-all">Все строительные →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#6c3483"></span>Математика</div>
+        <a class="nav-link" href="/ru/math/"><span class="dot" style="background:#6c3483"></span>Математика</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/ru/math/percentage/">📊 Проценты</a>
           <a href="/ru/math/fractions/">➗ Дроби</a>
-          <a href="/ru/math/power/">⚡ Степени</a>
-          <a href="/ru/math/prime/">🔢 Простые числа</a>
-          <a href="/ru/math/">→</a>
+          <a href="/ru/math/proportion/">⚖️ Пропорции</a>
+          <a href="/ru/math/quadratic/">🧮 Квадратные уравнения</a>
+          <a href="/ru/math/power/">⚡ Степени и корни</a>
+          <a href="/ru/math/" class="dropdown-all">Все математические →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#0e7f6a"></span>Конвертеры</div>
+        <a class="nav-link" href="/ru/converter/"><span class="dot" style="background:#0e7f6a"></span>Конвертеры</a>
         <div class="dropdown"><div class="dropdown-inner">
-          <a href="/ru/converter/temperature/">🌡️ Температура</a>
+          <a href="/ru/converter/currency/">💱 Валюта (курс НБУ)</a>
           <a href="/ru/converter/length/">📏 Длина</a>
+          <a href="/ru/converter/weight/">⚖️ Вес</a>
+          <a href="/ru/converter/temperature/">🌡️ Температура</a>
           <a href="/ru/converter/area/">📐 Площадь</a>
-          <a href="/ru/converter/speed/">🚀 Скорость</a>
-          <a href="/ru/converter/time/">⏰ Время</a>
-          <a href="/ru/converter/">→</a>
+          <a href="/ru/converter/number-system/">💻 Системы счисления</a>
+          <a href="/ru/converter/" class="dropdown-all">Все конвертеры →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#7d6608"></span>Другие</div>
+        <a class="nav-link" href="/ru/other/"><span class="dot" style="background:#7d6608"></span>Другие</a>
         <div class="dropdown"><div class="dropdown-inner">
-          <a href="/ru/other/discount/">🏷️ Скидка</a>
-          <a href="/ru/other/fuel/">⛽ Топливо</a>
+          <a href="/ru/other/fuel/">⛽ Расход топлива</a>
+          <a href="/ru/other/electricity/">⚡ Электроэнергия</a>
           <a href="/ru/other/date/">📅 Даты</a>
-          <a href="/ru/other/electricity/">⚡ Электрика</a>
-          <a href="/ru/other/tip/">🍽️ Чаевые</a>
-          <a href="/ru/other/gpa/">🎓 Средний балл</a>
-          <a href="/ru/other/">→</a>
+          <a href="/ru/other/workdays/">🗓️ Рабочие дни</a>
+          <a href="/ru/other/time/">⏱️ Калькулятор времени</a>
+          <a href="/ru/other/discount/">🏷️ Скидка</a>
+          <a href="/ru/other/" class="dropdown-all">Все другие →</a>
         </div></div>
       </div>
     </nav>
     <div class="header-actions">
       <div class="lang-switcher">
-        <div class="lang-current"><span class="lang-flag">🇷🇺</span>РУС<span class="arrow">▼</span></div>
+        <button type="button" class="lang-current" aria-haspopup="true" aria-expanded="false" aria-label="Язык"><span class="lang-flag">🇷🇺</span>РУС<span class="arrow">▼</span></button>
         <div class="lang-dropdown"><div class="lang-dropdown-inner">
-          <a class="lang-btn" href="/uk/construction/wallpaper/"><span class="lang-flag">🇺🇦</span> Українська </a>
-          <a class="lang-btn active" href="/ru/construction/wallpaper/"><span class="lang-flag">🇷🇺</span> Русский <span class="lang-check">✓</span></a>
+          <a class="lang-btn" href="/uk/construction/wallpaper/" hreflang="uk" lang="uk"><span class="lang-flag">🇺🇦</span> Українська</a>
+          <a class="lang-btn active" href="/ru/construction/wallpaper/" hreflang="ru" lang="ru"><span class="lang-flag">🇷🇺</span> Русский <span class="lang-check">✓</span></a>
         </div></div>
       </div>
-      <div class="burger" id="burger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+      <button type="button" class="burger" id="burger" aria-label="Меню" aria-controls="mainNav" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
     </div>
   </div>
 </header>
@@ -125,7 +142,7 @@
   </nav>
 </div>
 <div style="background:linear-gradient(135deg,var(--construction-light),#fff);border-bottom:2px solid var(--construction-primary);padding:36px 24px 28px;">
-  <div style="max-width:1200px;margin:0 auto;">
+  <div style="max-width:1152px;margin:0 auto;">
     <div style="font-size:44px;margin-bottom:10px;">🖼️</div>
     <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--construction-primary);margin-bottom:8px;">Калькулятор обоев</h1>
     <p style="font-size:16px;color:var(--text-mid);max-width:580px;">Количество рулонов с учётом раппорта</p>
@@ -155,19 +172,65 @@
   <section class="seo-block" style="margin-bottom:40px;">
     <h2>Частые вопросы</h2>
     <div class="faq-item">
-      <div class="faq-question">Как рассчитать обои?<span class="faq-arrow">▼</span></div>
-      <div class="faq-answer">Периметр ÷ ширина рулона = количество полос. Длина рулона ÷ высота потолка = полос из рулона. Полосы ÷ полосы из рулона = рулоны.</div>
+      <div class="faq-question">Как рассчитать количество рулонов обоев на комнату?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Разделите периметр комнаты на ширину рулона — получите количество полос. Затем разделите длину рулона на высоту потолка — узнаете, сколько полос в одном рулоне. Общее количество полос разделите на полосы из рулона и округлите вверх. Например: периметр 18 м, рулон 106 см × 15 м, высота 2,7 м: 18 ÷ 1,06 = 17 полос; 15 ÷ 2,7 = 5 полос из рулона; 17 ÷ 5 = 4 рулона.</div>
     </div>
     <div class="faq-item">
-      <div class="faq-question">Что такое раппорт обоев?<span class="faq-arrow">▼</span></div>
-      <div class="faq-answer">Раппорт — расстояние между повторами рисунка. При раппорте 30 см на каждую полосу расходуется больше материала.</div>
+      <div class="faq-question">Что такое раппорт обоев и как он влияет на расчёт?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Раппорт — это расстояние между повторами рисунка. При раппорте 30 см каждую полосу нужно смещать для совпадения узора, поэтому из рулона выходит меньше полос и рулонов нужно больше. Обои без рисунка имеют раппорт 0.</div>
     </div>
     <div class="faq-item">
-      <div class="faq-question">Сколько рулонов взять с запасом?<span class="faq-arrow">▼</span></div>
-      <div class="faq-answer">Всегда берите 1–2 лишних рулона. Цвет между партиями может отличаться.</div>
+      <div class="faq-question">Сколько рулонов обоев брать с запасом?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Берите 1–2 лишних рулона сверх расчётного количества. Цвет и фактура обоев разных партий (batch number) могут отличаться, поэтому покупайте все рулоны сразу из одной партии.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Сколько рулонов обоев нужно на комнату 18 м²?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Для комнаты с периметром 18 м и высотой потолка 2,7 м при рулоне 106 см × 15 м без раппорта понадобится около 4 рулонов. С учётом запаса рекомендуется взять 5–6 рулонов.</div>
     </div>
   </section>
-  <section class="seo-block" style="margin-bottom:40px;"><h2>Калькулятор обоев онлайн</h2><p>Рассчитайте количество рулонов обоев с учётом раппорта и проёмов.</p></section>
+  <section class="seo-block" style="margin-bottom:40px;"><h2>Как пользоваться калькулятором обоев</h2><p>Введите периметр комнаты в метрах (сумма всех стен), высоту потолка, площадь дверей и окон, которые не нужно оклеивать. Выберите стандартный размер рулона и укажите раппорт рисунка (указан на упаковке). Калькулятор рассчитает количество полос, полос из одного рулона и общее количество рулонов.</p><p>Совет: если раппорт не указан на упаковке — он равен 0. Для обоев с крупным геометрическим или цветочным рисунком раппорт обычно составляет 25–64 см, что существенно увеличивает расход материала.</p></section>
+  <section class="seo-block" style="margin-bottom:40px;">
+  <h2>Сколько обоев нужно — таблица по площади комнаты</h2>
+  <div style="overflow-x:auto;margin-bottom:16px">
+    <table style="width:100%;border-collapse:collapse;font-size:14px">
+      <thead>
+        <tr style="background:var(--construction-primary);color:#fff">
+          <th style="padding:12px 16px;text-align:left">Площадь комнаты</th>
+          <th style="padding:12px 16px;text-align:left">Периметр (примерно)</th>
+          <th style="padding:12px 16px;text-align:left">Рулонов (106 см × 15 м, высота 2,7 м)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="background:var(--bg-white)">
+          <td style="padding:11px 16px;font-weight:700">12 м²</td>
+          <td style="padding:11px 16px">~14 м</td>
+          <td style="padding:11px 16px;color:var(--construction-primary);font-weight:700">3 рулона</td>
+        </tr>
+        <tr style="background:var(--bg-page)">
+          <td style="padding:11px 16px;font-weight:700">15 м²</td>
+          <td style="padding:11px 16px">~16 м</td>
+          <td style="padding:11px 16px;color:var(--construction-primary);font-weight:700">3–4 рулона</td>
+        </tr>
+        <tr style="background:var(--bg-white)">
+          <td style="padding:11px 16px;font-weight:700">18 м²</td>
+          <td style="padding:11px 16px">~18 м</td>
+          <td style="padding:11px 16px;color:var(--construction-primary);font-weight:700">4 рулона</td>
+        </tr>
+        <tr style="background:var(--bg-page)">
+          <td style="padding:11px 16px;font-weight:700">20 м²</td>
+          <td style="padding:11px 16px">~18,5 м</td>
+          <td style="padding:11px 16px;color:var(--construction-primary);font-weight:700">4–5 рулонов</td>
+        </tr>
+        <tr style="background:var(--bg-white)">
+          <td style="padding:11px 16px;font-weight:700">25 м²</td>
+          <td style="padding:11px 16px">~20 м</td>
+          <td style="padding:11px 16px;color:var(--construction-primary);font-weight:700">5 рулонов</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p style="font-size:14px;color:var(--text-light)">💡 Ориентировочные значения для прямоугольной комнаты без раппорта. Для точного результата с вашими параметрами воспользуйтесь калькулятором выше.</p>
+</section>
   <h2 class="section-title">Похожие калькуляторы</h2>
   <div class="related-grid" style="margin-bottom:48px;">    <a href="/ru/construction/paint/" class="related-card">
       <div class="related-icon">🎨</div>
@@ -185,34 +248,45 @@
       <div class="related-icon">🧱</div>
       <div class="related-name">Бетон</div>
     </a></div>
+  <section class="seo-block page-meta">
+    <p class="page-updated">Обновлено: <time datetime="2026-12-16">16 декабря 2026</time> · Команда CalcSpace</p>
+  </section>
 </main>
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-grid">
       <div class="footer-brand"><div class="logo">Calc<span>Space</span></div>
-        <p>Бесплатные онлайн калькуляторы.</p>
+        <p>Бесплатные онлайн калькуляторы для повседневных задач: финансы, здоровье, ремонт, учёба.</p>
       </div>
-      <div class="footer-col"><h4>Финансы</h4>
+      <div class="footer-col">
+        <h4>Популярные</h4>
+        <a href="/ru/converter/currency/">Валюта (курс НБУ)</a>
         <a href="/ru/finance/mortgage/">Ипотека</a>
-        <a href="/ru/finance/vat/">НДС</a>
         <a href="/ru/finance/salary/">Зарплата</a>
-        <a href="/ru/finance/">Все →</a>
-      </div>
-      <div class="footer-col"><h4>Строительство</h4>
+        <a href="/ru/finance/fop/">Налоги ФЛП</a>
+        <a href="/ru/health/bmi/">ИМТ</a>
+        <a href="/ru/math/percentage/">Проценты</a>
         <a href="/ru/construction/tiles/">Плитка</a>
-        <a href="/ru/construction/concrete/">Бетон</a>
-        <a href="/ru/construction/paint/">Краска</a>
-        <a href="/ru/construction/">Все →</a>
       </div>
-      <div class="footer-col"><h4>Информация</h4>
+      <div class="footer-col">
+        <h4>Категории</h4>
+        <a href="/ru/finance/">Финансы</a>
+        <a href="/ru/health/">Здоровье</a>
+        <a href="/ru/construction/">Строительство</a>
+        <a href="/ru/math/">Математика</a>
+        <a href="/ru/converter/">Конвертеры</a>
+        <a href="/ru/other/">Другие</a>
+      </div>
+      <div class="footer-col">
+        <h4>Информация</h4>
         <a href="/ru/about/">О нас</a>
+        <a href="/ru/contact/">Контакты</a>
         <a href="/ru/privacy/">Конфиденциальность</a>
-        <a href="/sitemap.xml">Sitemap</a>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 CalcSpace.</span>
-      <div class="footer-langs"><a href="/uk/">🇺🇦 Українська</a><a href="/ru/">🇷🇺 Русский</a></div>
+      <span>© 2026 CalcSpace. Все права защищены.</span>
+      <div class="footer-langs"><a href="/uk/" hreflang="uk">🇺🇦 Українська</a><a href="/ru/" hreflang="ru">🇷🇺 Русский</a></div>
     </div>
   </div>
 </footer>

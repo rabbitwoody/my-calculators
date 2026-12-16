@@ -25,7 +25,7 @@
   <meta name="twitter:description" content="Перевірте число на простоту та розкладіть на множники онлайн і безкоштовно.">
   <meta name="twitter:image" content="https://calc-space.online/assets/img/og/uk-math-prime.png">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"WebApplication","name":"Перевірка числа на простоту онлайн","url":"https://calc-space.online/uk/math/prime/","description":"Онлайн калькулятор для перевірки числа на простоту, розкладу на прості множники та пошуку всіх дільників.","applicationCategory":"UtilitiesApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript","inLanguage":"uk","isAccessibleForFree":true,"featureList":["Перевірка числа на простоту","Розклад на прості множники","Список усіх дільників","Пошук наступного простого числа"],"offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"}}
+  {"@context":"https://schema.org","@type":"WebApplication", "dateModified":"2026-12-16", "publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},"name":"Перевірка числа на простоту онлайн","url":"https://calc-space.online/uk/math/prime/","description":"Онлайн калькулятор для перевірки числа на простоту, розкладу на прості множники та пошуку всіх дільників.","applicationCategory":"UtilitiesApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript","inLanguage":"uk","isAccessibleForFree":true,"featureList":["Перевірка числа на простоту","Розклад на прості множники","Список усіх дільників","Пошук наступного простого числа"],"offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"}}
   </script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Що таке просте число?","acceptedAnswer":{"@type":"Answer","text":"Просте число — натуральне число більше 1, яке ділиться без остачі тільки на 1 і на само себе. Наприклад: 2, 3, 5, 7, 11, 13. Число 1 не є ані простим, ані складеним за визначенням."}},{"@type":"Question","name":"Як перевірити число на простоту вручну?","acceptedAnswer":{"@type":"Answer","text":"Перевірте ділення числа на всі прості числа від 2 до квадратного кореня з нього. Якщо жодне не ділить число без остачі — воно просте. Наприклад, для перевірки 97 достатньо перевірити дільники до 9 (√97 ≈ 9,8)."}},{"@type":"Question","name":"Що таке розклад на прості множники?","acceptedAnswer":{"@type":"Answer","text":"Це представлення числа у вигляді добутку простих чисел. Наприклад: 60 = 2² × 3 × 5. Кожне складене число має єдиний розклад на прості множники (основна теорема арифметики)."}},{"@type":"Question","name":"Чи є 1 простим числом?","acceptedAnswer":{"@type":"Answer","text":"Ні. За визначенням просте число має рівно два дільники: 1 і само себе. Число 1 має лише один дільник, тому воно не є ані простим, ані складеним."}}]}
@@ -37,81 +37,100 @@
     {"@type":"ListItem","position":3,"name":"Перевірка на простоту"}
   ]}
   </script>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1a6eb5">
   <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body>
 <header class="header">
   <div class="header-inner">
-    <a href="/uk/" class="logo">Calc<span>Space</span></a>
+    <a href="/uk/" class="logo" aria-label="Головна CalcSpace">Calc<span>Space</span></a>
     <nav class="nav" id="mainNav">
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#1a6eb5"></span>Фінанси</div>
+        <a class="nav-link" href="/uk/finance/"><span class="dot" style="background:#1a6eb5"></span>Фінанси</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/uk/finance/mortgage/">🏠 Іпотека</a>
           <a href="/uk/finance/credit/">💳 Кредит</a>
-          <a href="/uk/finance/vat/">🧾 ПДВ</a>
-          <a href="/uk/finance/salary/">💵 Зарплата</a>
           <a href="/uk/finance/deposit/">🏦 Депозит</a>
-          <a href="/uk/finance/">→</a>
+          <a href="/uk/finance/salary/">💵 Зарплата</a>
+          <a href="/uk/finance/vat/">🧾 ПДВ</a>
+          <a href="/uk/finance/fop/">🧑‍💼 Податки ФОП</a>
+          <a href="/uk/finance/customs/">🚗 Розмитнення авто</a>
+          <a href="/uk/finance/" class="dropdown-all">Усі фінансові →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#c0392b"></span>Здоров'я</div>
+        <a class="nav-link" href="/uk/health/"><span class="dot" style="background:#c0392b"></span>Здоров'я</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/uk/health/bmi/">⚖️ ІМТ</a>
           <a href="/uk/health/calories/">🥗 Калорії</a>
+          <a href="/uk/health/weight/">📏 Ідеальна вага</a>
+          <a href="/uk/health/body-fat/">💪 Відсоток жиру</a>
           <a href="/uk/health/pregnancy/">🤰 Вагітність</a>
-          <a href="/uk/health/">→</a>
+          <a href="/uk/health/ovulation/">🌸 Овуляція</a>
+          <a href="/uk/health/" class="dropdown-all">Усі медичні →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#d35400"></span>Будівництво</div>
+        <a class="nav-link" href="/uk/construction/"><span class="dot" style="background:#d35400"></span>Будівництво</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/uk/construction/tiles/">🏗️ Плитка</a>
           <a href="/uk/construction/concrete/">🧱 Бетон</a>
-          <a href="/uk/construction/floor/">🪵 Ламінат</a>
-          <a href="/uk/construction/area/">📐 Площа</a>
-          <a href="/uk/construction/">→</a>
+          <a href="/uk/construction/floor/">📐 Ламінат</a>
+          <a href="/uk/construction/wallpaper/">🖼️ Шпалери</a>
+          <a href="/uk/construction/plaster/">🪣 Штукатурка</a>
+          <a href="/uk/construction/drywall/">🧰 Гіпсокартон</a>
+          <a href="/uk/construction/" class="dropdown-all">Усі будівельні →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#6c3483"></span>Математика</div>
+        <a class="nav-link" href="/uk/math/" aria-current="true"><span class="dot" style="background:#6c3483"></span>Математика</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/uk/math/percentage/">📊 Відсотки</a>
           <a href="/uk/math/fractions/">➗ Дроби</a>
-          <a href="/uk/math/power/">⚡ Степені</a>
-          <a href="/uk/math/prime/">🔢 Прості числа</a>
-          <a href="/uk/math/">→</a>
+          <a href="/uk/math/proportion/">⚖️ Пропорції</a>
+          <a href="/uk/math/quadratic/">🧮 Квадратні рівняння</a>
+          <a href="/uk/math/power/">⚡ Степені та корені</a>
+          <a href="/uk/math/" class="dropdown-all">Усі математичні →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#0e7f6a"></span>Конвертери</div>
+        <a class="nav-link" href="/uk/converter/"><span class="dot" style="background:#0e7f6a"></span>Конвертери</a>
         <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/converter/currency/">💱 Валюта (курс НБУ)</a>
           <a href="/uk/converter/length/">📏 Довжина</a>
+          <a href="/uk/converter/weight/">⚖️ Вага</a>
+          <a href="/uk/converter/temperature/">🌡️ Температура</a>
           <a href="/uk/converter/area/">📐 Площа</a>
-          <a href="/uk/converter/">→</a>
+          <a href="/uk/converter/number-system/">💻 Системи числення</a>
+          <a href="/uk/converter/" class="dropdown-all">Усі конвертери →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#7d6608"></span>Інші</div>
+        <a class="nav-link" href="/uk/other/"><span class="dot" style="background:#7d6608"></span>Інші</a>
         <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/other/fuel/">⛽ Витрата палива</a>
+          <a href="/uk/other/electricity/">⚡ Електроенергія</a>
+          <a href="/uk/other/date/">📅 Дати</a>
+          <a href="/uk/other/workdays/">🗓️ Робочі дні</a>
+          <a href="/uk/other/time/">⏱️ Калькулятор часу</a>
           <a href="/uk/other/discount/">🏷️ Знижка</a>
-          <a href="/uk/other/fuel/">⛽ Паливо</a>
-          <a href="/uk/other/gpa/">🎓 Середній бал</a>
-          <a href="/uk/other/tip/">🍽️ Чайові</a>
-          <a href="/uk/other/">→</a>
+          <a href="/uk/other/" class="dropdown-all">Усі інші →</a>
         </div></div>
       </div>
     </nav>
     <div class="header-actions">
       <div class="lang-switcher">
-        <div class="lang-current"><span class="lang-flag">🇺🇦</span>УКР<span class="arrow">▼</span></div>
+        <button type="button" class="lang-current" aria-haspopup="true" aria-expanded="false" aria-label="Мова"><span class="lang-flag">🇺🇦</span>УКР<span class="arrow">▼</span></button>
         <div class="lang-dropdown"><div class="lang-dropdown-inner">
-          <a class="lang-btn active" href="/uk/math/prime/"><span class="lang-flag">🇺🇦</span> Українська <span class="lang-check">✓</span></a>
-          <a class="lang-btn" href="/ru/math/prime/"><span class="lang-flag">🇷🇺</span> Русский </a>
+          <a class="lang-btn active" href="/uk/math/prime/" hreflang="uk" lang="uk"><span class="lang-flag">🇺🇦</span> Українська <span class="lang-check">✓</span></a>
+          <a class="lang-btn" href="/ru/math/prime/" hreflang="ru" lang="ru"><span class="lang-flag">🇷🇺</span> Русский</a>
         </div></div>
       </div>
-      <div class="burger" id="burger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+      <button type="button" class="burger" id="burger" aria-label="Меню" aria-controls="mainNav" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
     </div>
   </div>
 </header>
@@ -123,7 +142,7 @@
   </nav>
 </div>
 <div style="background:linear-gradient(135deg,var(--math-light),#fff);border-bottom:2px solid var(--math-primary);padding:36px 24px 28px;">
-  <div style="max-width:1200px;margin:0 auto;">
+  <div style="max-width:1152px;margin:0 auto;">
     <div style="font-size:44px;margin-bottom:10px;">🔢</div>
     <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--math-primary);margin-bottom:8px;">Перевірка числа на простоту онлайн</h1>
     <p style="font-size:16px;color:var(--text-mid);max-width:580px;">Дізнайтесь, чи є число простим, та отримайте розклад на множники</p>
@@ -181,33 +200,45 @@
       <div class="related-icon">📉</div>
       <div class="related-name">Середнє</div>
     </a></div>
+  <section class="seo-block page-meta">
+    <p class="page-updated">Оновлено: <time datetime="2026-12-16">16 грудня 2026</time> · Команда CalcSpace</p>
+  </section>
 </main>
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-grid">
       <div class="footer-brand"><div class="logo">Calc<span>Space</span></div>
-        <p>Безкоштовні онлайн калькулятори.</p>
+        <p>Безкоштовні онлайн калькулятори для щоденних задач: фінанси, здоров'я, ремонт, навчання.</p>
       </div>
-      <div class="footer-col"><h4>Математика</h4>
+      <div class="footer-col">
+        <h4>Популярні</h4>
+        <a href="/uk/converter/currency/">Валюта (курс НБУ)</a>
+        <a href="/uk/finance/mortgage/">Іпотека</a>
+        <a href="/uk/finance/salary/">Зарплата</a>
+        <a href="/uk/finance/fop/">Податки ФОП</a>
+        <a href="/uk/health/bmi/">ІМТ</a>
         <a href="/uk/math/percentage/">Відсотки</a>
-        <a href="/uk/math/fractions/">Дроби</a>
-        <a href="/uk/math/prime/">Прості числа</a>
-        <a href="/uk/math/">Всі →</a>
+        <a href="/uk/construction/tiles/">Плитка</a>
       </div>
-      <div class="footer-col"><h4>Інші</h4>
-        <a href="/uk/other/gpa/">Середній бал</a>
-        <a href="/uk/other/discount/">Знижка</a>
-        <a href="/uk/other/">Всі →</a>
+      <div class="footer-col">
+        <h4>Категорії</h4>
+        <a href="/uk/finance/">Фінанси</a>
+        <a href="/uk/health/">Здоров'я</a>
+        <a href="/uk/construction/">Будівництво</a>
+        <a href="/uk/math/">Математика</a>
+        <a href="/uk/converter/">Конвертери</a>
+        <a href="/uk/other/">Інші</a>
       </div>
-      <div class="footer-col"><h4>Інформація</h4>
+      <div class="footer-col">
+        <h4>Інформація</h4>
         <a href="/uk/about/">Про нас</a>
+        <a href="/uk/contact/">Контакти</a>
         <a href="/uk/privacy/">Конфіденційність</a>
-        <a href="/sitemap.xml">Sitemap</a>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 CalcSpace.</span>
-      <div class="footer-langs"><a href="/uk/">🇺🇦 Українська</a><a href="/ru/">🇷🇺 Русский</a></div>
+      <span>© 2026 CalcSpace. Усі права захищені.</span>
+      <div class="footer-langs"><a href="/uk/" hreflang="uk">🇺🇦 Українська</a><a href="/ru/" hreflang="ru">🇷🇺 Русский</a></div>
     </div>
   </div>
 </footer>

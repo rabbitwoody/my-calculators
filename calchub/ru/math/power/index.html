@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Калькулятор степеней и корней онлайн 2026 | CalcSpace</title>
+  <title>Калькулятор степеней и корней онлайн | CalcSpace</title>
   <meta name="description" content="Рассчитайте степень числа, квадратный и n-й корень, логарифм и натуральный логарифм онлайн. Бесплатно и мгновенно.">
   <link rel="canonical" href="https://calc-space.online/ru/math/power/">
   <link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/math/power/">
   <link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/math/power/">
   <link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/math/power/">
-  <meta property="og:title" content="Калькулятор степеней и корней онлайн 2026 | CalcSpace">
+  <meta property="og:title" content="Калькулятор степеней и корней онлайн | CalcSpace">
   <meta property="og:description" content="Рассчитайте степень числа, квадратный и n-й корень, логарифм и натуральный логарифм онлайн. Бесплатно и мгновенно.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://calc-space.online/ru/math/power/">
@@ -18,11 +18,18 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Степени и корни">
+  <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"WebApplication","name":"Степени и корни","url":"https://calc-space.online/ru/math/power/","applicationCategory":"EducationalApplication","inLanguage":"ru","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0"}}
+  {"@context":"https://schema.org","@type":"WebApplication", "dateModified":"2026-12-16", "publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},"name":"Степени и корни","url":"https://calc-space.online/ru/math/power/","applicationCategory":"EducationalApplication","inLanguage":"ru","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0"}}
   </script>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Как возвести число в степень?","acceptedAnswer":{"@type":"Answer","text":"aⁿ = a умножается само на себя n раз. 2¹⁰ = 1024. Любое число в степени 0 = 1, в степени 1 = само число."}},{"@type":"Question","name":"Как извлечь корень произвольной степени?","acceptedAnswer":{"@type":"Answer","text":"Корень n-й степени = число^(1/n). Кубический корень из 27: 27^(1/3) = 3."}},{"@type":"Question","name":"Что такое логарифм?","acceptedAnswer":{"@type":"Answer","text":"log_b(a) — в какую степень нужно возвести b чтобы получить a. log₂(8)=3, так как 2³=8."}}]}
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+    {"@type":"Question","name":"Как возвести число в степень?","acceptedAnswer":{"@type":"Answer","text":"Возведение в степень: aⁿ означает, что число a умножается само на себя n раз. Например, 2¹⁰ = 1024. Любое число в степени 0 равно 1, в степени 1 — самому числу. Отрицательная степень: a⁻ⁿ = 1/aⁿ."}},
+    {"@type":"Question","name":"Как извлечь корень произвольной степени?","acceptedAnswer":{"@type":"Answer","text":"Корень n-й степени из числа a равен a^(1/n). Например, кубический корень из 27: ³√27 = 27^(1/3) = 3. Квадратный корень из 144: √144 = 12. Корень 4-й степени из 16: ⁴√16 = 2."}},
+    {"@type":"Question","name":"Что такое логарифм и как его вычислить?","acceptedAnswer":{"@type":"Answer","text":"Логарифм log_b(a) — это показатель степени, в которую нужно возвести основание b, чтобы получить число a. Например, log₂(8) = 3, потому что 2³ = 8. Десятичный логарифм log₁₀(100) = 2, потому что 10² = 100."}},
+    {"@type":"Question","name":"Что такое натуральный логарифм ln?","acceptedAnswer":{"@type":"Answer","text":"Натуральный логарифм ln(a) — это логарифм по основанию числа e ≈ 2,71828. Широко используется в математике, физике и финансах. Например, ln(1) = 0, ln(e) = 1, ln(e²) = 2."}},
+    {"@type":"Question","name":"Что такое научная нотация числа?","acceptedAnswer":{"@type":"Answer","text":"Научная нотация — это запись числа в формате a × 10ⁿ, где 1 ≤ a < 10. Например, 1 024 000 = 1.024 × 10⁶. Используется для удобной записи очень больших или очень малых чисел в науке и технике."}}
+  ]}
   </script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -31,89 +38,100 @@
     {"@type":"ListItem","position":3,"name":"Степени и корни"}
   ]}
   </script>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1a6eb5">
   <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body>
 <header class="header">
   <div class="header-inner">
-    <a href="/ru/" class="logo">Calc<span>Space</span></a>
+    <a href="/ru/" class="logo" aria-label="Главная CalcSpace">Calc<span>Space</span></a>
     <nav class="nav" id="mainNav">
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#1a6eb5"></span>Финансы</div>
+        <a class="nav-link" href="/ru/finance/"><span class="dot" style="background:#1a6eb5"></span>Финансы</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/ru/finance/mortgage/">🏠 Ипотека</a>
           <a href="/ru/finance/credit/">💳 Кредит</a>
-          <a href="/ru/finance/vat/">🧾 НДС</a>
-          <a href="/ru/finance/salary/">💵 Зарплата</a>
           <a href="/ru/finance/deposit/">🏦 Депозит</a>
-          <a href="/ru/finance/">→</a>
+          <a href="/ru/finance/salary/">💵 Зарплата</a>
+          <a href="/ru/finance/vat/">🧾 НДС</a>
+          <a href="/ru/finance/fop/">🧑‍💼 Налоги ФЛП</a>
+          <a href="/ru/finance/customs/">🚗 Растаможка авто</a>
+          <a href="/ru/finance/" class="dropdown-all">Все финансовые →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#c0392b"></span>Здоровье</div>
+        <a class="nav-link" href="/ru/health/"><span class="dot" style="background:#c0392b"></span>Здоровье</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/ru/health/bmi/">⚖️ ИМТ</a>
           <a href="/ru/health/calories/">🥗 Калории</a>
+          <a href="/ru/health/weight/">📏 Идеальный вес</a>
+          <a href="/ru/health/body-fat/">💪 Процент жира</a>
           <a href="/ru/health/pregnancy/">🤰 Беременность</a>
-          <a href="/ru/health/">→</a>
+          <a href="/ru/health/ovulation/">🌸 Овуляция</a>
+          <a href="/ru/health/" class="dropdown-all">Все медицинские →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#d35400"></span>Строительство</div>
+        <a class="nav-link" href="/ru/construction/"><span class="dot" style="background:#d35400"></span>Строительство</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/ru/construction/tiles/">🏗️ Плитка</a>
           <a href="/ru/construction/concrete/">🧱 Бетон</a>
-          <a href="/ru/construction/paint/">🎨 Краска</a>
-          <a href="/ru/construction/floor/">🪵 Ламинат</a>
-          <a href="/ru/construction/">→</a>
+          <a href="/ru/construction/floor/">📐 Ламинат</a>
+          <a href="/ru/construction/wallpaper/">🖼️ Обои</a>
+          <a href="/ru/construction/plaster/">🪣 Штукатурка</a>
+          <a href="/ru/construction/drywall/">🧰 Гипсокартон</a>
+          <a href="/ru/construction/" class="dropdown-all">Все строительные →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#6c3483"></span>Математика</div>
+        <a class="nav-link" href="/ru/math/" aria-current="true"><span class="dot" style="background:#6c3483"></span>Математика</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/ru/math/percentage/">📊 Проценты</a>
           <a href="/ru/math/fractions/">➗ Дроби</a>
-          <a href="/ru/math/power/">⚡ Степени и корни</a>
           <a href="/ru/math/proportion/">⚖️ Пропорции</a>
-          <a href="/ru/math/average/">📈 Среднее значение</a>
-          <a href="/ru/math/prime/">🔢 Простые числа</a>
-          <a href="/ru/math/">→</a>
+          <a href="/ru/math/quadratic/">🧮 Квадратные уравнения</a>
+          <a href="/ru/math/power/">⚡ Степени и корни</a>
+          <a href="/ru/math/" class="dropdown-all">Все математические →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#0e7f6a"></span>Конвертеры</div>
+        <a class="nav-link" href="/ru/converter/"><span class="dot" style="background:#0e7f6a"></span>Конвертеры</a>
         <div class="dropdown"><div class="dropdown-inner">
-          <a href="/ru/converter/temperature/">🌡️ Температура</a>
+          <a href="/ru/converter/currency/">💱 Валюта (курс НБУ)</a>
           <a href="/ru/converter/length/">📏 Длина</a>
           <a href="/ru/converter/weight/">⚖️ Вес</a>
+          <a href="/ru/converter/temperature/">🌡️ Температура</a>
           <a href="/ru/converter/area/">📐 Площадь</a>
-          <a href="/ru/converter/speed/">🚀 Скорость</a>
-          <a href="/ru/converter/time/">⏰ Время</a>
-          <a href="/ru/converter/">→</a>
+          <a href="/ru/converter/number-system/">💻 Системы счисления</a>
+          <a href="/ru/converter/" class="dropdown-all">Все конвертеры →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#7d6608"></span>Другие</div>
+        <a class="nav-link" href="/ru/other/"><span class="dot" style="background:#7d6608"></span>Другие</a>
         <div class="dropdown"><div class="dropdown-inner">
-          <a href="/ru/other/discount/">🏷️ Скидка</a>
-          <a href="/ru/other/fuel/">⛽ Топливо</a>
+          <a href="/ru/other/fuel/">⛽ Расход топлива</a>
+          <a href="/ru/other/electricity/">⚡ Электроэнергия</a>
           <a href="/ru/other/date/">📅 Даты</a>
-          <a href="/ru/other/electricity/">⚡ Электрика</a>
-          <a href="/ru/other/tip/">🍽️ Чаевые</a>
-          <a href="/ru/other/gpa/">🎓 Средний балл</a>
-          <a href="/ru/other/">→</a>
+          <a href="/ru/other/workdays/">🗓️ Рабочие дни</a>
+          <a href="/ru/other/time/">⏱️ Калькулятор времени</a>
+          <a href="/ru/other/discount/">🏷️ Скидка</a>
+          <a href="/ru/other/" class="dropdown-all">Все другие →</a>
         </div></div>
       </div>
     </nav>
     <div class="header-actions">
       <div class="lang-switcher">
-        <div class="lang-current"><span class="lang-flag">🇷🇺</span>РУС<span class="arrow">▼</span></div>
+        <button type="button" class="lang-current" aria-haspopup="true" aria-expanded="false" aria-label="Язык"><span class="lang-flag">🇷🇺</span>РУС<span class="arrow">▼</span></button>
         <div class="lang-dropdown"><div class="lang-dropdown-inner">
-          <a class="lang-btn" href="/uk/math/power/"><span class="lang-flag">🇺🇦</span> Українська </a>
-          <a class="lang-btn active" href="/ru/math/power/"><span class="lang-flag">🇷🇺</span> Русский <span class="lang-check">✓</span></a>
+          <a class="lang-btn" href="/uk/math/power/" hreflang="uk" lang="uk"><span class="lang-flag">🇺🇦</span> Українська</a>
+          <a class="lang-btn active" href="/ru/math/power/" hreflang="ru" lang="ru"><span class="lang-flag">🇷🇺</span> Русский <span class="lang-check">✓</span></a>
         </div></div>
       </div>
-      <div class="burger" id="burger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+      <button type="button" class="burger" id="burger" aria-label="Меню" aria-controls="mainNav" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
     </div>
   </div>
 </header>
@@ -125,7 +143,7 @@
   </nav>
 </div>
 <div style="background:linear-gradient(135deg,var(--math-light),#fff);border-bottom:2px solid var(--math-primary);padding:36px 24px 28px;">
-  <div style="max-width:1200px;margin:0 auto;">
+  <div style="max-width:1152px;margin:0 auto;">
     <div style="font-size:44px;margin-bottom:10px;">⚡</div>
     <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--math-primary);margin-bottom:8px;">Степени и корни</h1>
     <p style="font-size:16px;color:var(--text-mid);max-width:580px;">Степень, корни и логарифмы</p>
@@ -157,23 +175,40 @@
       <div class="result-row"><span>Научная нотация</span><span id="pwSci">—</span></div>
       <div class="result-row"><span>Вычисление</span><span id="pwCalc">—</span></div></div>
   </div>
-  <section class="seo-block" style="margin-bottom:40px;">
+  <section class="seo-block" style="margin-bottom:40px;" aria-label="О калькуляторе степеней и корней">
+    <h2>Калькулятор степеней, корней и логарифмов онлайн</h2>
+    <p>Онлайн калькулятор степеней и корней позволяет мгновенно вычислить возведение в произвольную степень, извлечь квадратный или n-й корень из числа, а также рассчитать логарифм по любому основанию и натуральный логарифм. Результат отображается в обычном и научном формате.</p>
+    <p>Инструмент пригодится школьникам, студентам и инженерам при решении математических задач, физических расчётов или в программировании. Все вычисления выполняются бесплатно прямо в браузере без установки приложений.</p>
+  </section>
+
+  <section class="seo-block" style="margin-bottom:40px;" aria-label="Частые вопросы о степенях и корнях">
     <h2>Частые вопросы</h2>
+
     <div class="faq-item">
       <div class="faq-question">Как возвести число в степень?<span class="faq-arrow">▼</span></div>
-      <div class="faq-answer">aⁿ = a умножается само на себя n раз. 2¹⁰ = 1024. Любое число в степени 0 = 1, в степени 1 = само число.</div>
+      <div class="faq-answer">Возведение в степень: aⁿ означает, что число a умножается само на себя n раз. Например, 2¹⁰ = 1024. Любое число в степени 0 равно 1, в степени 1 — самому числу. Отрицательная степень: a⁻ⁿ = 1/aⁿ.</div>
     </div>
+
     <div class="faq-item">
       <div class="faq-question">Как извлечь корень произвольной степени?<span class="faq-arrow">▼</span></div>
-      <div class="faq-answer">Корень n-й степени = число^(1/n). Кубический корень из 27: 27^(1/3) = 3.</div>
+      <div class="faq-answer">Корень n-й степени из числа a равен a^(1/n). Например, кубический корень из 27: ³√27 = 27^(1/3) = 3. Квадратный корень из 144: √144 = 12. Корень 4-й степени из 16: ⁴√16 = 2.</div>
     </div>
+
     <div class="faq-item">
-      <div class="faq-question">Что такое логарифм?<span class="faq-arrow">▼</span></div>
-      <div class="faq-answer">log_b(a) — в какую степень нужно возвести b чтобы получить a. log₂(8)=3, так как 2³=8.</div>
+      <div class="faq-question">Что такое логарифм и как его вычислить?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Логарифм log_b(a) — это показатель степени, в которую нужно возвести основание b, чтобы получить число a. Например, log₂(8) = 3, потому что 2³ = 8. Десятичный логарифм log₁₀(100) = 2, потому что 10² = 100.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">Что такое натуральный логарифм ln?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Натуральный логарифм ln(a) — это логарифм по основанию числа e ≈ 2,71828. Широко используется в математике, физике и финансах. Например, ln(1) = 0, ln(e) = 1, ln(e²) = 2.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">Что такое научная нотация числа?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Научная нотация — это запись числа в формате a × 10ⁿ, где 1 ≤ a &lt; 10. Например, 1 024 000 = 1.024 × 10⁶. Используется для удобной записи очень больших или очень малых чисел в науке и технике.</div>
     </div>
   </section>
-  <section class="seo-block" style="margin-bottom:40px;"><h2>Калькулятор степеней и корней онлайн</h2>
-    <p>Возведение в степень, квадратный и n-й корень, логарифм и натуральный логарифм.</p></section>
   <h2 class="section-title">Похожие калькуляторы</h2>
   <div class="related-grid" style="margin-bottom:48px;">    <a href="/ru/math/percentage/" class="related-card">
       <div class="related-icon">📊</div>
@@ -191,33 +226,45 @@
       <div class="related-icon">📈</div>
       <div class="related-name">Среднее значение</div>
     </a></div>
+  <section class="seo-block page-meta">
+    <p class="page-updated">Обновлено: <time datetime="2026-12-16">16 декабря 2026</time> · Команда CalcSpace</p>
+  </section>
 </main>
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-grid">
       <div class="footer-brand"><div class="logo">Calc<span>Space</span></div>
-        <p>Бесплатные онлайн калькуляторы.</p>
+        <p>Бесплатные онлайн калькуляторы для повседневных задач: финансы, здоровье, ремонт, учёба.</p>
       </div>
-      <div class="footer-col"><h4>Финансы</h4>
+      <div class="footer-col">
+        <h4>Популярные</h4>
+        <a href="/ru/converter/currency/">Валюта (курс НБУ)</a>
         <a href="/ru/finance/mortgage/">Ипотека</a>
-        <a href="/ru/finance/vat/">НДС</a>
-        <a href="/ru/finance/">→</a>
-      </div>
-      <div class="footer-col"><h4>Математика</h4>
+        <a href="/ru/finance/salary/">Зарплата</a>
+        <a href="/ru/finance/fop/">Налоги ФЛП</a>
+        <a href="/ru/health/bmi/">ИМТ</a>
         <a href="/ru/math/percentage/">Проценты</a>
-        <a href="/ru/math/fractions/">Дроби</a>
-        <a href="/ru/math/power/">Степени</a>
-        <a href="/ru/math/">→</a>
+        <a href="/ru/construction/tiles/">Плитка</a>
       </div>
-      <div class="footer-col"><h4>Информация</h4>
+      <div class="footer-col">
+        <h4>Категории</h4>
+        <a href="/ru/finance/">Финансы</a>
+        <a href="/ru/health/">Здоровье</a>
+        <a href="/ru/construction/">Строительство</a>
+        <a href="/ru/math/">Математика</a>
+        <a href="/ru/converter/">Конвертеры</a>
+        <a href="/ru/other/">Другие</a>
+      </div>
+      <div class="footer-col">
+        <h4>Информация</h4>
         <a href="/ru/about/">О нас</a>
+        <a href="/ru/contact/">Контакты</a>
         <a href="/ru/privacy/">Конфиденциальность</a>
-        <a href="/sitemap.xml">Sitemap</a>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 CalcSpace.</span>
-      <div class="footer-langs"><a href="/uk/">🇺🇦 Українська</a><a href="/ru/">🇷🇺 Русский</a></div>
+      <span>© 2026 CalcSpace. Все права защищены.</span>
+      <div class="footer-langs"><a href="/uk/" hreflang="uk">🇺🇦 Українська</a><a href="/ru/" hreflang="ru">🇷🇺 Русский</a></div>
     </div>
   </div>
 </footer>

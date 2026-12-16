@@ -25,10 +25,15 @@
   <meta name="twitter:description" content="Цельсій у Фаренгейт, Фаренгейт у Кельвін — конвертуйте температуру онлайн безкоштовно.">
   <meta name="twitter:image" content="https://calc-space.online/assets/img/og/uk-converter-temperature.png">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"WebApplication","name":"Конвертер температур онлайн","url":"https://calc-space.online/uk/converter/temperature/","description":"Онлайн конвертер температур між шкалами Цельсія, Фаренгейта та Кельвіна. Миттєвий розрахунок з таблицею орієнтирів.","applicationCategory":"UtilitiesApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript","inLanguage":"uk","isAccessibleForFree":true,"featureList":["Цельсій у Фаренгейт","Фаренгейт у Цельсій","Конвертація з/в Кельвін","Таблиця температурних орієнтирів"],"offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"}}
+  {"@context":"https://schema.org","@type":"WebApplication", "dateModified":"2026-12-16", "publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},"name":"Конвертер температур онлайн","url":"https://calc-space.online/uk/converter/temperature/","description":"Онлайн конвертер температур між шкалами Цельсія, Фаренгейта та Кельвіна. Миттєвий розрахунок з таблицею орієнтирів.","applicationCategory":"UtilitiesApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript","inLanguage":"uk","isAccessibleForFree":true,"featureList":["Цельсій у Фаренгейт","Фаренгейт у Цельсій","Конвертація з/в Кельвін","Таблиця температурних орієнтирів"],"offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"}}
   </script>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Як перевести Цельсій у Фаренгейт?","acceptedAnswer":{"@type":"Answer","text":"Формула: °F = °C × 9/5 + 32. Наприклад: 0°C = 32°F (замерзання води), 20°C = 68°F (кімнатна температура), 100°C = 212°F (кипіння води). Для зворотного: °C = (°F − 32) × 5/9."}},{"@type":"Question","name":"Як перевести Фаренгейт у Цельсій?","acceptedAnswer":{"@type":"Answer","text":"Формула: °C = (°F − 32) × 5/9. Наприклад: 98.6°F = 37°C (температура тіла), 32°F = 0°C (замерзання), 212°F = 100°C (кипіння)."}},{"@type":"Question","name":"Що таке шкала Кельвіна і чим вона відрізняється?","acceptedAnswer":{"@type":"Answer","text":"Кельвін — абсолютна термодинамічна шкала. 0 K = абсолютний нуль (−273,15°C), нижче якого температура не буває. Формула: K = °C + 273,15. Шкала Кельвіна використовується в науці та фізиці."}},{"@type":"Question","name":"Яка нормальна температура тіла людини у Фаренгейтах?","acceptedAnswer":{"@type":"Answer","text":"Нормальна температура тіла 36,6°C = 97,88°F. У США стандартом вважається 98,6°F (37°C). Температура вище 38°C (100,4°F) вважається підвищеною."}}]}
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+    {"@type":"Question","name":"Як перевести Цельсій у Фаренгейт?","acceptedAnswer":{"@type":"Answer","text":"Формула: °F = °C × 9/5 + 32. Наприклад: 0°C = 32°F, 20°C = 68°F, 100°C = 212°F. Зворотня: °C = (°F − 32) × 5/9."}},
+    {"@type":"Question","name":"Як перевести Фаренгейт у Цельсій?","acceptedAnswer":{"@type":"Answer","text":"Формула: °C = (°F − 32) × 5/9. Наприклад: 98,6°F = 37°C (температура тіла), 32°F = 0°C (замерзання), 212°F = 100°C (кипіння)."}},
+    {"@type":"Question","name":"Що таке шкала Кельвіна?","acceptedAnswer":{"@type":"Answer","text":"Кельвін — абсолютна термодинамічна шкала. 0 K = −273,15°C (абсолютний нуль). Формула: K = °C + 273,15. Використовується в науці та фізиці."}},
+    {"@type":"Question","name":"Яка нормальна температура тіла людини у Фаренгейтах?","acceptedAnswer":{"@type":"Answer","text":"36,6°C = 97,88°F. У США нормою вважається 98,6°F (37°C). Температура вище 38°C (100,4°F) вважається підвищеною."}}
+  ]}
   </script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -37,84 +42,100 @@
     {"@type":"ListItem","position":3,"name":"Конвертер температур"}
   ]}
   </script>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1a6eb5">
   <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body>
 <header class="header">
   <div class="header-inner">
-    <a href="/uk/" class="logo">Calc<span>Space</span></a>
+    <a href="/uk/" class="logo" aria-label="Головна CalcSpace">Calc<span>Space</span></a>
     <nav class="nav" id="mainNav">
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#1a6eb5"></span>Фінанси</div>
+        <a class="nav-link" href="/uk/finance/"><span class="dot" style="background:#1a6eb5"></span>Фінанси</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/uk/finance/mortgage/">🏠 Іпотека</a>
           <a href="/uk/finance/credit/">💳 Кредит</a>
-          <a href="/uk/finance/vat/">🧾 ПДВ</a>
+          <a href="/uk/finance/deposit/">🏦 Депозит</a>
           <a href="/uk/finance/salary/">💵 Зарплата</a>
-          <a href="/uk/finance/">→</a>
+          <a href="/uk/finance/vat/">🧾 ПДВ</a>
+          <a href="/uk/finance/fop/">🧑‍💼 Податки ФОП</a>
+          <a href="/uk/finance/customs/">🚗 Розмитнення авто</a>
+          <a href="/uk/finance/" class="dropdown-all">Усі фінансові →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#c0392b"></span>Здоров'я</div>
+        <a class="nav-link" href="/uk/health/"><span class="dot" style="background:#c0392b"></span>Здоров'я</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/uk/health/bmi/">⚖️ ІМТ</a>
           <a href="/uk/health/calories/">🥗 Калорії</a>
-          <a href="/uk/health/">→</a>
+          <a href="/uk/health/weight/">📏 Ідеальна вага</a>
+          <a href="/uk/health/body-fat/">💪 Відсоток жиру</a>
+          <a href="/uk/health/pregnancy/">🤰 Вагітність</a>
+          <a href="/uk/health/ovulation/">🌸 Овуляція</a>
+          <a href="/uk/health/" class="dropdown-all">Усі медичні →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#d35400"></span>Будівництво</div>
+        <a class="nav-link" href="/uk/construction/"><span class="dot" style="background:#d35400"></span>Будівництво</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/uk/construction/tiles/">🏗️ Плитка</a>
           <a href="/uk/construction/concrete/">🧱 Бетон</a>
-          <a href="/uk/construction/floor/">🪵 Ламінат</a>
-          <a href="/uk/construction/">→</a>
+          <a href="/uk/construction/floor/">📐 Ламінат</a>
+          <a href="/uk/construction/wallpaper/">🖼️ Шпалери</a>
+          <a href="/uk/construction/plaster/">🪣 Штукатурка</a>
+          <a href="/uk/construction/drywall/">🧰 Гіпсокартон</a>
+          <a href="/uk/construction/" class="dropdown-all">Усі будівельні →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#6c3483"></span>Математика</div>
+        <a class="nav-link" href="/uk/math/"><span class="dot" style="background:#6c3483"></span>Математика</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/uk/math/percentage/">📊 Відсотки</a>
           <a href="/uk/math/fractions/">➗ Дроби</a>
-          <a href="/uk/math/prime/">🔢 Прості числа</a>
-          <a href="/uk/math/">→</a>
+          <a href="/uk/math/proportion/">⚖️ Пропорції</a>
+          <a href="/uk/math/quadratic/">🧮 Квадратні рівняння</a>
+          <a href="/uk/math/power/">⚡ Степені та корені</a>
+          <a href="/uk/math/" class="dropdown-all">Усі математичні →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#0e7f6a"></span>Конвертери</div>
+        <a class="nav-link" href="/uk/converter/" aria-current="true"><span class="dot" style="background:#0e7f6a"></span>Конвертери</a>
         <div class="dropdown"><div class="dropdown-inner">
-          <a href="/uk/converter/temperature/">🌡️ Температура</a>
+          <a href="/uk/converter/currency/">💱 Валюта (курс НБУ)</a>
           <a href="/uk/converter/length/">📏 Довжина</a>
           <a href="/uk/converter/weight/">⚖️ Вага</a>
-          <a href="/uk/converter/volume/">🧪 Об'єм</a>
+          <a href="/uk/converter/temperature/">🌡️ Температура</a>
           <a href="/uk/converter/area/">📐 Площа</a>
-          <a href="/uk/converter/speed/">🚀 Швидкість</a>
-          <a href="/uk/converter/time/">⏰ Час</a>
-          <a href="/uk/converter/">→</a>
+          <a href="/uk/converter/number-system/">💻 Системи числення</a>
+          <a href="/uk/converter/" class="dropdown-all">Усі конвертери →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#7d6608"></span>Інші</div>
+        <a class="nav-link" href="/uk/other/"><span class="dot" style="background:#7d6608"></span>Інші</a>
         <div class="dropdown"><div class="dropdown-inner">
-          <a href="/uk/other/discount/">🏷️ Знижка</a>
-          <a href="/uk/other/fuel/">⛽ Паливо</a>
+          <a href="/uk/other/fuel/">⛽ Витрата палива</a>
+          <a href="/uk/other/electricity/">⚡ Електроенергія</a>
           <a href="/uk/other/date/">📅 Дати</a>
-          <a href="/uk/other/electricity/">⚡ Електрика</a>
-          <a href="/uk/other/tip/">🍽️ Чайові</a>
-          <a href="/uk/other/gpa/">🎓 Середній бал</a>
-          <a href="/uk/other/">→</a>
+          <a href="/uk/other/workdays/">🗓️ Робочі дні</a>
+          <a href="/uk/other/time/">⏱️ Калькулятор часу</a>
+          <a href="/uk/other/discount/">🏷️ Знижка</a>
+          <a href="/uk/other/" class="dropdown-all">Усі інші →</a>
         </div></div>
       </div>
     </nav>
     <div class="header-actions">
       <div class="lang-switcher">
-        <div class="lang-current"><span class="lang-flag">🇺🇦</span>УКР<span class="arrow">▼</span></div>
+        <button type="button" class="lang-current" aria-haspopup="true" aria-expanded="false" aria-label="Мова"><span class="lang-flag">🇺🇦</span>УКР<span class="arrow">▼</span></button>
         <div class="lang-dropdown"><div class="lang-dropdown-inner">
-          <a class="lang-btn active" href="/uk/converter/temperature/"><span class="lang-flag">🇺🇦</span> Українська <span class="lang-check">✓</span></a>
-          <a class="lang-btn" href="/ru/converter/temperature/"><span class="lang-flag">🇷🇺</span> Русский </a>
+          <a class="lang-btn active" href="/uk/converter/temperature/" hreflang="uk" lang="uk"><span class="lang-flag">🇺🇦</span> Українська <span class="lang-check">✓</span></a>
+          <a class="lang-btn" href="/ru/converter/temperature/" hreflang="ru" lang="ru"><span class="lang-flag">🇷🇺</span> Русский</a>
         </div></div>
       </div>
-      <div class="burger" id="burger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+      <button type="button" class="burger" id="burger" aria-label="Меню" aria-controls="mainNav" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
     </div>
   </div>
 </header>
@@ -126,7 +147,7 @@
   </nav>
 </div>
 <div style="background:linear-gradient(135deg,var(--converter-light),#fff);border-bottom:2px solid var(--converter-primary);padding:36px 24px 28px;">
-  <div style="max-width:1200px;margin:0 auto;">
+  <div style="max-width:1152px;margin:0 auto;">
     <div style="font-size:44px;margin-bottom:10px;">🌡️</div>
     <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--converter-primary);margin-bottom:8px;">Конвертер температур онлайн</h1>
     <p style="font-size:16px;color:var(--text-mid);max-width:580px;">Переведіть Цельсій у Фаренгейт, Фаренгейт у Кельвін та навпаки — миттєво і безкоштовно</p>
@@ -248,33 +269,45 @@
       <div class="related-icon">🧪</div>
       <div class="related-name">Об'єм</div>
     </a></div>
+  <section class="seo-block page-meta">
+    <p class="page-updated">Оновлено: <time datetime="2026-12-16">16 грудня 2026</time> · Команда CalcSpace</p>
+  </section>
 </main>
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-grid">
       <div class="footer-brand"><div class="logo">Calc<span>Space</span></div>
-        <p>Безкоштовні онлайн калькулятори.</p>
+        <p>Безкоштовні онлайн калькулятори для щоденних задач: фінанси, здоров'я, ремонт, навчання.</p>
       </div>
-      <div class="footer-col"><h4>Конвертери</h4>
-        <a href="/uk/converter/temperature/">Температура</a>
-        <a href="/uk/converter/length/">Довжина</a>
-        <a href="/uk/converter/weight/">Вага</a>
-        <a href="/uk/converter/">→</a>
-      </div>
-      <div class="footer-col"><h4>Фінанси</h4>
+      <div class="footer-col">
+        <h4>Популярні</h4>
+        <a href="/uk/converter/currency/">Валюта (курс НБУ)</a>
         <a href="/uk/finance/mortgage/">Іпотека</a>
-        <a href="/uk/finance/vat/">ПДВ</a>
-        <a href="/uk/finance/">→</a>
+        <a href="/uk/finance/salary/">Зарплата</a>
+        <a href="/uk/finance/fop/">Податки ФОП</a>
+        <a href="/uk/health/bmi/">ІМТ</a>
+        <a href="/uk/math/percentage/">Відсотки</a>
+        <a href="/uk/construction/tiles/">Плитка</a>
       </div>
-      <div class="footer-col"><h4>Інформація</h4>
+      <div class="footer-col">
+        <h4>Категорії</h4>
+        <a href="/uk/finance/">Фінанси</a>
+        <a href="/uk/health/">Здоров'я</a>
+        <a href="/uk/construction/">Будівництво</a>
+        <a href="/uk/math/">Математика</a>
+        <a href="/uk/converter/">Конвертери</a>
+        <a href="/uk/other/">Інші</a>
+      </div>
+      <div class="footer-col">
+        <h4>Інформація</h4>
         <a href="/uk/about/">Про нас</a>
+        <a href="/uk/contact/">Контакти</a>
         <a href="/uk/privacy/">Конфіденційність</a>
-        <a href="/sitemap.xml">Sitemap</a>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 CalcSpace.</span>
-      <div class="footer-langs"><a href="/uk/">🇺🇦 Українська</a><a href="/ru/">🇷🇺 Русский</a></div>
+      <span>© 2026 CalcSpace. Усі права захищені.</span>
+      <div class="footer-langs"><a href="/uk/" hreflang="uk">🇺🇦 Українська</a><a href="/ru/" hreflang="ru">🇷🇺 Русский</a></div>
     </div>
   </div>
 </footer>

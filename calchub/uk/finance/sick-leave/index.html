@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Калькулятор лікарняних — розрахунок за стажем</title>
+  <meta name="description" content="Розрахуйте лікарняні онлайн: середньоденна зарплата, відсоток за страховим стажем (50–100%), сума від роботодавця та ПФУ, виплата на руки після податків.">
+  <link rel="canonical" href="https://calc-space.online/uk/finance/sick-leave/">
+  <link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/finance/sick-leave/">
+  <link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/finance/sick-leave/">
+  <link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/finance/sick-leave/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Калькулятор лікарняних">
+  <meta property="og:description" content="Розрахуйте лікарняні онлайн: середньоденна зарплата, відсоток за страховим стажем (50–100%), сума від роботодавця та ПФУ, виплата на руки після податків.">
+  <meta property="og:url" content="https://calc-space.online/uk/finance/sick-leave/">
+  <meta property="og:site_name" content="CalcSpace">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://calc-space.online/assets/img/og/uk-finance-sick-leave.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Калькулятор лікарняних">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","dateModified":"2026-12-16","publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},"name":"Калькулятор лікарняних","url":"https://calc-space.online/uk/finance/sick-leave/","description":"Розрахуйте лікарняні онлайн: середньоденна зарплата, відсоток за страховим стажем (50–100%), сума від роботодавця та ПФУ, виплата на руки після податків.","applicationCategory":"FinanceApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript","inLanguage":"uk","isAccessibleForFree":true,"featureList":["Відсоток оплати за страховим стажем","Розподіл між роботодавцем і ПФУ","Обмеження максимальною базою ЄСВ","Сума на руки після податків"],"offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Як розраховуються лікарняні у 2026 році?","acceptedAnswer":{"@type":"Answer","text":"Лікарняні = середньоденна зарплата × відсоток за стажем × кількість днів хвороби. Середньоденна зарплата дорівнює заробітку за 12 календарних місяців перед місяцем хвороби, поділеному на кількість календарних днів цього періоду."}},{"@type":"Question","name":"Який відсоток лікарняних залежно від стажу?","acceptedAnswer":{"@type":"Answer","text":"При страховому стажі до 3 років — 50% середньої зарплати, від 3 до 5 років — 60%, від 5 до 8 років — 70%, понад 8 років — 100%. Окремі категорії (наприклад, постраждалі внаслідок Чорнобильської катастрофи, ветерани війни, донори) отримують 100% незалежно від стажу."}},{"@type":"Question","name":"Хто оплачує лікарняний?","acceptedAnswer":{"@type":"Answer","text":"Перші 5 календарних днів непрацездатності оплачує роботодавець за власний рахунок, а починаючи з 6-го дня — Пенсійний фонд України за рахунок коштів соціального страхування."}},{"@type":"Question","name":"Яка максимальна сума лікарняних за день?","acceptedAnswer":{"@type":"Answer","text":"Середньоденна зарплата обмежується максимальною базою ЄСВ: 20 мінімальних зарплат ÷ 30,44. У 2026 році це 5 681,34 ₴ на день. Якщо страховий стаж за останні 12 місяців менше 6 місяців, денна виплата не може перевищувати МЗП ÷ 30,44 — 284,07 ₴."}},{"@type":"Question","name":"Чи оподатковуються лікарняні?","acceptedAnswer":{"@type":"Answer","text":"Так, з лікарняних утримуються ПДФО 18% і військовий збір 5%. Наприклад, при заробітку 240 000 ₴ за рік, стажі 5–8 років і 10 днях хвороби: 4 602,74 ₴ брутто і 3 544,11 ₴ на руки."}}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Головна","item":"https://calc-space.online/uk/"},{"@type":"ListItem","position":2,"name":"Фінанси","item":"https://calc-space.online/uk/finance/"},{"@type":"ListItem","position":3,"name":"Лікарняні"}]}
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1a6eb5">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header-inner">
+    <a href="/uk/" class="logo" aria-label="Головна CalcSpace">Calc<span>Space</span></a>
+    <nav class="nav" id="mainNav">
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/finance/" aria-current="true"><span class="dot" style="background:#1a6eb5"></span>Фінанси</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/finance/mortgage/">🏠 Іпотека</a>
+          <a href="/uk/finance/credit/">💳 Кредит</a>
+          <a href="/uk/finance/deposit/">🏦 Депозит</a>
+          <a href="/uk/finance/salary/">💵 Зарплата</a>
+          <a href="/uk/finance/vat/">🧾 ПДВ</a>
+          <a href="/uk/finance/fop/">🧑‍💼 Податки ФОП</a>
+          <a href="/uk/finance/customs/">🚗 Розмитнення авто</a>
+          <a href="/uk/finance/" class="dropdown-all">Усі фінансові →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/health/"><span class="dot" style="background:#c0392b"></span>Здоров'я</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/health/bmi/">⚖️ ІМТ</a>
+          <a href="/uk/health/calories/">🥗 Калорії</a>
+          <a href="/uk/health/weight/">📏 Ідеальна вага</a>
+          <a href="/uk/health/body-fat/">💪 Відсоток жиру</a>
+          <a href="/uk/health/pregnancy/">🤰 Вагітність</a>
+          <a href="/uk/health/ovulation/">🌸 Овуляція</a>
+          <a href="/uk/health/" class="dropdown-all">Усі медичні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/construction/"><span class="dot" style="background:#d35400"></span>Будівництво</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/construction/tiles/">🏗️ Плитка</a>
+          <a href="/uk/construction/concrete/">🧱 Бетон</a>
+          <a href="/uk/construction/floor/">📐 Ламінат</a>
+          <a href="/uk/construction/wallpaper/">🖼️ Шпалери</a>
+          <a href="/uk/construction/plaster/">🪣 Штукатурка</a>
+          <a href="/uk/construction/drywall/">🧰 Гіпсокартон</a>
+          <a href="/uk/construction/" class="dropdown-all">Усі будівельні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/math/"><span class="dot" style="background:#6c3483"></span>Математика</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/math/percentage/">📊 Відсотки</a>
+          <a href="/uk/math/fractions/">➗ Дроби</a>
+          <a href="/uk/math/proportion/">⚖️ Пропорції</a>
+          <a href="/uk/math/quadratic/">🧮 Квадратні рівняння</a>
+          <a href="/uk/math/power/">⚡ Степені та корені</a>
+          <a href="/uk/math/" class="dropdown-all">Усі математичні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/converter/"><span class="dot" style="background:#0e7f6a"></span>Конвертери</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/converter/currency/">💱 Валюта (курс НБУ)</a>
+          <a href="/uk/converter/length/">📏 Довжина</a>
+          <a href="/uk/converter/weight/">⚖️ Вага</a>
+          <a href="/uk/converter/temperature/">🌡️ Температура</a>
+          <a href="/uk/converter/area/">📐 Площа</a>
+          <a href="/uk/converter/number-system/">💻 Системи числення</a>
+          <a href="/uk/converter/" class="dropdown-all">Усі конвертери →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/other/"><span class="dot" style="background:#7d6608"></span>Інші</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/other/fuel/">⛽ Витрата палива</a>
+          <a href="/uk/other/electricity/">⚡ Електроенергія</a>
+          <a href="/uk/other/date/">📅 Дати</a>
+          <a href="/uk/other/workdays/">🗓️ Робочі дні</a>
+          <a href="/uk/other/time/">⏱️ Калькулятор часу</a>
+          <a href="/uk/other/discount/">🏷️ Знижка</a>
+          <a href="/uk/other/" class="dropdown-all">Усі інші →</a>
+        </div></div>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switcher">
+        <button type="button" class="lang-current" aria-haspopup="true" aria-expanded="false" aria-label="Мова"><span class="lang-flag">🇺🇦</span>УКР<span class="arrow">▼</span></button>
+        <div class="lang-dropdown"><div class="lang-dropdown-inner">
+          <a class="lang-btn active" href="/uk/finance/sick-leave/" hreflang="uk" lang="uk"><span class="lang-flag">🇺🇦</span> Українська <span class="lang-check">✓</span></a>
+          <a class="lang-btn" href="/ru/finance/sick-leave/" hreflang="ru" lang="ru"><span class="lang-flag">🇷🇺</span> Русский</a>
+        </div></div>
+      </div>
+      <button type="button" class="burger" id="burger" aria-label="Меню" aria-controls="mainNav" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="breadcrumb-bar">
+  <nav class="breadcrumb">
+    <a href="/uk/">Головна</a><span class="sep">›</span>
+    <a href="/uk/finance/">Фінанси</a><span class="sep">›</span>
+    <span>Лікарняні</span>
+  </nav>
+</div>
+<div style="background:linear-gradient(135deg,var(--finance-light),#fff);border-bottom:2px solid var(--finance-primary);padding:36px 24px 28px;">
+  <div style="max-width:1152px;margin:0 auto;">
+    <div style="font-size:44px;margin-bottom:10px;">🤒</div>
+    <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--finance-primary);margin-bottom:8px;">Калькулятор лікарняних</h1>
+    <p style="font-size:16px;color:var(--text-mid);max-width:620px;">Допомога з тимчасової непрацездатності залежно від стажу: хто платить і скільки на руки</p>
+  </div>
+</div>
+<main class="main">
+  <div class="calc-layout">
+    <div class="calc-card"><h2>Параметри</h2>
+      <div class="form-group"><label for="sEarn">Заробіток за 12 місяців, брутто (₴)</label><input type="number" id="sEarn" value="240000" min="0" step="100"></div>
+      <div class="form-group"><label for="sPeriod">Календарних днів у розрахунковому періоді</label><input type="number" id="sPeriod" value="365" min="1" max="366" step="1"></div>
+      <div class="form-group"><label for="sDays">Днів непрацездатності</label><input type="number" id="sDays" value="10" min="1" max="365" step="1"></div>
+      <div class="form-group"><label for="sStage">Страховий стаж</label><select id="sStage"><option value="0.5">До 3 років — 50%</option><option value="0.6">Від 3 до 5 років — 60%</option><option value="0.7" selected>Від 5 до 8 років — 70%</option><option value="1">Понад 8 років — 100%</option><option value="1p">Пільгова категорія — 100% незалежно від стажу</option></select></div>
+      <div class="form-group"><label for="sShort">Стаж за останні 12 місяців</label><select id="sShort"><option value="0" selected>6 місяців і більше</option><option value="1">Менше 6 місяців</option></select></div>
+      <div class="form-group"><label for="sMzp">Мінімальна зарплата (₴)</label><input type="number" id="sMzp" value="8647" min="1" step="1"></div>
+      <div id="cErr" style="display:none;color:#c0392b;font-size:14px;margin:4px 0 12px;"></div>
+      <button class="calc-btn" style="background:linear-gradient(135deg,var(--finance-primary),var(--finance-accent))" onclick="calc()">Розрахувати лікарняні</button>
+    </div>
+    <div class="result-card"><h2>Результат</h2>
+      <div class="result-main" id="cResult" style="display:none;background:var(--finance-light);color:var(--finance-primary)">
+        <div class="result-label">Лікарняні на руки</div>
+        <div class="result-value" id="sNet">—</div>
+      </div>
+      <div class="result-row"><span>Нараховано (брутто)</span><span id="sGross">—</span></div>
+      <div class="result-row"><span>Середньоденна зарплата</span><span id="sAvg">—</span></div>
+      <div class="result-row"><span>Виплата за 1 день</span><span id="sDaily">—</span></div>
+      <div class="result-row"><span>Оплачує роботодавець (перші 5 днів)</span><span id="sEmp">—</span></div>
+      <div class="result-row"><span>Оплачує ПФУ (з 6-го дня)</span><span id="sPfu">—</span></div>
+      <div class="result-row"><span>ПДФО + військовий збір (23%)</span><span id="sTax">—</span></div>
+
+    </div>
+  </div>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Часті запитання</h2>
+    <div class="faq-item">
+      <div class="faq-question">Як розраховуються лікарняні у 2026 році?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Лікарняні = середньоденна зарплата × відсоток за стажем × кількість днів хвороби. Середньоденна зарплата дорівнює заробітку за 12 календарних місяців перед місяцем хвороби, поділеному на кількість календарних днів цього періоду.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Який відсоток лікарняних залежно від стажу?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">При страховому стажі до 3 років — 50% середньої зарплати, від 3 до 5 років — 60%, від 5 до 8 років — 70%, понад 8 років — 100%. Окремі категорії (наприклад, постраждалі внаслідок Чорнобильської катастрофи, ветерани війни, донори) отримують 100% незалежно від стажу.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Хто оплачує лікарняний?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Перші 5 календарних днів непрацездатності оплачує роботодавець за власний рахунок, а починаючи з 6-го дня — Пенсійний фонд України за рахунок коштів соціального страхування.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Яка максимальна сума лікарняних за день?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Середньоденна зарплата обмежується максимальною базою ЄСВ: 20 мінімальних зарплат ÷ 30,44. У 2026 році це 5 681,34 ₴ на день. Якщо страховий стаж за останні 12 місяців менше 6 місяців, денна виплата не може перевищувати МЗП ÷ 30,44 — 284,07 ₴.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Чи оподатковуються лікарняні?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Так, з лікарняних утримуються ПДФО 18% і військовий збір 5%. Наприклад, при заробітку 240 000 ₴ за рік, стажі 5–8 років і 10 днях хвороби: 4 602,74 ₴ брутто і 3 544,11 ₴ на руки.</div>
+    </div>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Відсоток оплати лікарняних за страховим стажем</h2>
+    <div style="overflow-x:auto;margin-bottom:16px">
+      <table style="width:100%;border-collapse:collapse;font-size:14px">
+        <thead><tr style="background:var(--finance-primary);color:#fff"><th style="padding:12px 16px;text-align:left">Страховий стаж</th><th style="padding:12px 16px;text-align:left">Відсоток оплати</th><th style="padding:12px 16px;text-align:left">Приклад: середньоденна 657,53 ₴</th></tr></thead>
+        <tbody>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">До 3 років</td><td style="padding:11px 16px">50%</td><td style="padding:11px 16px">328,77 ₴/день</td></tr>
+          <tr style="background:var(--bg-page)"><td style="padding:11px 16px;font-weight:700">3–5 років</td><td style="padding:11px 16px">60%</td><td style="padding:11px 16px">394,52 ₴/день</td></tr>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">5–8 років</td><td style="padding:11px 16px">70%</td><td style="padding:11px 16px">460,27 ₴/день</td></tr>
+          <tr style="background:var(--bg-page)"><td style="padding:11px 16px;font-weight:700">Понад 8 років</td><td style="padding:11px 16px">100%</td><td style="padding:11px 16px">657,53 ₴/день</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Як користуватися калькулятором лікарняних</h2>
+    <p>Введіть заробіток за 12 календарних місяців перед місяцем, у якому почалася хвороба, кількість календарних днів у цьому періоді та кількість днів непрацездатності за листком. Оберіть страховий стаж — калькулятор застосує відповідний відсоток, обмеження максимальною базою ЄСВ і покаже, яку частину оплатить роботодавець, а яку — ПФУ.</p>
+    <p>Якщо в розрахунковому періоді були дні, за які не нараховувалась зарплата з поважних причин, зменште кількість днів періоду на ці дні.</p>
+  </section>
+  <h2 class="section-title">Схожі калькулятори</h2>
+  <div class="related-grid" style="margin-bottom:48px;">
+    <a href="/uk/finance/vacation/" class="related-card">
+      <div class="related-icon">🏖️</div>
+      <div class="related-name">Відпускні</div>
+    </a>
+    <a href="/uk/finance/salary/" class="related-card">
+      <div class="related-icon">💵</div>
+      <div class="related-name">Зарплата</div>
+    </a>
+    <a href="/uk/health/age/" class="related-card">
+      <div class="related-icon">🎂</div>
+      <div class="related-name">Вік</div>
+    </a>
+    <a href="/uk/other/date/" class="related-card">
+      <div class="related-icon">📅</div>
+      <div class="related-name">Дати</div>
+    </a>
+  </div>
+  <section class="seo-block page-meta">
+    <p class="page-updated">Оновлено: <time datetime="2026-12-16">16 грудня 2026</time> · Команда CalcSpace</p>
+    <h3>Джерела та методика</h3>
+    <ul>
+      <li>Закон України «Про загальнообов'язкове державне соціальне страхування», ст. 22, 24 — розмір допомоги залежно від страхового стажу</li>
+      <li>Порядок обчислення середньої заробітної плати для розрахунку виплат за соціальним страхуванням, постанова КМУ від 26.09.2001 № 1266</li>
+      <li>Максимальна база нарахування ЄСВ — 20 мінімальних зарплат (172 940 ₴ у 2026 році)</li>
+    </ul>
+    <p class="page-disclaimer">Результати мають довідковий характер. Точні суми уточнюйте в бухгалтерії, податковій або в митного брокера.</p>
+  </section>
+</main>
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="logo">Calc<span>Space</span></div>
+        <p>Безкоштовні онлайн калькулятори для щоденних задач: фінанси, здоров'я, ремонт, навчання.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Популярні</h4>
+        <a href="/uk/converter/currency/">Валюта (курс НБУ)</a>
+        <a href="/uk/finance/mortgage/">Іпотека</a>
+        <a href="/uk/finance/salary/">Зарплата</a>
+        <a href="/uk/finance/fop/">Податки ФОП</a>
+        <a href="/uk/health/bmi/">ІМТ</a>
+        <a href="/uk/math/percentage/">Відсотки</a>
+        <a href="/uk/construction/tiles/">Плитка</a>
+      </div>
+      <div class="footer-col">
+        <h4>Категорії</h4>
+        <a href="/uk/finance/">Фінанси</a>
+        <a href="/uk/health/">Здоров'я</a>
+        <a href="/uk/construction/">Будівництво</a>
+        <a href="/uk/math/">Математика</a>
+        <a href="/uk/converter/">Конвертери</a>
+        <a href="/uk/other/">Інші</a>
+      </div>
+      <div class="footer-col">
+        <h4>Інформація</h4>
+        <a href="/uk/about/">Про нас</a>
+        <a href="/uk/contact/">Контакти</a>
+        <a href="/uk/privacy/">Конфіденційність</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CalcSpace. Усі права захищені.</span>
+      <div class="footer-langs"><a href="/uk/" hreflang="uk">🇺🇦 Українська</a><a href="/ru/" hreflang="ru">🇷🇺 Русский</a></div>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/main.js"></script>
+<script>
+var T={"errEarn":"Вкажіть заробіток і кількість днів.","capped":" (обмежено максимумом)"};
+var LOC='uk-UA';
+function fmt(n,d){d=d||0;return Number(n).toLocaleString(LOC,{minimumFractionDigits:d,maximumFractionDigits:d});}
+function val(id){var e=document.getElementById(id);return e?parseFloat(String(e.value).replace(',','.')):NaN;}
+function setT(id,t){var e=document.getElementById(id);if(e)e.textContent=t;}
+function show(id,on){var e=document.getElementById(id);if(e)e.style.display=on?'':'none';}
+function err(msg){var e=document.getElementById('cErr');e.textContent=msg||'';e.style.display=msg?'block':'none';if(msg)document.getElementById('cResult').style.display='none';return !msg;}
+function done(){document.getElementById('cResult').style.display='block';}
+
+function calc(){
+  var earn=val('sEarn'), per=val('sPeriod'), days=val('sDays'), st=document.getElementById('sStage').value, mzp=val('sMzp');
+  var short=document.getElementById('sShort').value==='1';
+  if(!(earn>0)||!(per>0)||!(days>0)||!(mzp>0)) return err(T.errEarn);
+  err('');
+  var pct=st==='1p'?1:parseFloat(st);
+  var avg=earn/per, maxAvg=20*mzp/30.44, capped=false;
+  if(avg>maxAvg){avg=maxAvg;capped=true;}
+  var daily=avg*pct;
+  if(short&&daily>mzp/30.44){daily=mzp/30.44;capped=true;}
+  var gross=daily*days, emp=daily*Math.min(5,days), pfu=gross-emp, tax=gross*0.23;
+  done();
+  setT('sNet',fmt(gross-tax,2)+' ₴');setT('sGross',fmt(gross,2)+' ₴');setT('sAvg',fmt(earn/per,2)+' ₴');
+  setT('sDaily',fmt(daily,2)+' ₴'+(capped?T.capped:''));setT('sEmp',fmt(emp,2)+' ₴');setT('sPfu',fmt(pfu,2)+' ₴');setT('sTax',fmt(tax,2)+' ₴');
+}
+</script>
+</body>
+</html>

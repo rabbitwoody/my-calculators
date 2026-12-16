@@ -25,7 +25,7 @@
   <meta property="og:title" content="Калькулятор бетона онлайн — объём и состав смеси">
   <meta property="og:description" content="Рассчитайте объём бетона и количество цемента, песка, щебня и воды для фундамента или стяжки. Марки М100–М300. Бесплатно, мгновенно.">
   <meta property="og:url" content="https://calc-space.online/ru/construction/concrete/">
-  <meta property="og:locale" content="ru_RU">
+  <meta property="og:locale" content="ru_UA">
   <meta property="og:image" content="https://calc-space.online/assets/img/og/ru-construction-concrete.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -34,8 +34,7 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:site" content="@calcspace">
-  <meta name="twitter:title" content="Калькулятор бетона онлайн 2026 — объём и состав смеси | CalcSpace">
+  <meta name="twitter:title" content="Калькулятор бетона онлайн — объём и состав смеси | CalcSpace">
   <meta name="twitter:description" content="Рассчитайте объём бетона и количество цемента, песка, щебня и воды онлайн и бесплатно. Марки М100–М300.">
   <meta name="twitter:image" content="https://calc-space.online/assets/img/og/ru-construction-concrete.png">
   <meta name="twitter:image:alt" content="Калькулятор бетона — CalcSpace">
@@ -44,7 +43,7 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebApplication",
+    "@type": "WebApplication", "dateModified":"2026-12-16", "publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},
     "name": "Калькулятор бетона онлайн",
     "url": "https://calc-space.online/ru/construction/concrete/",
     "applicationCategory": "UtilitiesApplication",
@@ -117,41 +116,6 @@
   </script>
 
   <!-- Schema: HowTo -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "HowTo",
-    "name": "Как рассчитать количество бетона онлайн",
-    "description": "Пошаговая инструкция для расчёта объёма бетона и состава смеси с помощью калькулятора CalcSpace.",
-    "totalTime": "PT1M",
-    "tool": [
-      {
-        "@type": "HowToTool",
-        "name": "Калькулятор бетона CalcSpace"
-      }
-    ],
-    "step": [
-      {
-        "@type": "HowToStep",
-        "position": 1,
-        "name": "Введите размеры конструкции",
-        "text": "Укажите длину, ширину и толщину (высоту) конструкции в метрах — фундамента, стяжки или перекрытия."
-      },
-      {
-        "@type": "HowToStep",
-        "position": 2,
-        "name": "Выберите марку бетона",
-        "text": "Выберите марку бетона: М100 для подготовки, М150–М200 для стяжки, М200–М250 для фундамента, М300 для нагруженных конструкций."
-      },
-      {
-        "@type": "HowToStep",
-        "position": 3,
-        "name": "Нажмите «Рассчитать бетон»",
-        "text": "Калькулятор мгновенно покажет объём бетона в м³ и необходимое количество цемента (в кг и мешках), песка, щебня и воды."
-      }
-    ]
-  }
-  </script>
 
   <!-- Schema: BreadcrumbList -->
   <script type="application/ld+json">
@@ -166,89 +130,100 @@
   }
   </script>
 
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1a6eb5">
   <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body>
 <header class="header">
   <div class="header-inner">
-    <a href="/ru/" class="logo">Calc<span>Space</span></a>
+    <a href="/ru/" class="logo" aria-label="Главная CalcSpace">Calc<span>Space</span></a>
     <nav class="nav" id="mainNav">
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#1a6eb5"></span>Финансы</div>
+        <a class="nav-link" href="/ru/finance/"><span class="dot" style="background:#1a6eb5"></span>Финансы</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/ru/finance/mortgage/">🏠 Ипотека</a>
           <a href="/ru/finance/credit/">💳 Кредит</a>
-          <a href="/ru/finance/vat/">🧾 НДС</a>
-          <a href="/ru/finance/salary/">💵 Зарплата</a>
           <a href="/ru/finance/deposit/">🏦 Депозит</a>
-          <a href="/ru/finance/">→</a>
+          <a href="/ru/finance/salary/">💵 Зарплата</a>
+          <a href="/ru/finance/vat/">🧾 НДС</a>
+          <a href="/ru/finance/fop/">🧑‍💼 Налоги ФЛП</a>
+          <a href="/ru/finance/customs/">🚗 Растаможка авто</a>
+          <a href="/ru/finance/" class="dropdown-all">Все финансовые →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#c0392b"></span>Здоровье</div>
+        <a class="nav-link" href="/ru/health/"><span class="dot" style="background:#c0392b"></span>Здоровье</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/ru/health/bmi/">⚖️ ИМТ</a>
           <a href="/ru/health/calories/">🥗 Калории</a>
+          <a href="/ru/health/weight/">📏 Идеальный вес</a>
+          <a href="/ru/health/body-fat/">💪 Процент жира</a>
           <a href="/ru/health/pregnancy/">🤰 Беременность</a>
-          <a href="/ru/health/">→</a>
+          <a href="/ru/health/ovulation/">🌸 Овуляция</a>
+          <a href="/ru/health/" class="dropdown-all">Все медицинские →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#d35400"></span>Строительство</div>
+        <a class="nav-link" href="/ru/construction/" aria-current="true"><span class="dot" style="background:#d35400"></span>Строительство</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/ru/construction/tiles/">🏗️ Плитка</a>
           <a href="/ru/construction/concrete/">🧱 Бетон</a>
-          <a href="/ru/construction/paint/">🎨 Краска</a>
-          <a href="/ru/construction/brick/">🧱 Кирпич</a>
+          <a href="/ru/construction/floor/">📐 Ламинат</a>
           <a href="/ru/construction/wallpaper/">🖼️ Обои</a>
-          <a href="/ru/construction/area/">📐 Площадь</a>
-          <a href="/ru/construction/floor/">🪵 Ламинат</a>
-          <a href="/ru/construction/">→</a>
+          <a href="/ru/construction/plaster/">🪣 Штукатурка</a>
+          <a href="/ru/construction/drywall/">🧰 Гипсокартон</a>
+          <a href="/ru/construction/" class="dropdown-all">Все строительные →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#6c3483"></span>Математика</div>
+        <a class="nav-link" href="/ru/math/"><span class="dot" style="background:#6c3483"></span>Математика</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/ru/math/percentage/">📊 Проценты</a>
           <a href="/ru/math/fractions/">➗ Дроби</a>
-          <a href="/ru/math/power/">⚡ Степени</a>
-          <a href="/ru/math/prime/">🔢 Простые числа</a>
-          <a href="/ru/math/">→</a>
+          <a href="/ru/math/proportion/">⚖️ Пропорции</a>
+          <a href="/ru/math/quadratic/">🧮 Квадратные уравнения</a>
+          <a href="/ru/math/power/">⚡ Степени и корни</a>
+          <a href="/ru/math/" class="dropdown-all">Все математические →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#0e7f6a"></span>Конвертеры</div>
+        <a class="nav-link" href="/ru/converter/"><span class="dot" style="background:#0e7f6a"></span>Конвертеры</a>
         <div class="dropdown"><div class="dropdown-inner">
-          <a href="/ru/converter/temperature/">🌡️ Температура</a>
+          <a href="/ru/converter/currency/">💱 Валюта (курс НБУ)</a>
           <a href="/ru/converter/length/">📏 Длина</a>
+          <a href="/ru/converter/weight/">⚖️ Вес</a>
+          <a href="/ru/converter/temperature/">🌡️ Температура</a>
           <a href="/ru/converter/area/">📐 Площадь</a>
-          <a href="/ru/converter/speed/">🚀 Скорость</a>
-          <a href="/ru/converter/time/">⏰ Время</a>
-          <a href="/ru/converter/">→</a>
+          <a href="/ru/converter/number-system/">💻 Системы счисления</a>
+          <a href="/ru/converter/" class="dropdown-all">Все конвертеры →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#7d6608"></span>Другие</div>
+        <a class="nav-link" href="/ru/other/"><span class="dot" style="background:#7d6608"></span>Другие</a>
         <div class="dropdown"><div class="dropdown-inner">
-          <a href="/ru/other/discount/">🏷️ Скидка</a>
-          <a href="/ru/other/fuel/">⛽ Топливо</a>
+          <a href="/ru/other/fuel/">⛽ Расход топлива</a>
+          <a href="/ru/other/electricity/">⚡ Электроэнергия</a>
           <a href="/ru/other/date/">📅 Даты</a>
-          <a href="/ru/other/electricity/">⚡ Электрика</a>
-          <a href="/ru/other/tip/">🍽️ Чаевые</a>
-          <a href="/ru/other/gpa/">🎓 Средний балл</a>
-          <a href="/ru/other/">→</a>
+          <a href="/ru/other/workdays/">🗓️ Рабочие дни</a>
+          <a href="/ru/other/time/">⏱️ Калькулятор времени</a>
+          <a href="/ru/other/discount/">🏷️ Скидка</a>
+          <a href="/ru/other/" class="dropdown-all">Все другие →</a>
         </div></div>
       </div>
     </nav>
     <div class="header-actions">
       <div class="lang-switcher">
-        <div class="lang-current"><span class="lang-flag">🇷🇺</span>РУС<span class="arrow">▼</span></div>
+        <button type="button" class="lang-current" aria-haspopup="true" aria-expanded="false" aria-label="Язык"><span class="lang-flag">🇷🇺</span>РУС<span class="arrow">▼</span></button>
         <div class="lang-dropdown"><div class="lang-dropdown-inner">
-          <a class="lang-btn" href="/uk/construction/concrete/"><span class="lang-flag">🇺🇦</span> Українська </a>
-          <a class="lang-btn active" href="/ru/construction/concrete/"><span class="lang-flag">🇷🇺</span> Русский <span class="lang-check">✓</span></a>
+          <a class="lang-btn" href="/uk/construction/concrete/" hreflang="uk" lang="uk"><span class="lang-flag">🇺🇦</span> Українська</a>
+          <a class="lang-btn active" href="/ru/construction/concrete/" hreflang="ru" lang="ru"><span class="lang-flag">🇷🇺</span> Русский <span class="lang-check">✓</span></a>
         </div></div>
       </div>
-      <div class="burger" id="burger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+      <button type="button" class="burger" id="burger" aria-label="Меню" aria-controls="mainNav" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
     </div>
   </div>
 </header>
@@ -260,7 +235,7 @@
   </nav>
 </div>
 <div style="background:linear-gradient(135deg,var(--construction-light),#fff);border-bottom:2px solid var(--construction-primary);padding:36px 24px 28px;">
-  <div style="max-width:1200px;margin:0 auto;">
+  <div style="max-width:1152px;margin:0 auto;">
     <div style="font-size:44px;margin-bottom:10px;">🧱</div>
     <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--construction-primary);margin-bottom:8px;">Калькулятор бетона</h1>
     <p style="font-size:16px;color:var(--text-mid);max-width:580px;">Рассчитайте объём бетона и состав смеси (цемент, песок, щебень, вода) для фундамента, стяжки или перекрытия</p>
@@ -312,7 +287,7 @@
     </div>
   </section>
   <section class="seo-block" style="margin-bottom:40px;">
-  <h2>Калькулятор бетона онлайн 2026</h2>
+  <h2>Калькулятор бетона онлайн</h2>
   <p>Калькулятор бетона поможет точно рассчитать <strong>объём смеси и количество материалов</strong> — цемента, песка, щебня и воды — для любой строительной конструкции: фундамента, стяжки пола, перекрытия или отмостки.</p>
   <h3>Состав бетона по маркам</h3>
   <p>Марка бетона определяет прочность и расход цемента. <strong>М100</strong> — подготовительный слой (250 кг цемента/м³). <strong>М200</strong> — стяжки, ленточный фундамент (320 кг/м³). <strong>М250–М300</strong> — монолитные плиты, нагруженные конструкции (350–390 кг/м³). Чем выше марка — тем больше цемента и прочнее бетон.</p>
@@ -336,34 +311,45 @@
       <div class="related-icon">📐</div>
       <div class="related-name">Площадь</div>
     </a></div>
+  <section class="seo-block page-meta">
+    <p class="page-updated">Обновлено: <time datetime="2026-12-16">16 декабря 2026</time> · Команда CalcSpace</p>
+  </section>
 </main>
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-grid">
       <div class="footer-brand"><div class="logo">Calc<span>Space</span></div>
-        <p>Бесплатные онлайн калькуляторы.</p>
+        <p>Бесплатные онлайн калькуляторы для повседневных задач: финансы, здоровье, ремонт, учёба.</p>
       </div>
-      <div class="footer-col"><h4>Финансы</h4>
+      <div class="footer-col">
+        <h4>Популярные</h4>
+        <a href="/ru/converter/currency/">Валюта (курс НБУ)</a>
         <a href="/ru/finance/mortgage/">Ипотека</a>
-        <a href="/ru/finance/vat/">НДС</a>
         <a href="/ru/finance/salary/">Зарплата</a>
-        <a href="/ru/finance/">Все →</a>
-      </div>
-      <div class="footer-col"><h4>Строительство</h4>
+        <a href="/ru/finance/fop/">Налоги ФЛП</a>
+        <a href="/ru/health/bmi/">ИМТ</a>
+        <a href="/ru/math/percentage/">Проценты</a>
         <a href="/ru/construction/tiles/">Плитка</a>
-        <a href="/ru/construction/concrete/">Бетон</a>
-        <a href="/ru/construction/paint/">Краска</a>
-        <a href="/ru/construction/">Все →</a>
       </div>
-      <div class="footer-col"><h4>Информация</h4>
+      <div class="footer-col">
+        <h4>Категории</h4>
+        <a href="/ru/finance/">Финансы</a>
+        <a href="/ru/health/">Здоровье</a>
+        <a href="/ru/construction/">Строительство</a>
+        <a href="/ru/math/">Математика</a>
+        <a href="/ru/converter/">Конвертеры</a>
+        <a href="/ru/other/">Другие</a>
+      </div>
+      <div class="footer-col">
+        <h4>Информация</h4>
         <a href="/ru/about/">О нас</a>
+        <a href="/ru/contact/">Контакты</a>
         <a href="/ru/privacy/">Конфиденциальность</a>
-        <a href="/sitemap.xml">Sitemap</a>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 CalcSpace.</span>
-      <div class="footer-langs"><a href="/uk/">🇺🇦 Українська</a><a href="/ru/">🇷🇺 Русский</a></div>
+      <span>© 2026 CalcSpace. Все права защищены.</span>
+      <div class="footer-langs"><a href="/uk/" hreflang="uk">🇺🇦 Українська</a><a href="/ru/" hreflang="ru">🇷🇺 Русский</a></div>
     </div>
   </div>
 </footer>

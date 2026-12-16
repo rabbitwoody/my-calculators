@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Калькулятор площі та периметра фігур онлайн</title>
+  <meta name="description" content="Обчисліть площу та периметр фігур онлайн: квадрат, прямокутник, трикутник (за формулою Герона), коло, трапеція, паралелограм, ромб і еліпс. З формулами.">
+  <link rel="canonical" href="https://calc-space.online/uk/math/shapes/">
+  <link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/math/shapes/">
+  <link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/math/shapes/">
+  <link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/math/shapes/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Калькулятор площі фігур">
+  <meta property="og:description" content="Обчисліть площу та периметр фігур онлайн: квадрат, прямокутник, трикутник (за формулою Герона), коло, трапеція, паралелограм, ромб і еліпс. З формулами.">
+  <meta property="og:url" content="https://calc-space.online/uk/math/shapes/">
+  <meta property="og:site_name" content="CalcSpace">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://calc-space.online/assets/img/og/uk-math-shapes.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Калькулятор площі фігур">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","dateModified":"2026-12-16","publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},"name":"Калькулятор площі фігур","url":"https://calc-space.online/uk/math/shapes/","description":"Обчисліть площу та периметр фігур онлайн: квадрат, прямокутник, трикутник (за формулою Герона), коло, трапеція, паралелограм, ромб і еліпс. З формулами.","applicationCategory":"EducationalApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript","inLanguage":"uk","isAccessibleForFree":true,"featureList":["9 геометричних фігур","Формула Герона для трикутника","Периметр і довжина кола","Діагоналі, висоти, середня лінія"],"offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Як знайти площу трикутника, якщо відомі тільки сторони?","acceptedAnswer":{"@type":"Answer","text":"За формулою Герона: спочатку півпериметр p = (a + b + c) / 2, потім S = √(p(p − a)(p − b)(p − c)). Наприклад, для сторін 3, 4 і 5: p = 6, S = √(6 × 3 × 2 × 1) = 6."}},{"@type":"Question","name":"Як обчислити площу круга?","acceptedAnswer":{"@type":"Answer","text":"S = π × r², де r — радіус. Довжина кола L = 2πr. Якщо відомий діаметр, радіус дорівнює половині діаметра: для круга діаметром 10 см площа ≈ 78,54 см²."}},{"@type":"Question","name":"Як знайти площу трапеції?","acceptedAnswer":{"@type":"Answer","text":"Площа трапеції дорівнює півсумі основ, помноженій на висоту: S = (a + b) / 2 × h. Півсума основ — це також довжина середньої лінії трапеції."}},{"@type":"Question","name":"Як знайти площу ромба?","acceptedAnswer":{"@type":"Answer","text":"Найпростіше — через діагоналі: S = d₁ × d₂ / 2. Сторону ромба можна знайти за теоремою Піфагора з половин діагоналей, а периметр дорівнює чотирьом сторонам."}}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Головна","item":"https://calc-space.online/uk/"},{"@type":"ListItem","position":2,"name":"Математика","item":"https://calc-space.online/uk/math/"},{"@type":"ListItem","position":3,"name":"Площа фігур"}]}
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1a6eb5">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header-inner">
+    <a href="/uk/" class="logo" aria-label="Головна CalcSpace">Calc<span>Space</span></a>
+    <nav class="nav" id="mainNav">
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/finance/"><span class="dot" style="background:#1a6eb5"></span>Фінанси</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/finance/mortgage/">🏠 Іпотека</a>
+          <a href="/uk/finance/credit/">💳 Кредит</a>
+          <a href="/uk/finance/deposit/">🏦 Депозит</a>
+          <a href="/uk/finance/salary/">💵 Зарплата</a>
+          <a href="/uk/finance/vat/">🧾 ПДВ</a>
+          <a href="/uk/finance/fop/">🧑‍💼 Податки ФОП</a>
+          <a href="/uk/finance/customs/">🚗 Розмитнення авто</a>
+          <a href="/uk/finance/" class="dropdown-all">Усі фінансові →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/health/"><span class="dot" style="background:#c0392b"></span>Здоров'я</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/health/bmi/">⚖️ ІМТ</a>
+          <a href="/uk/health/calories/">🥗 Калорії</a>
+          <a href="/uk/health/weight/">📏 Ідеальна вага</a>
+          <a href="/uk/health/body-fat/">💪 Відсоток жиру</a>
+          <a href="/uk/health/pregnancy/">🤰 Вагітність</a>
+          <a href="/uk/health/ovulation/">🌸 Овуляція</a>
+          <a href="/uk/health/" class="dropdown-all">Усі медичні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/construction/"><span class="dot" style="background:#d35400"></span>Будівництво</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/construction/tiles/">🏗️ Плитка</a>
+          <a href="/uk/construction/concrete/">🧱 Бетон</a>
+          <a href="/uk/construction/floor/">📐 Ламінат</a>
+          <a href="/uk/construction/wallpaper/">🖼️ Шпалери</a>
+          <a href="/uk/construction/plaster/">🪣 Штукатурка</a>
+          <a href="/uk/construction/drywall/">🧰 Гіпсокартон</a>
+          <a href="/uk/construction/" class="dropdown-all">Усі будівельні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/math/" aria-current="true"><span class="dot" style="background:#6c3483"></span>Математика</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/math/percentage/">📊 Відсотки</a>
+          <a href="/uk/math/fractions/">➗ Дроби</a>
+          <a href="/uk/math/proportion/">⚖️ Пропорції</a>
+          <a href="/uk/math/quadratic/">🧮 Квадратні рівняння</a>
+          <a href="/uk/math/power/">⚡ Степені та корені</a>
+          <a href="/uk/math/" class="dropdown-all">Усі математичні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/converter/"><span class="dot" style="background:#0e7f6a"></span>Конвертери</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/converter/currency/">💱 Валюта (курс НБУ)</a>
+          <a href="/uk/converter/length/">📏 Довжина</a>
+          <a href="/uk/converter/weight/">⚖️ Вага</a>
+          <a href="/uk/converter/temperature/">🌡️ Температура</a>
+          <a href="/uk/converter/area/">📐 Площа</a>
+          <a href="/uk/converter/number-system/">💻 Системи числення</a>
+          <a href="/uk/converter/" class="dropdown-all">Усі конвертери →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/other/"><span class="dot" style="background:#7d6608"></span>Інші</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/other/fuel/">⛽ Витрата палива</a>
+          <a href="/uk/other/electricity/">⚡ Електроенергія</a>
+          <a href="/uk/other/date/">📅 Дати</a>
+          <a href="/uk/other/workdays/">🗓️ Робочі дні</a>
+          <a href="/uk/other/time/">⏱️ Калькулятор часу</a>
+          <a href="/uk/other/discount/">🏷️ Знижка</a>
+          <a href="/uk/other/" class="dropdown-all">Усі інші →</a>
+        </div></div>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switcher">
+        <button type="button" class="lang-current" aria-haspopup="true" aria-expanded="false" aria-label="Мова"><span class="lang-flag">🇺🇦</span>УКР<span class="arrow">▼</span></button>
+        <div class="lang-dropdown"><div class="lang-dropdown-inner">
+          <a class="lang-btn active" href="/uk/math/shapes/" hreflang="uk" lang="uk"><span class="lang-flag">🇺🇦</span> Українська <span class="lang-check">✓</span></a>
+          <a class="lang-btn" href="/ru/math/shapes/" hreflang="ru" lang="ru"><span class="lang-flag">🇷🇺</span> Русский</a>
+        </div></div>
+      </div>
+      <button type="button" class="burger" id="burger" aria-label="Меню" aria-controls="mainNav" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="breadcrumb-bar">
+  <nav class="breadcrumb">
+    <a href="/uk/">Головна</a><span class="sep">›</span>
+    <a href="/uk/math/">Математика</a><span class="sep">›</span>
+    <span>Площа фігур</span>
+  </nav>
+</div>
+<div style="background:linear-gradient(135deg,var(--math-light),#fff);border-bottom:2px solid var(--math-primary);padding:36px 24px 28px;">
+  <div style="max-width:1152px;margin:0 auto;">
+    <div style="font-size:44px;margin-bottom:10px;">🔷</div>
+    <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--math-primary);margin-bottom:8px;">Калькулятор площі фігур</h1>
+    <p style="font-size:16px;color:var(--text-mid);max-width:620px;">Площа, периметр, діагоналі та висоти для 9 геометричних фігур з формулами</p>
+  </div>
+</div>
+<main class="main">
+  <div class="calc-layout">
+    <div class="calc-card"><h2>Параметри</h2>
+      <div class="form-group"><label for="gShape">Фігура</label><select id="gShape"><option value="square">Квадрат</option><option value="rect" selected>Прямокутник</option><option value="tri">Трикутник (основа і висота)</option><option value="tri3">Трикутник (три сторони)</option><option value="circle">Коло / круг</option><option value="trap">Трапеція</option><option value="par">Паралелограм</option><option value="rhomb">Ромб (за діагоналями)</option><option value="ellipse">Еліпс</option></select></div>
+      <div class="form-group" id="grpA"><label for="gA">a</label><input type="number" id="gA" value="6" min="0" step="any"></div>
+      <div class="form-group" id="grpB"><label for="gB">b</label><input type="number" id="gB" value="4" min="0" step="any"></div>
+      <div class="form-group" id="grpC"><label for="gC">c</label><input type="number" id="gC" value="5" min="0" step="any"></div>
+      <div class="form-group" id="grpD"><label for="gD">d</label><input type="number" id="gD" value="5" min="0" step="any"></div>
+      <div class="form-group" id="grpH"><label for="gH">h</label><input type="number" id="gH" value="3" min="0" step="any"></div>
+      <p id="gNote" style="font-size:13px;color:var(--text-light);margin:-8px 0 16px;">Одиниці будь-які (см, м…): площа буде у квадратних одиницях.</p>
+      <div id="cErr" style="display:none;color:#c0392b;font-size:14px;margin:4px 0 12px;"></div>
+      <button class="calc-btn" style="background:linear-gradient(135deg,var(--math-primary),var(--math-accent))" onclick="calc()">Розрахувати площу</button>
+    </div>
+    <div class="result-card"><h2>Результат</h2>
+      <div class="result-main" id="cResult" style="display:none;background:var(--math-light);color:var(--math-primary)">
+        <div class="result-label">Площа</div>
+        <div class="result-value" id="gArea">—</div>
+      </div>
+      <div class="result-row" id="rowPer"><span>Периметр / довжина кола</span><span id="gPer">—</span></div>
+      <div class="result-row" id="rowExtra"><span>Додатково</span><span id="gExtra">—</span></div>
+      <div class="result-row"><span>Формула</span><span id="gFormula">—</span></div>
+
+    </div>
+  </div>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Часті запитання</h2>
+    <div class="faq-item">
+      <div class="faq-question">Як знайти площу трикутника, якщо відомі тільки сторони?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">За формулою Герона: спочатку півпериметр p = (a + b + c) / 2, потім S = √(p(p − a)(p − b)(p − c)). Наприклад, для сторін 3, 4 і 5: p = 6, S = √(6 × 3 × 2 × 1) = 6.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Як обчислити площу круга?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">S = π × r², де r — радіус. Довжина кола L = 2πr. Якщо відомий діаметр, радіус дорівнює половині діаметра: для круга діаметром 10 см площа ≈ 78,54 см².</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Як знайти площу трапеції?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Площа трапеції дорівнює півсумі основ, помноженій на висоту: S = (a + b) / 2 × h. Півсума основ — це також довжина середньої лінії трапеції.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Як знайти площу ромба?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Найпростіше — через діагоналі: S = d₁ × d₂ / 2. Сторону ромба можна знайти за теоремою Піфагора з половин діагоналей, а периметр дорівнює чотирьом сторонам.</div>
+    </div>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Формули площі геометричних фігур</h2>
+    <div style="overflow-x:auto;margin-bottom:16px">
+      <table style="width:100%;border-collapse:collapse;font-size:14px">
+        <thead><tr style="background:var(--math-primary);color:#fff"><th style="padding:12px 16px;text-align:left">Фігура</th><th style="padding:12px 16px;text-align:left">Площа</th><th style="padding:12px 16px;text-align:left">Периметр</th></tr></thead>
+        <tbody>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">Квадрат</td><td style="padding:11px 16px">a²</td><td style="padding:11px 16px">4a</td></tr>
+          <tr style="background:var(--bg-page)"><td style="padding:11px 16px;font-weight:700">Прямокутник</td><td style="padding:11px 16px">a × b</td><td style="padding:11px 16px">2(a + b)</td></tr>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">Трикутник</td><td style="padding:11px 16px">a × h / 2 або формула Герона</td><td style="padding:11px 16px">a + b + c</td></tr>
+          <tr style="background:var(--bg-page)"><td style="padding:11px 16px;font-weight:700">Коло</td><td style="padding:11px 16px">πr²</td><td style="padding:11px 16px">2πr</td></tr>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">Трапеція</td><td style="padding:11px 16px">(a + b) / 2 × h</td><td style="padding:11px 16px">a + b + c + d</td></tr>
+          <tr style="background:var(--bg-page)"><td style="padding:11px 16px;font-weight:700">Паралелограм</td><td style="padding:11px 16px">a × h</td><td style="padding:11px 16px">2(a + b)</td></tr>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">Ромб</td><td style="padding:11px 16px">d₁ × d₂ / 2</td><td style="padding:11px 16px">4a</td></tr>
+          <tr style="background:var(--bg-page)"><td style="padding:11px 16px;font-weight:700">Еліпс</td><td style="padding:11px 16px">πab</td><td style="padding:11px 16px">≈ π(3(a + b) − √((3a + b)(a + 3b)))</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Як користуватися калькулятором</h2>
+    <p>Оберіть фігуру — калькулятор покаже лише потрібні поля — і введіть розміри в будь-яких однакових одиницях. Площа вийде у квадратних одиницях: якщо сторони в сантиметрах, площа буде в см². Щоб перевести результат у інші одиниці, скористайтеся <a href="/uk/converter/area/">конвертером площі</a>, а для ремонту — <a href="/uk/construction/area/">калькулятором площі кімнати</a>.</p>
+  </section>
+  <h2 class="section-title">Схожі калькулятори</h2>
+  <div class="related-grid" style="margin-bottom:48px;">
+    <a href="/uk/math/quadratic/" class="related-card">
+      <div class="related-icon">🧮</div>
+      <div class="related-name">Квадратні рівняння</div>
+    </a>
+    <a href="/uk/construction/area/" class="related-card">
+      <div class="related-icon">📐</div>
+      <div class="related-name">Площа кімнати</div>
+    </a>
+    <a href="/uk/converter/area/" class="related-card">
+      <div class="related-icon">📐</div>
+      <div class="related-name">Конвертер площі</div>
+    </a>
+    <a href="/uk/math/power/" class="related-card">
+      <div class="related-icon">√</div>
+      <div class="related-name">Степені та корені</div>
+    </a>
+  </div>
+  <section class="seo-block page-meta">
+    <p class="page-updated">Оновлено: <time datetime="2026-12-16">16 грудня 2026</time> · Команда CalcSpace</p>
+  </section>
+</main>
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="logo">Calc<span>Space</span></div>
+        <p>Безкоштовні онлайн калькулятори для щоденних задач: фінанси, здоров'я, ремонт, навчання.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Популярні</h4>
+        <a href="/uk/converter/currency/">Валюта (курс НБУ)</a>
+        <a href="/uk/finance/mortgage/">Іпотека</a>
+        <a href="/uk/finance/salary/">Зарплата</a>
+        <a href="/uk/finance/fop/">Податки ФОП</a>
+        <a href="/uk/health/bmi/">ІМТ</a>
+        <a href="/uk/math/percentage/">Відсотки</a>
+        <a href="/uk/construction/tiles/">Плитка</a>
+      </div>
+      <div class="footer-col">
+        <h4>Категорії</h4>
+        <a href="/uk/finance/">Фінанси</a>
+        <a href="/uk/health/">Здоров'я</a>
+        <a href="/uk/construction/">Будівництво</a>
+        <a href="/uk/math/">Математика</a>
+        <a href="/uk/converter/">Конвертери</a>
+        <a href="/uk/other/">Інші</a>
+      </div>
+      <div class="footer-col">
+        <h4>Інформація</h4>
+        <a href="/uk/about/">Про нас</a>
+        <a href="/uk/contact/">Контакти</a>
+        <a href="/uk/privacy/">Конфіденційність</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CalcSpace. Усі права захищені.</span>
+      <div class="footer-langs"><a href="/uk/" hreflang="uk">🇺🇦 Українська</a><a href="/ru/" hreflang="ru">🇷🇺 Русский</a></div>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/main.js"></script>
+<script>
+var T={"err":"Введіть додатні розміри.","errTri":"Трикутник з такими сторонами не існує: кожна сторона має бути меншою за суму двох інших.","L":{"square":["Сторона a"],"rect":["Довжина a","Ширина b"],"tri":["Основа a",null,null,null,"Висота h до основи"],"tri3":["Сторона a","Сторона b","Сторона c"],"circle":["Радіус r"],"trap":["Основа a","Основа b","Бічна сторона c (необов'язково)","Бічна сторона d (необов'язково)","Висота h"],"par":["Сторона a","Сторона b",null,null,"Висота h до сторони a"],"rhomb":["Діагональ d₁","Діагональ d₂"],"ellipse":["Піввісь a","Піввісь b"]},"diag":"Діагональ","diam":"Діаметр","side":"Сторона ромба","hts":"Висоти до сторін","mid":"Середня лінія","perApprox":" (наближено, формула Рамануджана)"};
+var LOC='uk-UA';
+function fmt(n,d){d=d||0;return Number(n).toLocaleString(LOC,{minimumFractionDigits:d,maximumFractionDigits:d});}
+function val(id){var e=document.getElementById(id);return e?parseFloat(String(e.value).replace(',','.')):NaN;}
+function setT(id,t){var e=document.getElementById(id);if(e)e.textContent=t;}
+function show(id,on){var e=document.getElementById(id);if(e)e.style.display=on?'':'none';}
+function err(msg){var e=document.getElementById('cErr');e.textContent=msg||'';e.style.display=msg?'block':'none';if(msg)document.getElementById('cResult').style.display='none';return !msg;}
+function done(){document.getElementById('cResult').style.display='block';}
+
+var GID=['gA','gB','gC','gD','gH'],GRP=['grpA','grpB','grpC','grpD','grpH'];
+function toggleShape(){var s=document.getElementById('gShape').value,L=T.L[s];
+  GID.forEach(function(id,i){var on=!!L[i];show(GRP[i],on);if(on)document.querySelector('label[for="'+id+'"]').textContent=L[i];});}
+document.getElementById('gShape').addEventListener('change',toggleShape);toggleShape();
+function n(x){return fmt(x,Math.abs(x)>=1000?2:4).replace(/,?0+$/,'').replace(/,$/,'');}
+function calc(){
+  var s=document.getElementById('gShape').value,a=val('gA'),b=val('gB'),c=val('gC'),d=val('gD'),h=val('gH'),S,P=null,ex=null,fo;
+  function pos(){for(var i=0;i<arguments.length;i++)if(!(arguments[i]>0))return false;return true;}
+  if(s==='square'){if(!pos(a))return err(T.err);S=a*a;P=4*a;ex=T.diag+': '+n(a*Math.SQRT2);fo='S = a²';}
+  else if(s==='rect'){if(!pos(a,b))return err(T.err);S=a*b;P=2*(a+b);ex=T.diag+': '+n(Math.hypot(a,b));fo='S = a × b';}
+  else if(s==='tri'){if(!pos(a,h))return err(T.err);S=a*h/2;fo='S = a × h / 2';}
+  else if(s==='tri3'){if(!pos(a,b,c))return err(T.err);if(a+b<=c||a+c<=b||b+c<=a)return err(T.errTri);var p=(a+b+c)/2;S=Math.sqrt(p*(p-a)*(p-b)*(p-c));P=a+b+c;
+    ex=T.hts+': '+[a,b,c].map(function(x){return n(2*S/x);}).join(' / ');fo='S = √(p(p−a)(p−b)(p−c))';}
+  else if(s==='circle'){if(!pos(a))return err(T.err);S=Math.PI*a*a;P=2*Math.PI*a;ex=T.diam+': '+n(2*a);fo='S = πr², L = 2πr';}
+  else if(s==='trap'){if(!pos(a,b,h))return err(T.err);S=(a+b)/2*h;if(c>0&&d>0)P=a+b+c+d;ex=T.mid+': '+n((a+b)/2);fo='S = (a + b) / 2 × h';}
+  else if(s==='par'){if(!pos(a,b,h))return err(T.err);S=a*h;P=2*(a+b);fo='S = a × h';}
+  else if(s==='rhomb'){if(!pos(a,b))return err(T.err);S=a*b/2;var sd=Math.hypot(a/2,b/2);P=4*sd;ex=T.side+': '+n(sd);fo='S = d₁ × d₂ / 2';}
+  else {if(!pos(a,b))return err(T.err);S=Math.PI*a*b;P=Math.PI*(3*(a+b)-Math.sqrt((3*a+b)*(a+3*b)));fo='S = π × a × b';}
+  err('');done();
+  setT('gArea',n(S));show('rowPer',P!==null);if(P!==null)setT('gPer',n(P)+(s==='ellipse'?T.perApprox:''));
+  show('rowExtra',!!ex);if(ex)setT('gExtra',ex);setT('gFormula',fo);
+}
+</script>
+</body>
+</html>

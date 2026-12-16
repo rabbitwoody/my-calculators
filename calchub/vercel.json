@@ -1,0 +1,28 @@
+{
+  "trailingSlash": true,
+  "redirects": [
+    { "source": "/", "destination": "/uk/", "permanent": true },
+    { "source": "/index.html", "destination": "/uk/", "permanent": true },
+    { "source": "/:path+/index.html", "destination": "/:path+/", "permanent": true }
+  ],
+  "headers": [
+    {
+      "source": "/assets/img/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=2592000" }
+      ]
+    },
+    {
+      "source": "/assets/(css|js)/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=86400, stale-while-revalidate=604800" }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" }
+      ]
+    }
+  ]
+}

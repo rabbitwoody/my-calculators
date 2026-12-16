@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Калькулятор розмитнення авто — мито, акциз, ПДВ</title>
+  <meta name="description" content="Розрахуйте вартість розмитнення авто онлайн: мито, акциз за об&#x27;ємом двигуна та віком, ПДВ 20%. Бензин, дизель, гібрид, електромобіль. Курс НБУ.">
+  <link rel="canonical" href="https://calc-space.online/uk/finance/customs/">
+  <link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/finance/customs/">
+  <link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/finance/customs/">
+  <link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/finance/customs/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Калькулятор розмитнення авто">
+  <meta property="og:description" content="Розрахуйте вартість розмитнення авто онлайн: мито, акциз за об&#x27;ємом двигуна та віком, ПДВ 20%. Бензин, дизель, гібрид, електромобіль. Курс НБУ.">
+  <meta property="og:url" content="https://calc-space.online/uk/finance/customs/">
+  <meta property="og:site_name" content="CalcSpace">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://calc-space.online/assets/img/og/uk-finance-customs.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Калькулятор розмитнення авто">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","dateModified":"2026-12-16","publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},"name":"Калькулятор розмитнення авто","url":"https://calc-space.online/uk/finance/customs/","description":"Розрахуйте вартість розмитнення авто онлайн: мито, акциз за об'ємом двигуна та віком, ПДВ 20%. Бензин, дизель, гібрид, електромобіль. Курс НБУ.","applicationCategory":"FinanceApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript","inLanguage":"uk","isAccessibleForFree":true,"featureList":["Розрахунок мита, акцизу та ПДВ","Коефіцієнт віку авто","Електромобілі за ємністю батареї","Курс євро НБУ"],"offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Як розраховується розмитнення авто в Україні?","acceptedAnswer":{"@type":"Answer","text":"Митні платежі складаються з трьох частин: ввізне мито (10% від митної вартості або 0% для авто з ЄС), акцизний податок (базова ставка × об'єм двигуна в літрах × коефіцієнт віку) та ПДВ 20%, який рахується від суми вартості авто, мита та акцизу."}},{"@type":"Question","name":"Як визначається коефіцієнт віку?","acceptedAnswer":{"@type":"Answer","text":"Коефіцієнт дорівнює кількості повних календарних років з року, наступного за роком випуску, — тобто рік розмитнення мінус рік випуску мінус 1. Мінімальне значення — 1 (для нових авто), максимальне — 15. Наприклад, для авто 2018 року в 2026 році коефіцієнт дорівнює 7."}},{"@type":"Question","name":"Які ставки акцизу для бензинових і дизельних авто?","acceptedAnswer":{"@type":"Answer","text":"Бензин (та гібриди з бензиновим двигуном): 50 € за 1000 см³ для двигунів до 3000 см³ і 100 € — понад 3000 см³. Дизель: 75 € за 1000 см³ до 3500 см³ і 150 € — понад 3500 см³. Отримана сума множиться на коефіцієнт віку."}},{"@type":"Question","name":"Скільки коштує розмитнення електромобіля?","acceptedAnswer":{"@type":"Answer","text":"Мито для електромобілів — 0%, акциз — 1 € за кожну кВт·год ємності батареї. Пільга з ПДВ діяла до 31 грудня 2025 року, тож з 2026 року при ввезенні електромобіля сплачується ПДВ 20%. Наприклад, авто за 20 000 € з батареєю 77 кВт·год: акциз 77 €, ПДВ 4 015 €, разом 4 092 €."}},{"@type":"Question","name":"Чи входить у розрахунок пенсійний збір?","acceptedAnswer":{"@type":"Answer","text":"Ні. Пенсійний збір сплачується не на митниці, а при першій реєстрації авто в сервісному центрі МВС. Його розмір становить від 3% до 5% вартості авто залежно від ціни. Також окремо оплачуються послуги митного брокера, сертифікація та реєстрація."}}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Головна","item":"https://calc-space.online/uk/"},{"@type":"ListItem","position":2,"name":"Фінанси","item":"https://calc-space.online/uk/finance/"},{"@type":"ListItem","position":3,"name":"Розмитнення авто"}]}
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1a6eb5">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header-inner">
+    <a href="/uk/" class="logo" aria-label="Головна CalcSpace">Calc<span>Space</span></a>
+    <nav class="nav" id="mainNav">
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/finance/" aria-current="true"><span class="dot" style="background:#1a6eb5"></span>Фінанси</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/finance/mortgage/">🏠 Іпотека</a>
+          <a href="/uk/finance/credit/">💳 Кредит</a>
+          <a href="/uk/finance/deposit/">🏦 Депозит</a>
+          <a href="/uk/finance/salary/">💵 Зарплата</a>
+          <a href="/uk/finance/vat/">🧾 ПДВ</a>
+          <a href="/uk/finance/fop/">🧑‍💼 Податки ФОП</a>
+          <a href="/uk/finance/customs/">🚗 Розмитнення авто</a>
+          <a href="/uk/finance/" class="dropdown-all">Усі фінансові →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/health/"><span class="dot" style="background:#c0392b"></span>Здоров'я</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/health/bmi/">⚖️ ІМТ</a>
+          <a href="/uk/health/calories/">🥗 Калорії</a>
+          <a href="/uk/health/weight/">📏 Ідеальна вага</a>
+          <a href="/uk/health/body-fat/">💪 Відсоток жиру</a>
+          <a href="/uk/health/pregnancy/">🤰 Вагітність</a>
+          <a href="/uk/health/ovulation/">🌸 Овуляція</a>
+          <a href="/uk/health/" class="dropdown-all">Усі медичні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/construction/"><span class="dot" style="background:#d35400"></span>Будівництво</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/construction/tiles/">🏗️ Плитка</a>
+          <a href="/uk/construction/concrete/">🧱 Бетон</a>
+          <a href="/uk/construction/floor/">📐 Ламінат</a>
+          <a href="/uk/construction/wallpaper/">🖼️ Шпалери</a>
+          <a href="/uk/construction/plaster/">🪣 Штукатурка</a>
+          <a href="/uk/construction/drywall/">🧰 Гіпсокартон</a>
+          <a href="/uk/construction/" class="dropdown-all">Усі будівельні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/math/"><span class="dot" style="background:#6c3483"></span>Математика</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/math/percentage/">📊 Відсотки</a>
+          <a href="/uk/math/fractions/">➗ Дроби</a>
+          <a href="/uk/math/proportion/">⚖️ Пропорції</a>
+          <a href="/uk/math/quadratic/">🧮 Квадратні рівняння</a>
+          <a href="/uk/math/power/">⚡ Степені та корені</a>
+          <a href="/uk/math/" class="dropdown-all">Усі математичні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/converter/"><span class="dot" style="background:#0e7f6a"></span>Конвертери</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/converter/currency/">💱 Валюта (курс НБУ)</a>
+          <a href="/uk/converter/length/">📏 Довжина</a>
+          <a href="/uk/converter/weight/">⚖️ Вага</a>
+          <a href="/uk/converter/temperature/">🌡️ Температура</a>
+          <a href="/uk/converter/area/">📐 Площа</a>
+          <a href="/uk/converter/number-system/">💻 Системи числення</a>
+          <a href="/uk/converter/" class="dropdown-all">Усі конвертери →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/other/"><span class="dot" style="background:#7d6608"></span>Інші</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/other/fuel/">⛽ Витрата палива</a>
+          <a href="/uk/other/electricity/">⚡ Електроенергія</a>
+          <a href="/uk/other/date/">📅 Дати</a>
+          <a href="/uk/other/workdays/">🗓️ Робочі дні</a>
+          <a href="/uk/other/time/">⏱️ Калькулятор часу</a>
+          <a href="/uk/other/discount/">🏷️ Знижка</a>
+          <a href="/uk/other/" class="dropdown-all">Усі інші →</a>
+        </div></div>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switcher">
+        <button type="button" class="lang-current" aria-haspopup="true" aria-expanded="false" aria-label="Мова"><span class="lang-flag">🇺🇦</span>УКР<span class="arrow">▼</span></button>
+        <div class="lang-dropdown"><div class="lang-dropdown-inner">
+          <a class="lang-btn active" href="/uk/finance/customs/" hreflang="uk" lang="uk"><span class="lang-flag">🇺🇦</span> Українська <span class="lang-check">✓</span></a>
+          <a class="lang-btn" href="/ru/finance/customs/" hreflang="ru" lang="ru"><span class="lang-flag">🇷🇺</span> Русский</a>
+        </div></div>
+      </div>
+      <button type="button" class="burger" id="burger" aria-label="Меню" aria-controls="mainNav" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="breadcrumb-bar">
+  <nav class="breadcrumb">
+    <a href="/uk/">Головна</a><span class="sep">›</span>
+    <a href="/uk/finance/">Фінанси</a><span class="sep">›</span>
+    <span>Розмитнення авто</span>
+  </nav>
+</div>
+<div style="background:linear-gradient(135deg,var(--finance-light),#fff);border-bottom:2px solid var(--finance-primary);padding:36px 24px 28px;">
+  <div style="max-width:1152px;margin:0 auto;">
+    <div style="font-size:44px;margin-bottom:10px;">🚗</div>
+    <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--finance-primary);margin-bottom:8px;">Калькулятор розмитнення авто</h1>
+    <p style="font-size:16px;color:var(--text-mid);max-width:620px;">Мито, акциз і ПДВ для бензинових, дизельних авто та електромобілів за курсом НБУ</p>
+  </div>
+</div>
+<main class="main">
+  <div class="calc-layout">
+    <div class="calc-card"><h2>Параметри</h2>
+      <div class="form-group"><label for="cPrice">Вартість авто (€)</label><input type="number" id="cPrice" value="10000" min="0" step="100"></div>
+      <div class="form-group"><label for="cFuel">Тип двигуна</label><select id="cFuel"><option value="petrol" selected>Бензин / гібрид</option><option value="diesel">Дизель</option><option value="electric">Електромобіль</option></select></div>
+      <div class="form-group" id="grpVolume"><label for="cVolume">Об'єм двигуна (см³)</label><input type="number" id="cVolume" value="1600" min="0" max="10000" step="1"></div>
+      <div class="form-group" id="grpBattery"><label for="cBattery">Ємність батареї (кВт·год)</label><input type="number" id="cBattery" value="60" min="0" max="300" step="1"></div>
+      <div class="form-group" id="grpYear"><label for="cYear">Рік випуску</label><input type="number" id="cYear" value="2018" min="1950" max="2027" step="1"></div>
+      <div class="form-group"><label for="cOrigin">Країна походження</label><select id="cOrigin"><option value="eu" selected>ЄС / Велика Британія (сертифікат EUR.1) — мито 0%</option><option value="other">Інші країни (США, Корея, Японія…) — мито 10%</option></select></div>
+      <div class="form-group"><label for="cRate">Курс євро, ₴ (НБУ)</label><input type="number" id="cRate" value="48.67" min="1" step="0.01"></div>
+      <p id="cRateNote" style="font-size:13px;color:var(--text-light);margin:-8px 0 16px;">Курс підтягується автоматично з сайту НБУ на сьогодні; його можна змінити вручну.</p>
+      <div id="cErr" style="display:none;color:#c0392b;font-size:14px;margin:4px 0 12px;"></div>
+      <button class="calc-btn" style="background:linear-gradient(135deg,var(--finance-primary),var(--finance-accent))" onclick="calc()">Розрахувати розмитнення</button>
+    </div>
+    <div class="result-card"><h2>Результат</h2>
+      <div class="result-main" id="cResult" style="display:none;background:var(--finance-light);color:var(--finance-primary)">
+        <div class="result-label">Разом митні платежі</div>
+        <div class="result-value" id="cTotalUah">—</div>
+      </div>
+      <div class="result-row"><span>Разом у євро</span><span id="cTotalEur">—</span></div>
+      <div class="result-row"><span>Мито</span><span id="cDuty">—</span></div>
+      <div class="result-row"><span>Акцизний податок</span><span id="cExcise">—</span></div>
+      <div class="result-row"><span>ПДВ 20%</span><span id="cVat">—</span></div>
+      <div class="result-row" id="rowCoef"><span>Коефіцієнт віку</span><span id="cCoef">—</span></div>
+      <div class="result-row"><span>Авто + розмитнення</span><span id="cFull">—</span></div>
+
+    </div>
+  </div>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Часті запитання</h2>
+    <div class="faq-item">
+      <div class="faq-question">Як розраховується розмитнення авто в Україні?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Митні платежі складаються з трьох частин: ввізне мито (10% від митної вартості або 0% для авто з ЄС), акцизний податок (базова ставка × об'єм двигуна в літрах × коефіцієнт віку) та ПДВ 20%, який рахується від суми вартості авто, мита та акцизу.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Як визначається коефіцієнт віку?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Коефіцієнт дорівнює кількості повних календарних років з року, наступного за роком випуску, — тобто рік розмитнення мінус рік випуску мінус 1. Мінімальне значення — 1 (для нових авто), максимальне — 15. Наприклад, для авто 2018 року в 2026 році коефіцієнт дорівнює 7.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Які ставки акцизу для бензинових і дизельних авто?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Бензин (та гібриди з бензиновим двигуном): 50 € за 1000 см³ для двигунів до 3000 см³ і 100 € — понад 3000 см³. Дизель: 75 € за 1000 см³ до 3500 см³ і 150 € — понад 3500 см³. Отримана сума множиться на коефіцієнт віку.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Скільки коштує розмитнення електромобіля?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Мито для електромобілів — 0%, акциз — 1 € за кожну кВт·год ємності батареї. Пільга з ПДВ діяла до 31 грудня 2025 року, тож з 2026 року при ввезенні електромобіля сплачується ПДВ 20%. Наприклад, авто за 20 000 € з батареєю 77 кВт·год: акциз 77 €, ПДВ 4 015 €, разом 4 092 €.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Чи входить у розрахунок пенсійний збір?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Ні. Пенсійний збір сплачується не на митниці, а при першій реєстрації авто в сервісному центрі МВС. Його розмір становить від 3% до 5% вартості авто залежно від ціни. Також окремо оплачуються послуги митного брокера, сертифікація та реєстрація.</div>
+    </div>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Формула розмитнення авто</h2>
+    <p><strong>Мито</strong> = митна вартість × 10% (для авто з ЄС і Великої Британії з сертифікатом походження EUR.1 — 0%). Митна вартість — це ціна авто плюс доставка до кордону України.</p>
+    <p><strong>Акциз</strong> = базова ставка × (об'єм двигуна / 1000) × коефіцієнт віку. Для електромобілів — 1 € × ємність батареї в кВт·год.</p>
+    <p><strong>ПДВ</strong> = (митна вартість + мито + акциз) × 20%.</p>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Приклад розрахунку</h2>
+    <p>Дизельний Volkswagen Golf 2018 року, двигун 1968 см³, вартість 12 000 €. Розмитнення у 2026 році, коефіцієнт віку = 2026 − 2018 − 1 = 7.</p>
+    <div style="overflow-x:auto;margin-bottom:16px">
+      <table style="width:100%;border-collapse:collapse;font-size:14px">
+        <thead><tr style="background:var(--finance-primary);color:#fff"><th style="padding:12px 16px;text-align:left">Платіж</th><th style="padding:12px 16px;text-align:left">Авто з ЄС</th><th style="padding:12px 16px;text-align:left">Авто з США</th></tr></thead>
+        <tbody>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">Мито</td><td style="padding:11px 16px">0 €</td><td style="padding:11px 16px">1 200 €</td></tr>
+          <tr style="background:var(--bg-page)"><td style="padding:11px 16px;font-weight:700">Акциз (75 € × 1,968 × 7)</td><td style="padding:11px 16px">1 033,20 €</td><td style="padding:11px 16px">1 033,20 €</td></tr>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">ПДВ 20%</td><td style="padding:11px 16px">2 606,64 €</td><td style="padding:11px 16px">2 846,64 €</td></tr>
+          <tr style="background:var(--bg-page)"><td style="padding:11px 16px;font-weight:700">Разом</td><td style="padding:11px 16px">3 639,84 €</td><td style="padding:11px 16px">5 079,84 €</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:14px;color:var(--text-light)">💡 Для авто з США чи Кореї до митної вартості додається вартість доставки до кордону, тому реальна сума буде вищою.</p>
+  </section>
+  <h2 class="section-title">Схожі калькулятори</h2>
+  <div class="related-grid" style="margin-bottom:48px;">
+    <a href="/uk/finance/leasing/" class="related-card">
+      <div class="related-icon">🚙</div>
+      <div class="related-name">Лізинг</div>
+    </a>
+    <a href="/uk/finance/credit/" class="related-card">
+      <div class="related-icon">💳</div>
+      <div class="related-name">Кредит</div>
+    </a>
+    <a href="/uk/other/fuel/" class="related-card">
+      <div class="related-icon">⛽</div>
+      <div class="related-name">Паливо</div>
+    </a>
+    <a href="/uk/finance/vat/" class="related-card">
+      <div class="related-icon">🧾</div>
+      <div class="related-name">ПДВ</div>
+    </a>
+  </div>
+  <section class="seo-block page-meta">
+    <p class="page-updated">Оновлено: <time datetime="2026-12-16">16 грудня 2026</time> · Команда CalcSpace</p>
+    <h3>Джерела та методика</h3>
+    <ul>
+      <li>Податковий кодекс України, ст. 215 — ставки акцизного податку на легкові автомобілі та коефіцієнт віку</li>
+      <li>Податковий кодекс України, ст. 193 — ставка ПДВ 20% при ввезенні товарів</li>
+      <li>Закон України «Про Митний тариф України» — ставка ввізного мита 10% (група 8703)</li>
+      <li>Угода про асоціацію Україна — ЄС — нульове мито для авто з підтвердженим походженням з ЄС</li>
+      <li>Офіційний курс євро — API Національного банку України</li>
+    </ul>
+    <p class="page-disclaimer">Результати мають довідковий характер. Точні суми уточнюйте в бухгалтерії, податковій або в митного брокера.</p>
+  </section>
+</main>
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="logo">Calc<span>Space</span></div>
+        <p>Безкоштовні онлайн калькулятори для щоденних задач: фінанси, здоров'я, ремонт, навчання.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Популярні</h4>
+        <a href="/uk/converter/currency/">Валюта (курс НБУ)</a>
+        <a href="/uk/finance/mortgage/">Іпотека</a>
+        <a href="/uk/finance/salary/">Зарплата</a>
+        <a href="/uk/finance/fop/">Податки ФОП</a>
+        <a href="/uk/health/bmi/">ІМТ</a>
+        <a href="/uk/math/percentage/">Відсотки</a>
+        <a href="/uk/construction/tiles/">Плитка</a>
+      </div>
+      <div class="footer-col">
+        <h4>Категорії</h4>
+        <a href="/uk/finance/">Фінанси</a>
+        <a href="/uk/health/">Здоров'я</a>
+        <a href="/uk/construction/">Будівництво</a>
+        <a href="/uk/math/">Математика</a>
+        <a href="/uk/converter/">Конвертери</a>
+        <a href="/uk/other/">Інші</a>
+      </div>
+      <div class="footer-col">
+        <h4>Інформація</h4>
+        <a href="/uk/about/">Про нас</a>
+        <a href="/uk/contact/">Контакти</a>
+        <a href="/uk/privacy/">Конфіденційність</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CalcSpace. Усі права захищені.</span>
+      <div class="footer-langs"><a href="/uk/" hreflang="uk">🇺🇦 Українська</a><a href="/ru/" hreflang="ru">🇷🇺 Русский</a></div>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/main.js"></script>
+<script>
+var T={"errPrice":"Вкажіть вартість авто.","errVol":"Вкажіть об'єм двигуна.","errBat":"Вкажіть ємність батареї.","errYear":"Перевірте рік випуску.","rateOk":"Курс НБУ на "};
+var LOC='uk-UA';
+function fmt(n,d){d=d||0;return Number(n).toLocaleString(LOC,{minimumFractionDigits:d,maximumFractionDigits:d});}
+function val(id){var e=document.getElementById(id);return e?parseFloat(String(e.value).replace(',','.')):NaN;}
+function setT(id,t){var e=document.getElementById(id);if(e)e.textContent=t;}
+function show(id,on){var e=document.getElementById(id);if(e)e.style.display=on?'':'none';}
+function err(msg){var e=document.getElementById('cErr');e.textContent=msg||'';e.style.display=msg?'block':'none';if(msg)document.getElementById('cResult').style.display='none';return !msg;}
+function done(){document.getElementById('cResult').style.display='block';}
+
+function toggleFuel(){var el=document.getElementById('cFuel').value==='electric';show('grpVolume',!el);show('grpBattery',el);show('grpYear',!el);show('rowCoef',!el);}
+document.getElementById('cFuel').addEventListener('change',toggleFuel);toggleFuel();
+fetch('https://bank.gov.ua/NBUStatService/v1/statdirectory/exchange?valcode=EUR&json').then(function(r){return r.json();}).then(function(d){
+  if(d&&d[0]&&d[0].rate){document.getElementById('cRate').value=d[0].rate.toFixed(2);setT('cRateNote',T.rateOk+d[0].exchangedate+': '+fmt(d[0].rate,4)+' ₴');if(document.getElementById('cResult').style.display==='block')calc();}
+}).catch(function(){});
+function calc(){
+  var price=val('cPrice'),fuel=document.getElementById('cFuel').value,rate=val('cRate'),origin=document.getElementById('cOrigin').value;
+  if(!(price>0)) return err(T.errPrice);
+  var duty=0,excise=0,k=1;
+  if(fuel==='electric'){
+    var bat=val('cBattery'); if(!(bat>0)) return err(T.errBat);
+    excise=bat*1;
+  } else {
+    var vol=val('cVolume'),year=val('cYear'),now=new Date().getFullYear();
+    if(!(vol>0)) return err(T.errVol);
+    if(!(year>=1950&&year<=now+1)) return err(T.errYear);
+    k=Math.min(15,Math.max(1,now-year-1));
+    var base=fuel==='diesel'?(vol<=3500?75:150):(vol<=3000?50:100);
+    excise=base*vol/1000*k;
+    if(origin==='other') duty=price*0.10;
+  }
+  err('');
+  var vat=(price+duty+excise)*0.20, total=duty+excise+vat;
+  done();
+  setT('cTotalUah',fmt(total*rate)+' ₴');
+  setT('cTotalEur',fmt(total,2)+' €');
+  setT('cDuty',fmt(duty,2)+' €');
+  setT('cExcise',fmt(excise,2)+' €');
+  setT('cVat',fmt(vat,2)+' €');
+  setT('cCoef',String(k));
+  setT('cFull',fmt((price+total)*rate)+' ₴ ('+fmt(price+total)+' €)');
+}
+</script>
+</body>
+</html>

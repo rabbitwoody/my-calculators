@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Калькулятор квадратних рівнянь онлайн — дискримінант</title>
+  <meta name="description" content="Розв&#x27;яжіть квадратне рівняння онлайн: дискримінант, корені x₁ і x₂, вершина параболи, перевірка за теоремою Вієта і покрокове розв&#x27;язання.">
+  <link rel="canonical" href="https://calc-space.online/uk/math/quadratic/">
+  <link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/math/quadratic/">
+  <link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/math/quadratic/">
+  <link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/math/quadratic/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Калькулятор квадратних рівнянь">
+  <meta property="og:description" content="Розв&#x27;яжіть квадратне рівняння онлайн: дискримінант, корені x₁ і x₂, вершина параболи, перевірка за теоремою Вієта і покрокове розв&#x27;язання.">
+  <meta property="og:url" content="https://calc-space.online/uk/math/quadratic/">
+  <meta property="og:site_name" content="CalcSpace">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://calc-space.online/assets/img/og/uk-math-quadratic.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Калькулятор квадратних рівнянь">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","dateModified":"2026-12-16","publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},"name":"Калькулятор квадратних рівнянь","url":"https://calc-space.online/uk/math/quadratic/","description":"Розв'яжіть квадратне рівняння онлайн: дискримінант, корені x₁ і x₂, вершина параболи, перевірка за теоремою Вієта і покрокове розв'язання.","applicationCategory":"EducationalApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript","inLanguage":"uk","isAccessibleForFree":true,"featureList":["Дискримінант і корені","Комплексні корені при D < 0","Вершина параболи","Покрокове розв'язання"],"offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Як розв'язати квадратне рівняння?","acceptedAnswer":{"@type":"Answer","text":"Рівняння ax² + bx + c = 0 розв'язують через дискримінант D = b² − 4ac. Якщо D > 0, корені x₁,₂ = (−b ± √D) / 2a. Якщо D = 0, корінь один: x = −b / 2a. Якщо D < 0, дійсних коренів немає."}},{"@type":"Question","name":"Що таке дискримінант?","acceptedAnswer":{"@type":"Answer","text":"Дискримінант D = b² − 4ac визначає кількість коренів квадратного рівняння: два різні при D > 0, один (кратний) при D = 0 і жодного дійсного при D < 0. Наприклад, для x² − 5x + 6 = 0: D = 25 − 24 = 1, корені 2 і 3."}},{"@type":"Question","name":"Що таке теорема Вієта?","acceptedAnswer":{"@type":"Answer","text":"Для зведеного рівняння x² + px + q = 0 сума коренів дорівнює −p, а добуток — q. У загальному випадку x₁ + x₂ = −b/a, x₁·x₂ = c/a. Теорема дозволяє швидко перевірити розв'язок або підібрати корені усно."}},{"@type":"Question","name":"Що робити, якщо a = 0?","acceptedAnswer":{"@type":"Answer","text":"Тоді рівняння не квадратне, а лінійне: bx + c = 0, і його єдиний корінь x = −c/b. Калькулятор розпізнає цей випадок автоматично."}}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Головна","item":"https://calc-space.online/uk/"},{"@type":"ListItem","position":2,"name":"Математика","item":"https://calc-space.online/uk/math/"},{"@type":"ListItem","position":3,"name":"Квадратні рівняння"}]}
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1a6eb5">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header-inner">
+    <a href="/uk/" class="logo" aria-label="Головна CalcSpace">Calc<span>Space</span></a>
+    <nav class="nav" id="mainNav">
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/finance/"><span class="dot" style="background:#1a6eb5"></span>Фінанси</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/finance/mortgage/">🏠 Іпотека</a>
+          <a href="/uk/finance/credit/">💳 Кредит</a>
+          <a href="/uk/finance/deposit/">🏦 Депозит</a>
+          <a href="/uk/finance/salary/">💵 Зарплата</a>
+          <a href="/uk/finance/vat/">🧾 ПДВ</a>
+          <a href="/uk/finance/fop/">🧑‍💼 Податки ФОП</a>
+          <a href="/uk/finance/customs/">🚗 Розмитнення авто</a>
+          <a href="/uk/finance/" class="dropdown-all">Усі фінансові →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/health/"><span class="dot" style="background:#c0392b"></span>Здоров'я</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/health/bmi/">⚖️ ІМТ</a>
+          <a href="/uk/health/calories/">🥗 Калорії</a>
+          <a href="/uk/health/weight/">📏 Ідеальна вага</a>
+          <a href="/uk/health/body-fat/">💪 Відсоток жиру</a>
+          <a href="/uk/health/pregnancy/">🤰 Вагітність</a>
+          <a href="/uk/health/ovulation/">🌸 Овуляція</a>
+          <a href="/uk/health/" class="dropdown-all">Усі медичні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/construction/"><span class="dot" style="background:#d35400"></span>Будівництво</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/construction/tiles/">🏗️ Плитка</a>
+          <a href="/uk/construction/concrete/">🧱 Бетон</a>
+          <a href="/uk/construction/floor/">📐 Ламінат</a>
+          <a href="/uk/construction/wallpaper/">🖼️ Шпалери</a>
+          <a href="/uk/construction/plaster/">🪣 Штукатурка</a>
+          <a href="/uk/construction/drywall/">🧰 Гіпсокартон</a>
+          <a href="/uk/construction/" class="dropdown-all">Усі будівельні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/math/" aria-current="true"><span class="dot" style="background:#6c3483"></span>Математика</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/math/percentage/">📊 Відсотки</a>
+          <a href="/uk/math/fractions/">➗ Дроби</a>
+          <a href="/uk/math/proportion/">⚖️ Пропорції</a>
+          <a href="/uk/math/quadratic/">🧮 Квадратні рівняння</a>
+          <a href="/uk/math/power/">⚡ Степені та корені</a>
+          <a href="/uk/math/" class="dropdown-all">Усі математичні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/converter/"><span class="dot" style="background:#0e7f6a"></span>Конвертери</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/converter/currency/">💱 Валюта (курс НБУ)</a>
+          <a href="/uk/converter/length/">📏 Довжина</a>
+          <a href="/uk/converter/weight/">⚖️ Вага</a>
+          <a href="/uk/converter/temperature/">🌡️ Температура</a>
+          <a href="/uk/converter/area/">📐 Площа</a>
+          <a href="/uk/converter/number-system/">💻 Системи числення</a>
+          <a href="/uk/converter/" class="dropdown-all">Усі конвертери →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/other/"><span class="dot" style="background:#7d6608"></span>Інші</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/other/fuel/">⛽ Витрата палива</a>
+          <a href="/uk/other/electricity/">⚡ Електроенергія</a>
+          <a href="/uk/other/date/">📅 Дати</a>
+          <a href="/uk/other/workdays/">🗓️ Робочі дні</a>
+          <a href="/uk/other/time/">⏱️ Калькулятор часу</a>
+          <a href="/uk/other/discount/">🏷️ Знижка</a>
+          <a href="/uk/other/" class="dropdown-all">Усі інші →</a>
+        </div></div>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switcher">
+        <button type="button" class="lang-current" aria-haspopup="true" aria-expanded="false" aria-label="Мова"><span class="lang-flag">🇺🇦</span>УКР<span class="arrow">▼</span></button>
+        <div class="lang-dropdown"><div class="lang-dropdown-inner">
+          <a class="lang-btn active" href="/uk/math/quadratic/" hreflang="uk" lang="uk"><span class="lang-flag">🇺🇦</span> Українська <span class="lang-check">✓</span></a>
+          <a class="lang-btn" href="/ru/math/quadratic/" hreflang="ru" lang="ru"><span class="lang-flag">🇷🇺</span> Русский</a>
+        </div></div>
+      </div>
+      <button type="button" class="burger" id="burger" aria-label="Меню" aria-controls="mainNav" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="breadcrumb-bar">
+  <nav class="breadcrumb">
+    <a href="/uk/">Головна</a><span class="sep">›</span>
+    <a href="/uk/math/">Математика</a><span class="sep">›</span>
+    <span>Квадратні рівняння</span>
+  </nav>
+</div>
+<div style="background:linear-gradient(135deg,var(--math-light),#fff);border-bottom:2px solid var(--math-primary);padding:36px 24px 28px;">
+  <div style="max-width:1152px;margin:0 auto;">
+    <div style="font-size:44px;margin-bottom:10px;">🧮</div>
+    <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--math-primary);margin-bottom:8px;">Калькулятор квадратних рівнянь</h1>
+    <p style="font-size:16px;color:var(--text-mid);max-width:620px;">Розв'язання ax² + bx + c = 0 через дискримінант з покроковим поясненням</p>
+  </div>
+</div>
+<main class="main">
+  <div class="calc-layout">
+    <div class="calc-card"><h2>Параметри</h2>
+      <div class="form-group"><label for="qA">Коефіцієнт a (при x²)</label><input type="number" id="qA" value="1" step="any"></div>
+      <div class="form-group"><label for="qB">Коефіцієнт b (при x)</label><input type="number" id="qB" value="-5" step="any"></div>
+      <div class="form-group"><label for="qC">Вільний член c</label><input type="number" id="qC" value="6" step="any"></div>
+      <div id="cErr" style="display:none;color:#c0392b;font-size:14px;margin:4px 0 12px;"></div>
+      <button class="calc-btn" style="background:linear-gradient(135deg,var(--math-primary),var(--math-accent))" onclick="calc()">Розв'язати рівняння</button>
+    </div>
+    <div class="result-card"><h2>Результат</h2>
+      <div class="result-main" id="cResult" style="display:none;background:var(--math-light);color:var(--math-primary)">
+        <div class="result-label">Корені рівняння</div>
+        <div class="result-value" id="qRoots">—</div>
+      </div>
+      <div class="result-row"><span>Рівняння</span><span id="qEq">—</span></div>
+      <div class="result-row"><span>Дискримінант D = b² − 4ac</span><span id="qD">—</span></div>
+      <div class="result-row" id="rowVertex"><span>Вершина параболи</span><span id="qVertex">—</span></div>
+      <div class="result-row" id="rowVieta"><span>Перевірка за Вієтом</span><span id="qVieta">—</span></div>
+      <div id="qSteps" style="margin-top:16px;font-size:14px;line-height:1.8;color:var(--text-mid)"></div>
+    </div>
+  </div>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Часті запитання</h2>
+    <div class="faq-item">
+      <div class="faq-question">Як розв'язати квадратне рівняння?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Рівняння ax² + bx + c = 0 розв'язують через дискримінант D = b² − 4ac. Якщо D > 0, корені x₁,₂ = (−b ± √D) / 2a. Якщо D = 0, корінь один: x = −b / 2a. Якщо D < 0, дійсних коренів немає.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Що таке дискримінант?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Дискримінант D = b² − 4ac визначає кількість коренів квадратного рівняння: два різні при D > 0, один (кратний) при D = 0 і жодного дійсного при D < 0. Наприклад, для x² − 5x + 6 = 0: D = 25 − 24 = 1, корені 2 і 3.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Що таке теорема Вієта?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Для зведеного рівняння x² + px + q = 0 сума коренів дорівнює −p, а добуток — q. У загальному випадку x₁ + x₂ = −b/a, x₁·x₂ = c/a. Теорема дозволяє швидко перевірити розв'язок або підібрати корені усно.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Що робити, якщо a = 0?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Тоді рівняння не квадратне, а лінійне: bx + c = 0, і його єдиний корінь x = −c/b. Калькулятор розпізнає цей випадок автоматично.</div>
+    </div>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Формули для квадратного рівняння</h2>
+    <p>Дискримінант: <strong>D = b² − 4ac</strong>. Корені: <strong>x₁,₂ = (−b ± √D) / 2a</strong>. Вершина параболи y = ax² + bx + c має координати x₀ = −b / 2a, y₀ = a·x₀² + b·x₀ + c.</p>
+    <p>Неповні рівняння розв'язуються простіше: при c = 0 виносимо x за дужки (x(ax + b) = 0, корені 0 і −b/a), при b = 0 маємо x² = −c/a.</p>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Приклади</h2>
+    <div style="overflow-x:auto;margin-bottom:16px">
+      <table style="width:100%;border-collapse:collapse;font-size:14px">
+        <thead><tr style="background:var(--math-primary);color:#fff"><th style="padding:12px 16px;text-align:left">Рівняння</th><th style="padding:12px 16px;text-align:left">D</th><th style="padding:12px 16px;text-align:left">Корені</th></tr></thead>
+        <tbody>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">x² − 5x + 6 = 0</td><td style="padding:11px 16px">1</td><td style="padding:11px 16px">2 і 3</td></tr>
+          <tr style="background:var(--bg-page)"><td style="padding:11px 16px;font-weight:700">2x² + 4x + 2 = 0</td><td style="padding:11px 16px">0</td><td style="padding:11px 16px">−1</td></tr>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">x² + 2x + 5 = 0</td><td style="padding:11px 16px">−16</td><td style="padding:11px 16px">−1 ± 2i</td></tr>
+          <tr style="background:var(--bg-page)"><td style="padding:11px 16px;font-weight:700">3x² − 12 = 0</td><td style="padding:11px 16px">144</td><td style="padding:11px 16px">−2 і 2</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <h2 class="section-title">Схожі калькулятори</h2>
+  <div class="related-grid" style="margin-bottom:48px;">
+    <a href="/uk/math/power/" class="related-card">
+      <div class="related-icon">√</div>
+      <div class="related-name">Степені та корені</div>
+    </a>
+    <a href="/uk/math/fractions/" class="related-card">
+      <div class="related-icon">➗</div>
+      <div class="related-name">Дроби</div>
+    </a>
+    <a href="/uk/math/proportion/" class="related-card">
+      <div class="related-icon">⚖️</div>
+      <div class="related-name">Пропорції</div>
+    </a>
+    <a href="/uk/math/percentage/" class="related-card">
+      <div class="related-icon">📊</div>
+      <div class="related-name">Відсотки</div>
+    </a>
+  </div>
+  <section class="seo-block page-meta">
+    <p class="page-updated">Оновлено: <time datetime="2026-12-16">16 грудня 2026</time> · Команда CalcSpace</p>
+  </section>
+</main>
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="logo">Calc<span>Space</span></div>
+        <p>Безкоштовні онлайн калькулятори для щоденних задач: фінанси, здоров'я, ремонт, навчання.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Популярні</h4>
+        <a href="/uk/converter/currency/">Валюта (курс НБУ)</a>
+        <a href="/uk/finance/mortgage/">Іпотека</a>
+        <a href="/uk/finance/salary/">Зарплата</a>
+        <a href="/uk/finance/fop/">Податки ФОП</a>
+        <a href="/uk/health/bmi/">ІМТ</a>
+        <a href="/uk/math/percentage/">Відсотки</a>
+        <a href="/uk/construction/tiles/">Плитка</a>
+      </div>
+      <div class="footer-col">
+        <h4>Категорії</h4>
+        <a href="/uk/finance/">Фінанси</a>
+        <a href="/uk/health/">Здоров'я</a>
+        <a href="/uk/construction/">Будівництво</a>
+        <a href="/uk/math/">Математика</a>
+        <a href="/uk/converter/">Конвертери</a>
+        <a href="/uk/other/">Інші</a>
+      </div>
+      <div class="footer-col">
+        <h4>Інформація</h4>
+        <a href="/uk/about/">Про нас</a>
+        <a href="/uk/contact/">Контакти</a>
+        <a href="/uk/privacy/">Конфіденційність</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CalcSpace. Усі права захищені.</span>
+      <div class="footer-langs"><a href="/uk/" hreflang="uk">🇺🇦 Українська</a><a href="/ru/" hreflang="ru">🇷🇺 Русский</a></div>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/main.js"></script>
+<script>
+var T={"errN":"Введіть числа a, b і c.","none":"Дійсних коренів немає","inf":"Безліч розв'язків (0 = 0)","noSol":"Розв'язків немає","linear":"a = 0, тому це лінійне рівняння: x = −c / b","steps":"Розв'язання:","dPos":"D > 0 — два різні дійсні корені","dZero":"D = 0 — один корінь (два однакові)","dNeg":"D &lt; 0 — дійсних коренів немає, комплексні корені:"};
+var LOC='uk-UA';
+function fmt(n,d){d=d||0;return Number(n).toLocaleString(LOC,{minimumFractionDigits:d,maximumFractionDigits:d});}
+function val(id){var e=document.getElementById(id);return e?parseFloat(String(e.value).replace(',','.')):NaN;}
+function setT(id,t){var e=document.getElementById(id);if(e)e.textContent=t;}
+function show(id,on){var e=document.getElementById(id);if(e)e.style.display=on?'':'none';}
+function err(msg){var e=document.getElementById('cErr');e.textContent=msg||'';e.style.display=msg?'block':'none';if(msg)document.getElementById('cResult').style.display='none';return !msg;}
+function done(){document.getElementById('cResult').style.display='block';}
+
+function n(x){return Math.abs(x)<1e-12?'0':String(+x.toFixed(6)).replace('.',',').replace('-','−');}
+function p(x){return x<0?'('+n(x)+')':n(x);}
+function term(c,v,first){if(c===0)return '';var s=c<0?' − ':(first?'':' + ');var a=Math.abs(c);return (first&&c<0?'−':s)+(a===1&&v?'':n(a))+v;}
+function calc(){
+  var a=val('qA'),b=val('qB'),c=val('qC');
+  if(isNaN(a)||isNaN(b)||isNaN(c)) return err(T.errN);
+  err('');done();
+  var eq=(term(a,'x²',true)+term(b,'x',a===0)+term(c,'',a===0&&b===0))||'0';setT('qEq',eq+' = 0');
+  var st=document.getElementById('qSteps');show('rowVertex',a!==0);show('rowVieta',false);
+  if(a===0){
+    setT('qD','—');
+    if(b===0){setT('qRoots',c===0?T.inf:T.noSol);st.innerHTML='';return;}
+    setT('qRoots','x = '+n(-c/b));st.innerHTML=T.linear;return;
+  }
+  var D=b*b-4*a*c, xv=-b/(2*a), yv=a*xv*xv+b*xv+c;
+  setT('qD',n(D));setT('qVertex','('+n(xv)+'; '+n(yv)+')');
+  var h='<strong>'+T.steps+'</strong><br>D = '+p(b)+'² − 4·'+p(a)+'·'+p(c)+' = '+n(D)+'<br>';
+  if(D>0){
+    var s=Math.sqrt(D),x1=(-b-s)/(2*a),x2=(-b+s)/(2*a);
+    setT('qRoots','x₁ = '+n(Math.min(x1,x2))+', x₂ = '+n(Math.max(x1,x2)));
+    h+=T.dPos+'<br>x₁,₂ = (−b ± √D) / 2a = ('+n(-b)+' ± '+n(s)+') / '+n(2*a);
+    show('rowVieta',true);setT('qVieta','x₁+x₂ = '+n(x1+x2)+', x₁·x₂ = '+n(x1*x2));
+  } else if(D===0){
+    setT('qRoots','x = '+n(xv));h+=T.dZero+'<br>x = −b / 2a = '+n(xv);
+  } else {
+    var re=xv, im=Math.sqrt(-D)/(2*Math.abs(a));
+    setT('qRoots',T.none);h+=T.dNeg+'<br>x₁,₂ = '+n(re)+' ± '+n(im)+'i';
+  }
+  st.innerHTML=h;
+}
+</script>
+</body>
+</html>

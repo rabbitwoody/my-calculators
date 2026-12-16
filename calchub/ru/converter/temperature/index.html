@@ -18,11 +18,17 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Конвертер температур">
+  <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"WebApplication","name":"Конвертер температур","url":"https://calc-space.online/ru/converter/temperature/","applicationCategory":"UtilitiesApplication","inLanguage":"ru","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0"}}
+  {"@context":"https://schema.org","@type":"WebApplication", "dateModified":"2026-12-16", "publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},"name":"Конвертер температур","url":"https://calc-space.online/ru/converter/temperature/","applicationCategory":"UtilitiesApplication","inLanguage":"ru","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0"}}
   </script>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Как перевести Цельсий в Фаренгейт?","acceptedAnswer":{"@type":"Answer","text":"°F = °C × 9/5 + 32. Например: 20°C = 20×9/5+32 = 68°F."}},{"@type":"Question","name":"Что такое шкала Кельвина?","acceptedAnswer":{"@type":"Answer","text":"Абсолютная шкала. 0 K — абсолютный нуль. K = °C + 273.15."}},{"@type":"Question","name":"Какая нормальная температура тела в Фаренгейтах?","acceptedAnswer":{"@type":"Answer","text":"36.6°C = 97.88°F. В США нормой считается 98.6°F (37°C)."}}]}
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+    {"@type":"Question","name":"Как перевести Цельсий в Фаренгейт?","acceptedAnswer":{"@type":"Answer","text":"Формула: °F = °C × 9/5 + 32. Например: 0°C = 32°F, 20°C = 68°F, 100°C = 212°F. Обратная: °C = (°F − 32) × 5/9."}},
+    {"@type":"Question","name":"Как перевести Фаренгейт в Цельсий?","acceptedAnswer":{"@type":"Answer","text":"Формула: °C = (°F − 32) × 5/9. Например: 98,6°F = 37°C (температура тела), 32°F = 0°C (замерзание), 212°F = 100°C (кипение)."}},
+    {"@type":"Question","name":"Что такое шкала Кельвина?","acceptedAnswer":{"@type":"Answer","text":"Кельвин — абсолютная термодинамическая шкала. 0 K = −273,15°C (абсолютный ноль). Формула: K = °C + 273,15. Используется в науке и физике."}},
+    {"@type":"Question","name":"Какая нормальная температура тела человека в Фаренгейтах?","acceptedAnswer":{"@type":"Answer","text":"36,6°C = 97,88°F. В США нормой считается 98,6°F (37°C). Температура выше 38°C (100,4°F) считается повышенной."}}
+  ]}
   </script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -31,84 +37,100 @@
     {"@type":"ListItem","position":3,"name":"Конвертер температур"}
   ]}
   </script>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1a6eb5">
   <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body>
 <header class="header">
   <div class="header-inner">
-    <a href="/ru/" class="logo">Calc<span>Space</span></a>
+    <a href="/ru/" class="logo" aria-label="Главная CalcSpace">Calc<span>Space</span></a>
     <nav class="nav" id="mainNav">
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#1a6eb5"></span>Финансы</div>
+        <a class="nav-link" href="/ru/finance/"><span class="dot" style="background:#1a6eb5"></span>Финансы</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/ru/finance/mortgage/">🏠 Ипотека</a>
           <a href="/ru/finance/credit/">💳 Кредит</a>
-          <a href="/ru/finance/vat/">🧾 НДС</a>
+          <a href="/ru/finance/deposit/">🏦 Депозит</a>
           <a href="/ru/finance/salary/">💵 Зарплата</a>
-          <a href="/ru/finance/">→</a>
+          <a href="/ru/finance/vat/">🧾 НДС</a>
+          <a href="/ru/finance/fop/">🧑‍💼 Налоги ФЛП</a>
+          <a href="/ru/finance/customs/">🚗 Растаможка авто</a>
+          <a href="/ru/finance/" class="dropdown-all">Все финансовые →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#c0392b"></span>Здоровье</div>
+        <a class="nav-link" href="/ru/health/"><span class="dot" style="background:#c0392b"></span>Здоровье</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/ru/health/bmi/">⚖️ ИМТ</a>
           <a href="/ru/health/calories/">🥗 Калории</a>
-          <a href="/ru/health/">→</a>
+          <a href="/ru/health/weight/">📏 Идеальный вес</a>
+          <a href="/ru/health/body-fat/">💪 Процент жира</a>
+          <a href="/ru/health/pregnancy/">🤰 Беременность</a>
+          <a href="/ru/health/ovulation/">🌸 Овуляция</a>
+          <a href="/ru/health/" class="dropdown-all">Все медицинские →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#d35400"></span>Строительство</div>
+        <a class="nav-link" href="/ru/construction/"><span class="dot" style="background:#d35400"></span>Строительство</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/ru/construction/tiles/">🏗️ Плитка</a>
           <a href="/ru/construction/concrete/">🧱 Бетон</a>
-          <a href="/ru/construction/floor/">🪵 Ламинат</a>
-          <a href="/ru/construction/">→</a>
+          <a href="/ru/construction/floor/">📐 Ламинат</a>
+          <a href="/ru/construction/wallpaper/">🖼️ Обои</a>
+          <a href="/ru/construction/plaster/">🪣 Штукатурка</a>
+          <a href="/ru/construction/drywall/">🧰 Гипсокартон</a>
+          <a href="/ru/construction/" class="dropdown-all">Все строительные →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#6c3483"></span>Математика</div>
+        <a class="nav-link" href="/ru/math/"><span class="dot" style="background:#6c3483"></span>Математика</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/ru/math/percentage/">📊 Проценты</a>
           <a href="/ru/math/fractions/">➗ Дроби</a>
-          <a href="/ru/math/prime/">🔢 Простые числа</a>
-          <a href="/ru/math/">→</a>
+          <a href="/ru/math/proportion/">⚖️ Пропорции</a>
+          <a href="/ru/math/quadratic/">🧮 Квадратные уравнения</a>
+          <a href="/ru/math/power/">⚡ Степени и корни</a>
+          <a href="/ru/math/" class="dropdown-all">Все математические →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#0e7f6a"></span>Конвертеры</div>
+        <a class="nav-link" href="/ru/converter/" aria-current="true"><span class="dot" style="background:#0e7f6a"></span>Конвертеры</a>
         <div class="dropdown"><div class="dropdown-inner">
-          <a href="/ru/converter/temperature/">🌡️ Температура</a>
+          <a href="/ru/converter/currency/">💱 Валюта (курс НБУ)</a>
           <a href="/ru/converter/length/">📏 Длина</a>
           <a href="/ru/converter/weight/">⚖️ Вес</a>
-          <a href="/ru/converter/volume/">🧪 Объём</a>
+          <a href="/ru/converter/temperature/">🌡️ Температура</a>
           <a href="/ru/converter/area/">📐 Площадь</a>
-          <a href="/ru/converter/speed/">🚀 Скорость</a>
-          <a href="/ru/converter/time/">⏰ Время</a>
-          <a href="/ru/converter/">→</a>
+          <a href="/ru/converter/number-system/">💻 Системы счисления</a>
+          <a href="/ru/converter/" class="dropdown-all">Все конвертеры →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#7d6608"></span>Другие</div>
+        <a class="nav-link" href="/ru/other/"><span class="dot" style="background:#7d6608"></span>Другие</a>
         <div class="dropdown"><div class="dropdown-inner">
-          <a href="/ru/other/discount/">🏷️ Скидка</a>
-          <a href="/ru/other/fuel/">⛽ Топливо</a>
+          <a href="/ru/other/fuel/">⛽ Расход топлива</a>
+          <a href="/ru/other/electricity/">⚡ Электроэнергия</a>
           <a href="/ru/other/date/">📅 Даты</a>
-          <a href="/ru/other/electricity/">⚡ Электрика</a>
-          <a href="/ru/other/tip/">🍽️ Чаевые</a>
-          <a href="/ru/other/gpa/">🎓 Средний балл</a>
-          <a href="/ru/other/">→</a>
+          <a href="/ru/other/workdays/">🗓️ Рабочие дни</a>
+          <a href="/ru/other/time/">⏱️ Калькулятор времени</a>
+          <a href="/ru/other/discount/">🏷️ Скидка</a>
+          <a href="/ru/other/" class="dropdown-all">Все другие →</a>
         </div></div>
       </div>
     </nav>
     <div class="header-actions">
       <div class="lang-switcher">
-        <div class="lang-current"><span class="lang-flag">🇷🇺</span>РУС<span class="arrow">▼</span></div>
+        <button type="button" class="lang-current" aria-haspopup="true" aria-expanded="false" aria-label="Язык"><span class="lang-flag">🇷🇺</span>РУС<span class="arrow">▼</span></button>
         <div class="lang-dropdown"><div class="lang-dropdown-inner">
-          <a class="lang-btn" href="/uk/converter/temperature/"><span class="lang-flag">🇺🇦</span> Українська </a>
-          <a class="lang-btn active" href="/ru/converter/temperature/"><span class="lang-flag">🇷🇺</span> Русский <span class="lang-check">✓</span></a>
+          <a class="lang-btn" href="/uk/converter/temperature/" hreflang="uk" lang="uk"><span class="lang-flag">🇺🇦</span> Українська</a>
+          <a class="lang-btn active" href="/ru/converter/temperature/" hreflang="ru" lang="ru"><span class="lang-flag">🇷🇺</span> Русский <span class="lang-check">✓</span></a>
         </div></div>
       </div>
-      <div class="burger" id="burger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+      <button type="button" class="burger" id="burger" aria-label="Меню" aria-controls="mainNav" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
     </div>
   </div>
 </header>
@@ -120,7 +142,7 @@
   </nav>
 </div>
 <div style="background:linear-gradient(135deg,var(--converter-light),#fff);border-bottom:2px solid var(--converter-primary);padding:36px 24px 28px;">
-  <div style="max-width:1200px;margin:0 auto;">
+  <div style="max-width:1152px;margin:0 auto;">
     <div style="font-size:44px;margin-bottom:10px;">🌡️</div>
     <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--converter-primary);margin-bottom:8px;">Конвертер температур</h1>
     <p style="font-size:16px;color:var(--text-mid);max-width:580px;">Цельсий ↔ Фаренгейт ↔ Кельвин</p>
@@ -159,18 +181,76 @@
     <h2>Частые вопросы</h2>
     <div class="faq-item">
       <div class="faq-question">Как перевести Цельсий в Фаренгейт?<span class="faq-arrow">▼</span></div>
-      <div class="faq-answer">°F = °C × 9/5 + 32. Например: 20°C = 20×9/5+32 = 68°F.</div>
+      <div class="faq-answer">Формула: °F = °C × 9/5 + 32. Например: 0°C = 32°F, 20°C = 68°F, 100°C = 212°F. Обратная: °C = (°F − 32) × 5/9.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Как перевести Фаренгейт в Цельсий?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Формула: °C = (°F − 32) × 5/9. Например: 98,6°F = 37°C (температура тела), 32°F = 0°C (замерзание), 212°F = 100°C (кипение).</div>
     </div>
     <div class="faq-item">
       <div class="faq-question">Что такое шкала Кельвина?<span class="faq-arrow">▼</span></div>
-      <div class="faq-answer">Абсолютная шкала. 0 K — абсолютный нуль. K = °C + 273.15.</div>
+      <div class="faq-answer">Кельвин — абсолютная термодинамическая шкала. 0 K = −273,15°C (абсолютный ноль). Формула: K = °C + 273,15. Используется в науке и физике.</div>
     </div>
     <div class="faq-item">
-      <div class="faq-question">Какая нормальная температура тела в Фаренгейтах?<span class="faq-arrow">▼</span></div>
-      <div class="faq-answer">36.6°C = 97.88°F. В США нормой считается 98.6°F (37°C).</div>
+      <div class="faq-question">Какая нормальная температура тела человека в Фаренгейтах?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">36,6°C = 97,88°F. В США нормой считается 98,6°F (37°C). Температура выше 38°C (100,4°F) считается повышенной.</div>
     </div>
   </section>
-  <section class="seo-block" style="margin-bottom:40px;"><h2>Конвертер температур онлайн</h2><p>Цельсий, Фаренгейт и Кельвин. Таблица ориентиров для быстрого сравнения.</p></section>
+  <section class="seo-block" style="margin-bottom:40px;"><h2>Формулы перевода температур</h2><p>Цельсий в Фаренгейт: °F = °C × 9/5 + 32. Фаренгейт в Цельсий: °C = (°F − 32) × 5/9. Цельсий в Кельвин: K = °C + 273,15. Кельвин в Цельсий: °C = K − 273,15. Введите температуру в любой шкале — конвертер мгновенно покажет значение во всех трёх.</p></section>
+  <section class="seo-block" style="margin-bottom:40px;">
+  <h2>Таблица температур: Цельсий, Фаренгейт, Кельвин</h2>
+  <div style="overflow-x:auto;margin-bottom:16px">
+    <table style="width:100%;border-collapse:collapse;font-size:14px">
+      <thead>
+        <tr style="background:var(--converter-primary);color:#fff">
+          <th style="padding:12px 16px;text-align:left">Описание</th>
+          <th style="padding:12px 16px;text-align:right">°C</th>
+          <th style="padding:12px 16px;text-align:right">°F</th>
+          <th style="padding:12px 16px;text-align:right">K</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="background:var(--bg-white)">
+          <td style="padding:11px 16px;font-weight:700">Абсолютный ноль</td>
+          <td style="padding:11px 16px;text-align:right">−273,15</td>
+          <td style="padding:11px 16px;text-align:right">−459,67</td>
+          <td style="padding:11px 16px;text-align:right;color:var(--converter-primary);font-weight:700">0</td>
+        </tr>
+        <tr style="background:var(--bg-page)">
+          <td style="padding:11px 16px;font-weight:700">Замерзание воды</td>
+          <td style="padding:11px 16px;text-align:right">0</td>
+          <td style="padding:11px 16px;text-align:right">32</td>
+          <td style="padding:11px 16px;text-align:right;color:var(--converter-primary);font-weight:700">273,15</td>
+        </tr>
+        <tr style="background:var(--bg-white)">
+          <td style="padding:11px 16px;font-weight:700">Комнатная температура</td>
+          <td style="padding:11px 16px;text-align:right">20–22</td>
+          <td style="padding:11px 16px;text-align:right">68–72</td>
+          <td style="padding:11px 16px;text-align:right;color:var(--converter-primary);font-weight:700">293–295</td>
+        </tr>
+        <tr style="background:var(--bg-page)">
+          <td style="padding:11px 16px;font-weight:700">Температура тела человека</td>
+          <td style="padding:11px 16px;text-align:right">36,6</td>
+          <td style="padding:11px 16px;text-align:right">97,9</td>
+          <td style="padding:11px 16px;text-align:right;color:var(--converter-primary);font-weight:700">309,75</td>
+        </tr>
+        <tr style="background:var(--bg-white)">
+          <td style="padding:11px 16px;font-weight:700">Жаркая летняя погода</td>
+          <td style="padding:11px 16px;text-align:right">35</td>
+          <td style="padding:11px 16px;text-align:right">95</td>
+          <td style="padding:11px 16px;text-align:right;color:var(--converter-primary);font-weight:700">308,15</td>
+        </tr>
+        <tr style="background:var(--bg-page)">
+          <td style="padding:11px 16px;font-weight:700">Кипение воды</td>
+          <td style="padding:11px 16px;text-align:right">100</td>
+          <td style="padding:11px 16px;text-align:right">212</td>
+          <td style="padding:11px 16px;text-align:right;color:var(--converter-primary);font-weight:700">373,15</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p style="font-size:14px;color:var(--text-light)">💡 Значения округлены для удобства. Для точных расчётов воспользуйтесь калькулятором выше.</p>
+</section>
   <h2 class="section-title">Похожие конвертеры</h2>
   <div class="related-grid" style="margin-bottom:48px;">    <a href="/ru/converter/length/" class="related-card">
       <div class="related-icon">📏</div>
@@ -184,33 +264,45 @@
       <div class="related-icon">🧪</div>
       <div class="related-name">Объём</div>
     </a></div>
+  <section class="seo-block page-meta">
+    <p class="page-updated">Обновлено: <time datetime="2026-12-16">16 декабря 2026</time> · Команда CalcSpace</p>
+  </section>
 </main>
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-grid">
       <div class="footer-brand"><div class="logo">Calc<span>Space</span></div>
-        <p>Бесплатные онлайн калькуляторы.</p>
+        <p>Бесплатные онлайн калькуляторы для повседневных задач: финансы, здоровье, ремонт, учёба.</p>
       </div>
-      <div class="footer-col"><h4>Конвертеры</h4>
-        <a href="/ru/converter/temperature/">Температура</a>
-        <a href="/ru/converter/length/">Длина</a>
-        <a href="/ru/converter/weight/">Вес</a>
-        <a href="/ru/converter/">→</a>
-      </div>
-      <div class="footer-col"><h4>Финансы</h4>
+      <div class="footer-col">
+        <h4>Популярные</h4>
+        <a href="/ru/converter/currency/">Валюта (курс НБУ)</a>
         <a href="/ru/finance/mortgage/">Ипотека</a>
-        <a href="/ru/finance/vat/">НДС</a>
-        <a href="/ru/finance/">→</a>
+        <a href="/ru/finance/salary/">Зарплата</a>
+        <a href="/ru/finance/fop/">Налоги ФЛП</a>
+        <a href="/ru/health/bmi/">ИМТ</a>
+        <a href="/ru/math/percentage/">Проценты</a>
+        <a href="/ru/construction/tiles/">Плитка</a>
       </div>
-      <div class="footer-col"><h4>Информация</h4>
+      <div class="footer-col">
+        <h4>Категории</h4>
+        <a href="/ru/finance/">Финансы</a>
+        <a href="/ru/health/">Здоровье</a>
+        <a href="/ru/construction/">Строительство</a>
+        <a href="/ru/math/">Математика</a>
+        <a href="/ru/converter/">Конвертеры</a>
+        <a href="/ru/other/">Другие</a>
+      </div>
+      <div class="footer-col">
+        <h4>Информация</h4>
         <a href="/ru/about/">О нас</a>
+        <a href="/ru/contact/">Контакты</a>
         <a href="/ru/privacy/">Конфиденциальность</a>
-        <a href="/sitemap.xml">Sitemap</a>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 CalcSpace.</span>
-      <div class="footer-langs"><a href="/uk/">🇺🇦 Українська</a><a href="/ru/">🇷🇺 Русский</a></div>
+      <span>© 2026 CalcSpace. Все права защищены.</span>
+      <div class="footer-langs"><a href="/uk/" hreflang="uk">🇺🇦 Українська</a><a href="/ru/" hreflang="ru">🇷🇺 Русский</a></div>
     </div>
   </div>
 </footer>

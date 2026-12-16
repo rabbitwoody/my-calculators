@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Калькулятор інфляції онлайн — знецінення гривні</title>
+  <meta name="description" content="Розрахуйте вплив інфляції на гроші онлайн: скільки коштуватимуть товари через N років, купівельна спроможність суми і реальна дохідність депозиту.">
+  <link rel="canonical" href="https://calc-space.online/uk/finance/inflation/">
+  <link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/finance/inflation/">
+  <link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/finance/inflation/">
+  <link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/finance/inflation/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Калькулятор інфляції">
+  <meta property="og:description" content="Розрахуйте вплив інфляції на гроші онлайн: скільки коштуватимуть товари через N років, купівельна спроможність суми і реальна дохідність депозиту.">
+  <meta property="og:url" content="https://calc-space.online/uk/finance/inflation/">
+  <meta property="og:site_name" content="CalcSpace">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://calc-space.online/assets/img/og/uk-finance-inflation.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Калькулятор інфляції">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","dateModified":"2026-12-16","publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},"name":"Калькулятор інфляції","url":"https://calc-space.online/uk/finance/inflation/","description":"Розрахуйте вплив інфляції на гроші онлайн: скільки коштуватимуть товари через N років, купівельна спроможність суми і реальна дохідність депозиту.","applicationCategory":"FinanceApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript","inLanguage":"uk","isAccessibleForFree":true,"featureList":["Майбутня вартість товарів","Купівельна спроможність грошей","Сукупна інфляція за період","Реальна дохідність депозиту"],"offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Як розрахувати вплив інфляції на гроші?","acceptedAnswer":{"@type":"Answer","text":"Інфляція накопичується як складний відсоток: ціни через n років = сьогоднішня ціна × (1 + i)ⁿ, де i — річна інфляція. Наприклад, за інфляції 10% те, що сьогодні коштує 10 000 ₴, через 5 років коштуватиме 16 105 ₴."}},{"@type":"Question","name":"Що таке купівельна спроможність грошей?","acceptedAnswer":{"@type":"Answer","text":"Це кількість товарів, яку можна купити за певну суму. Якщо ціни зростають, та сама сума купує менше: 10 000 ₴ через 5 років за інфляції 10% матимуть купівельну спроможність лише 6 209 ₴ у сьогоднішніх цінах."}},{"@type":"Question","name":"Що таке реальна дохідність депозиту?","acceptedAnswer":{"@type":"Answer","text":"Це дохідність з урахуванням інфляції. Її рахують за формулою Фішера: (1 + ставка) / (1 + інфляція) − 1. Депозит під 12% при інфляції 10% дає реальну дохідність лише 1,82% річних, а якщо інфляція вища за ставку — гроші знецінюються навіть на депозиті."}},{"@type":"Question","name":"Де дізнатися актуальну інфляцію в Україні?","acceptedAnswer":{"@type":"Answer","text":"Офіційний індекс споживчих цін щомісяця публікує Державна служба статистики України, а НБУ публікує прогнози інфляції в інфляційних звітах. Для довгострокових розрахунків варто брати середню очікувану інфляцію, а не показник одного місяця."}}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Головна","item":"https://calc-space.online/uk/"},{"@type":"ListItem","position":2,"name":"Фінанси","item":"https://calc-space.online/uk/finance/"},{"@type":"ListItem","position":3,"name":"Інфляція"}]}
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1a6eb5">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header-inner">
+    <a href="/uk/" class="logo" aria-label="Головна CalcSpace">Calc<span>Space</span></a>
+    <nav class="nav" id="mainNav">
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/finance/" aria-current="true"><span class="dot" style="background:#1a6eb5"></span>Фінанси</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/finance/mortgage/">🏠 Іпотека</a>
+          <a href="/uk/finance/credit/">💳 Кредит</a>
+          <a href="/uk/finance/deposit/">🏦 Депозит</a>
+          <a href="/uk/finance/salary/">💵 Зарплата</a>
+          <a href="/uk/finance/vat/">🧾 ПДВ</a>
+          <a href="/uk/finance/fop/">🧑‍💼 Податки ФОП</a>
+          <a href="/uk/finance/customs/">🚗 Розмитнення авто</a>
+          <a href="/uk/finance/" class="dropdown-all">Усі фінансові →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/health/"><span class="dot" style="background:#c0392b"></span>Здоров'я</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/health/bmi/">⚖️ ІМТ</a>
+          <a href="/uk/health/calories/">🥗 Калорії</a>
+          <a href="/uk/health/weight/">📏 Ідеальна вага</a>
+          <a href="/uk/health/body-fat/">💪 Відсоток жиру</a>
+          <a href="/uk/health/pregnancy/">🤰 Вагітність</a>
+          <a href="/uk/health/ovulation/">🌸 Овуляція</a>
+          <a href="/uk/health/" class="dropdown-all">Усі медичні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/construction/"><span class="dot" style="background:#d35400"></span>Будівництво</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/construction/tiles/">🏗️ Плитка</a>
+          <a href="/uk/construction/concrete/">🧱 Бетон</a>
+          <a href="/uk/construction/floor/">📐 Ламінат</a>
+          <a href="/uk/construction/wallpaper/">🖼️ Шпалери</a>
+          <a href="/uk/construction/plaster/">🪣 Штукатурка</a>
+          <a href="/uk/construction/drywall/">🧰 Гіпсокартон</a>
+          <a href="/uk/construction/" class="dropdown-all">Усі будівельні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/math/"><span class="dot" style="background:#6c3483"></span>Математика</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/math/percentage/">📊 Відсотки</a>
+          <a href="/uk/math/fractions/">➗ Дроби</a>
+          <a href="/uk/math/proportion/">⚖️ Пропорції</a>
+          <a href="/uk/math/quadratic/">🧮 Квадратні рівняння</a>
+          <a href="/uk/math/power/">⚡ Степені та корені</a>
+          <a href="/uk/math/" class="dropdown-all">Усі математичні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/converter/"><span class="dot" style="background:#0e7f6a"></span>Конвертери</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/converter/currency/">💱 Валюта (курс НБУ)</a>
+          <a href="/uk/converter/length/">📏 Довжина</a>
+          <a href="/uk/converter/weight/">⚖️ Вага</a>
+          <a href="/uk/converter/temperature/">🌡️ Температура</a>
+          <a href="/uk/converter/area/">📐 Площа</a>
+          <a href="/uk/converter/number-system/">💻 Системи числення</a>
+          <a href="/uk/converter/" class="dropdown-all">Усі конвертери →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/other/"><span class="dot" style="background:#7d6608"></span>Інші</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/other/fuel/">⛽ Витрата палива</a>
+          <a href="/uk/other/electricity/">⚡ Електроенергія</a>
+          <a href="/uk/other/date/">📅 Дати</a>
+          <a href="/uk/other/workdays/">🗓️ Робочі дні</a>
+          <a href="/uk/other/time/">⏱️ Калькулятор часу</a>
+          <a href="/uk/other/discount/">🏷️ Знижка</a>
+          <a href="/uk/other/" class="dropdown-all">Усі інші →</a>
+        </div></div>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switcher">
+        <button type="button" class="lang-current" aria-haspopup="true" aria-expanded="false" aria-label="Мова"><span class="lang-flag">🇺🇦</span>УКР<span class="arrow">▼</span></button>
+        <div class="lang-dropdown"><div class="lang-dropdown-inner">
+          <a class="lang-btn active" href="/uk/finance/inflation/" hreflang="uk" lang="uk"><span class="lang-flag">🇺🇦</span> Українська <span class="lang-check">✓</span></a>
+          <a class="lang-btn" href="/ru/finance/inflation/" hreflang="ru" lang="ru"><span class="lang-flag">🇷🇺</span> Русский</a>
+        </div></div>
+      </div>
+      <button type="button" class="burger" id="burger" aria-label="Меню" aria-controls="mainNav" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="breadcrumb-bar">
+  <nav class="breadcrumb">
+    <a href="/uk/">Головна</a><span class="sep">›</span>
+    <a href="/uk/finance/">Фінанси</a><span class="sep">›</span>
+    <span>Інфляція</span>
+  </nav>
+</div>
+<div style="background:linear-gradient(135deg,var(--finance-light),#fff);border-bottom:2px solid var(--finance-primary);padding:36px 24px 28px;">
+  <div style="max-width:1152px;margin:0 auto;">
+    <div style="font-size:44px;margin-bottom:10px;">📉</div>
+    <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--finance-primary);margin-bottom:8px;">Калькулятор інфляції</h1>
+    <p style="font-size:16px;color:var(--text-mid);max-width:620px;">Як інфляція знецінює гроші і чи покриває депозит зростання цін</p>
+  </div>
+</div>
+<main class="main">
+  <div class="calc-layout">
+    <div class="calc-card"><h2>Параметри</h2>
+      <div class="form-group"><label for="iAmount">Сума (₴)</label><input type="number" id="iAmount" value="10000" min="0" step="100"></div>
+      <div class="form-group"><label for="iRate">Річна інфляція (%)</label><input type="number" id="iRate" value="10" min="-50" max="500" step="0.1"></div>
+      <div class="form-group"><label for="iYears">Період (років)</label><input type="number" id="iYears" value="5" min="1" max="100" step="1"></div>
+      <div class="form-group"><label for="iDep">Ставка депозиту чи дохідність (% річних, необов'язково)</label><input type="number" id="iDep" value="0" min="0" max="500" step="0.1"></div>
+      <div id="cErr" style="display:none;color:#c0392b;font-size:14px;margin:4px 0 12px;"></div>
+      <button class="calc-btn" style="background:linear-gradient(135deg,var(--finance-primary),var(--finance-accent))" onclick="calc()">Розрахувати інфляцію</button>
+    </div>
+    <div class="result-card"><h2>Результат</h2>
+      <div class="result-main" id="cResult" style="display:none;background:var(--finance-light);color:var(--finance-primary)">
+        <div class="result-label">Стільки коштуватимуть ті самі товари</div>
+        <div class="result-value" id="iFuture">—</div>
+      </div>
+      <div class="result-row"><span>Купівельна спроможність суми через N років</span><span id="iPower">—</span></div>
+      <div class="result-row"><span>Сукупна інфляція за період</span><span id="iCum">—</span></div>
+      <div class="result-row"><span>Втрата вартості грошей</span><span id="iLoss">—</span></div>
+      <div class="result-row" id="rowReal"><span>Реальна дохідність депозиту (річних)</span><span id="iReal">—</span></div>
+      <div class="result-row" id="rowDepEnd"><span>Депозит наприкінці / у сьогоднішніх цінах</span><span id="iDepEnd">—</span></div>
+
+    </div>
+  </div>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Часті запитання</h2>
+    <div class="faq-item">
+      <div class="faq-question">Як розрахувати вплив інфляції на гроші?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Інфляція накопичується як складний відсоток: ціни через n років = сьогоднішня ціна × (1 + i)ⁿ, де i — річна інфляція. Наприклад, за інфляції 10% те, що сьогодні коштує 10 000 ₴, через 5 років коштуватиме 16 105 ₴.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Що таке купівельна спроможність грошей?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Це кількість товарів, яку можна купити за певну суму. Якщо ціни зростають, та сама сума купує менше: 10 000 ₴ через 5 років за інфляції 10% матимуть купівельну спроможність лише 6 209 ₴ у сьогоднішніх цінах.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Що таке реальна дохідність депозиту?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Це дохідність з урахуванням інфляції. Її рахують за формулою Фішера: (1 + ставка) / (1 + інфляція) − 1. Депозит під 12% при інфляції 10% дає реальну дохідність лише 1,82% річних, а якщо інфляція вища за ставку — гроші знецінюються навіть на депозиті.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Де дізнатися актуальну інфляцію в Україні?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Офіційний індекс споживчих цін щомісяця публікує Державна служба статистики України, а НБУ публікує прогнози інфляції в інфляційних звітах. Для довгострокових розрахунків варто брати середню очікувану інфляцію, а не показник одного місяця.</div>
+    </div>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Як інфляція знецінює 10 000 ₴</h2>
+    <div style="overflow-x:auto;margin-bottom:16px">
+      <table style="width:100%;border-collapse:collapse;font-size:14px">
+        <thead><tr style="background:var(--finance-primary);color:#fff"><th style="padding:12px 16px;text-align:left">Річна інфляція</th><th style="padding:12px 16px;text-align:left">Через 1 рік</th><th style="padding:12px 16px;text-align:left">Через 5 років</th><th style="padding:12px 16px;text-align:left">Через 10 років</th></tr></thead>
+        <tbody>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">5%</td><td style="padding:11px 16px">9 523,81 ₴</td><td style="padding:11px 16px">7 835,26 ₴</td><td style="padding:11px 16px">6 139,13 ₴</td></tr>
+          <tr style="background:var(--bg-page)"><td style="padding:11px 16px;font-weight:700">10%</td><td style="padding:11px 16px">9 090,91 ₴</td><td style="padding:11px 16px">6 209,21 ₴</td><td style="padding:11px 16px">3 855,43 ₴</td></tr>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">15%</td><td style="padding:11px 16px">8 695,65 ₴</td><td style="padding:11px 16px">4 971,77 ₴</td><td style="padding:11px 16px">2 471,85 ₴</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:14px;color:var(--text-light)">💡 У таблиці — купівельна спроможність 10 000 ₴ у сьогоднішніх цінах.</p>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Навіщо рахувати інфляцію</h2>
+    <p>Інфляція — головний ворог заощаджень. Гроші, які лежать «під матрацом», щороку втрачають частину вартості. Калькулятор показує, скільки потрібно буде грошей у майбутньому, щоб купити те саме, що й сьогодні, і чи захищає ваш депозит чи інвестиції від знецінення.</p>
+    <p>Використовуйте його для планування великих покупок, пенсійних накопичень, оцінки зарплатних пропозицій та порівняння депозитів з ОВДП.</p>
+  </section>
+  <h2 class="section-title">Схожі калькулятори</h2>
+  <div class="related-grid" style="margin-bottom:48px;">
+    <a href="/uk/finance/deposit/" class="related-card">
+      <div class="related-icon">🏦</div>
+      <div class="related-name">Депозит</div>
+    </a>
+    <a href="/uk/finance/investment/" class="related-card">
+      <div class="related-icon">📈</div>
+      <div class="related-name">Інвестиції</div>
+    </a>
+    <a href="/uk/math/percentage/" class="related-card">
+      <div class="related-icon">📊</div>
+      <div class="related-name">Відсотки</div>
+    </a>
+    <a href="/uk/finance/salary/" class="related-card">
+      <div class="related-icon">💵</div>
+      <div class="related-name">Зарплата</div>
+    </a>
+  </div>
+  <section class="seo-block page-meta">
+    <p class="page-updated">Оновлено: <time datetime="2026-12-16">16 грудня 2026</time> · Команда CalcSpace</p>
+    <h3>Джерела та методика</h3>
+    <ul>
+      <li>Формула складних відсотків для накопиченої інфляції: (1 + i)ⁿ</li>
+      <li>Рівняння Фішера для реальної ставки: (1 + r) / (1 + i) − 1</li>
+      <li>Індекс споживчих цін — Державна служба статистики України та НБУ</li>
+    </ul>
+    <p class="page-disclaimer">Результати мають довідковий характер. Точні суми уточнюйте в бухгалтерії, податковій або в митного брокера.</p>
+  </section>
+</main>
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="logo">Calc<span>Space</span></div>
+        <p>Безкоштовні онлайн калькулятори для щоденних задач: фінанси, здоров'я, ремонт, навчання.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Популярні</h4>
+        <a href="/uk/converter/currency/">Валюта (курс НБУ)</a>
+        <a href="/uk/finance/mortgage/">Іпотека</a>
+        <a href="/uk/finance/salary/">Зарплата</a>
+        <a href="/uk/finance/fop/">Податки ФОП</a>
+        <a href="/uk/health/bmi/">ІМТ</a>
+        <a href="/uk/math/percentage/">Відсотки</a>
+        <a href="/uk/construction/tiles/">Плитка</a>
+      </div>
+      <div class="footer-col">
+        <h4>Категорії</h4>
+        <a href="/uk/finance/">Фінанси</a>
+        <a href="/uk/health/">Здоров'я</a>
+        <a href="/uk/construction/">Будівництво</a>
+        <a href="/uk/math/">Математика</a>
+        <a href="/uk/converter/">Конвертери</a>
+        <a href="/uk/other/">Інші</a>
+      </div>
+      <div class="footer-col">
+        <h4>Інформація</h4>
+        <a href="/uk/about/">Про нас</a>
+        <a href="/uk/contact/">Контакти</a>
+        <a href="/uk/privacy/">Конфіденційність</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CalcSpace. Усі права захищені.</span>
+      <div class="footer-langs"><a href="/uk/" hreflang="uk">🇺🇦 Українська</a><a href="/ru/" hreflang="ru">🇷🇺 Русский</a></div>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/main.js"></script>
+<script>
+var T={"errIn":"Вкажіть суму, інфляцію та період."};
+var LOC='uk-UA';
+function fmt(n,d){d=d||0;return Number(n).toLocaleString(LOC,{minimumFractionDigits:d,maximumFractionDigits:d});}
+function val(id){var e=document.getElementById(id);return e?parseFloat(String(e.value).replace(',','.')):NaN;}
+function setT(id,t){var e=document.getElementById(id);if(e)e.textContent=t;}
+function show(id,on){var e=document.getElementById(id);if(e)e.style.display=on?'':'none';}
+function err(msg){var e=document.getElementById('cErr');e.textContent=msg||'';e.style.display=msg?'block':'none';if(msg)document.getElementById('cResult').style.display='none';return !msg;}
+function done(){document.getElementById('cResult').style.display='block';}
+
+function calc(){
+  var a=val('iAmount'), r=val('iRate')/100, n=val('iYears'), d=(val('iDep')||0)/100;
+  if(!(a>0)||isNaN(r)||!(n>0)||r<=-1) return err(T.errIn);
+  err('');
+  var f=Math.pow(1+r,n), fut=a*f, pw=a/f;
+  done();
+  setT('iFuture',fmt(fut,2)+' ₴');setT('iPower',fmt(pw,2)+' ₴');setT('iCum',fmt((f-1)*100,2)+'%');setT('iLoss',fmt((1-1/f)*100,2)+'%');
+  show('rowReal',d>0);show('rowDepEnd',d>0);
+  if(d>0){var real=(1+d)/(1+r)-1, dep=a*Math.pow(1+d,n);setT('iReal',fmt(real*100,2)+'%');setT('iDepEnd',fmt(dep)+' ₴ / '+fmt(dep/f)+' ₴');}
+}
+</script>
+</body>
+</html>

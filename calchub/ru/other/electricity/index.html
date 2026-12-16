@@ -18,11 +18,18 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Калькулятор электроэнергии">
+  <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"WebApplication","name":"Калькулятор электроэнергии","url":"https://calc-space.online/ru/other/electricity/","applicationCategory":"UtilitiesApplication","inLanguage":"ru","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0"}}
+  {"@context":"https://schema.org","@type":"WebApplication", "dateModified":"2026-12-16", "publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},"name":"Калькулятор электроэнергии","url":"https://calc-space.online/ru/other/electricity/","applicationCategory":"UtilitiesApplication","inLanguage":"ru","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0"}}
   </script>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Как рассчитать потребление электроэнергии?","acceptedAnswer":{"@type":"Answer","text":"Потребление (кВт·ч) = Мощность (Вт) × Время (ч) / 1000. Чайник 2000 Вт за 1 час: 2000×1/1000 = 2 кВт·ч."}},{"@type":"Question","name":"Какой тариф на электроэнергию в Украине 2026?","acceptedAnswer":{"@type":"Answer","text":"С июня 2024 года единый тариф для бытовых потребителей — 4.32 ₴/кВт·ч. Уточняйте у вашего поставщика."}},{"@type":"Question","name":"Какие приборы потребляют больше всего?","acceptedAnswer":{"@type":"Answer","text":"Больше всего: электроотопление (1000–3000 Вт), бойлер (1500–3000 Вт), кондиционер (700–3500 Вт). Меньше всего: LED лампы (5–15 Вт)."}}]}
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+    {"@type":"Question","name":"Как рассчитать потребление электроэнергии?","acceptedAnswer":{"@type":"Answer","text":"Потребление (кВт·ч) = Мощность (Вт) × Время (ч) / 1000. Чайник 2000 Вт за 1 ч: 2000×1/1000 = 2 кВт·ч."}},
+    {"@type":"Question","name":"Какой тариф на электроэнергию в Украине?","acceptedAnswer":{"@type":"Answer","text":"С июня 2024 года единый тариф для бытовых потребителей — 4.32 ₴/кВт·ч. Уточняйте у вашего поставщика."}},
+    {"@type":"Question","name":"Какие приборы потребляют больше всего?","acceptedAnswer":{"@type":"Answer","text":"Больше всего: электроотопление (1000–3000 Вт), бойлер (1500–3000 Вт), кондиционер (700–3500 Вт), стиральная машина (500–2500 Вт). Меньше всего: LED-лампы (5–15 Вт), зарядные устройства (5–20 Вт)."}},
+    {"@type":"Question","name":"Как уменьшить расходы на электроэнергию?","acceptedAnswer":{"@type":"Answer","text":"Замените лампы накаливания на LED (экономия до 80%), выключайте приборы из режима ожидания, используйте стиральную и посудомоечную машину ночью по ночному тарифу, утеплите помещение, чтобы уменьшить потребность в обогреве."}},
+    {"@type":"Question","name":"Как рассчитать стоимость электроэнергии для нескольких приборов?","acceptedAnswer":{"@type":"Answer","text":"Рассчитайте потребление каждого прибора отдельно (Мощность × Часы × Дни / 1000) и сложите кВт·ч. Умножьте на тариф — получите общую стоимость за месяц."}}
+  ]}
   </script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -31,85 +38,100 @@
     {"@type":"ListItem","position":3,"name":"Калькулятор электроэнергии"}
   ]}
   </script>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1a6eb5">
   <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body>
 <header class="header">
   <div class="header-inner">
-    <a href="/ru/" class="logo">Calc<span>Space</span></a>
+    <a href="/ru/" class="logo" aria-label="Главная CalcSpace">Calc<span>Space</span></a>
     <nav class="nav" id="mainNav">
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#1a6eb5"></span>Финансы</div>
+        <a class="nav-link" href="/ru/finance/"><span class="dot" style="background:#1a6eb5"></span>Финансы</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/ru/finance/mortgage/">🏠 Ипотека</a>
           <a href="/ru/finance/credit/">💳 Кредит</a>
-          <a href="/ru/finance/vat/">🧾 НДС</a>
-          <a href="/ru/finance/salary/">💵 Зарплата</a>
           <a href="/ru/finance/deposit/">🏦 Депозит</a>
-          <a href="/ru/finance/investment/">📈 Инвестиции</a>
-          <a href="/ru/finance/">→</a>
+          <a href="/ru/finance/salary/">💵 Зарплата</a>
+          <a href="/ru/finance/vat/">🧾 НДС</a>
+          <a href="/ru/finance/fop/">🧑‍💼 Налоги ФЛП</a>
+          <a href="/ru/finance/customs/">🚗 Растаможка авто</a>
+          <a href="/ru/finance/" class="dropdown-all">Все финансовые →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#c0392b"></span>Здоровье</div>
+        <a class="nav-link" href="/ru/health/"><span class="dot" style="background:#c0392b"></span>Здоровье</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/ru/health/bmi/">⚖️ ИМТ</a>
           <a href="/ru/health/calories/">🥗 Калории</a>
+          <a href="/ru/health/weight/">📏 Идеальный вес</a>
+          <a href="/ru/health/body-fat/">💪 Процент жира</a>
           <a href="/ru/health/pregnancy/">🤰 Беременность</a>
-          <a href="/ru/health/">→</a>
+          <a href="/ru/health/ovulation/">🌸 Овуляция</a>
+          <a href="/ru/health/" class="dropdown-all">Все медицинские →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#d35400"></span>Строительство</div>
+        <a class="nav-link" href="/ru/construction/"><span class="dot" style="background:#d35400"></span>Строительство</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/ru/construction/tiles/">🏗️ Плитка</a>
           <a href="/ru/construction/concrete/">🧱 Бетон</a>
-          <a href="/ru/construction/floor/">🪵 Ламинат</a>
-          <a href="/ru/construction/">→</a>
+          <a href="/ru/construction/floor/">📐 Ламинат</a>
+          <a href="/ru/construction/wallpaper/">🖼️ Обои</a>
+          <a href="/ru/construction/plaster/">🪣 Штукатурка</a>
+          <a href="/ru/construction/drywall/">🧰 Гипсокартон</a>
+          <a href="/ru/construction/" class="dropdown-all">Все строительные →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#6c3483"></span>Математика</div>
+        <a class="nav-link" href="/ru/math/"><span class="dot" style="background:#6c3483"></span>Математика</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/ru/math/percentage/">📊 Проценты</a>
           <a href="/ru/math/fractions/">➗ Дроби</a>
-          <a href="/ru/math/prime/">🔢 Простые числа</a>
-          <a href="/ru/math/">→</a>
+          <a href="/ru/math/proportion/">⚖️ Пропорции</a>
+          <a href="/ru/math/quadratic/">🧮 Квадратные уравнения</a>
+          <a href="/ru/math/power/">⚡ Степени и корни</a>
+          <a href="/ru/math/" class="dropdown-all">Все математические →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#0e7f6a"></span>Конвертеры</div>
+        <a class="nav-link" href="/ru/converter/"><span class="dot" style="background:#0e7f6a"></span>Конвертеры</a>
         <div class="dropdown"><div class="dropdown-inner">
-          <a href="/ru/converter/temperature/">🌡️ Температура</a>
+          <a href="/ru/converter/currency/">💱 Валюта (курс НБУ)</a>
           <a href="/ru/converter/length/">📏 Длина</a>
+          <a href="/ru/converter/weight/">⚖️ Вес</a>
+          <a href="/ru/converter/temperature/">🌡️ Температура</a>
           <a href="/ru/converter/area/">📐 Площадь</a>
-          <a href="/ru/converter/speed/">🚀 Скорость</a>
-          <a href="/ru/converter/time/">⏰ Время</a>
-          <a href="/ru/converter/">→</a>
+          <a href="/ru/converter/number-system/">💻 Системы счисления</a>
+          <a href="/ru/converter/" class="dropdown-all">Все конвертеры →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#7d6608"></span>Другие</div>
+        <a class="nav-link" href="/ru/other/" aria-current="true"><span class="dot" style="background:#7d6608"></span>Другие</a>
         <div class="dropdown"><div class="dropdown-inner">
-          <a href="/ru/other/discount/">🏷️ Скидка</a>
-          <a href="/ru/other/fuel/">⛽ Топливо</a>
+          <a href="/ru/other/fuel/">⛽ Расход топлива</a>
+          <a href="/ru/other/electricity/">⚡ Электроэнергия</a>
           <a href="/ru/other/date/">📅 Даты</a>
-          <a href="/ru/other/electricity/">⚡ Электрика</a>
-          <a href="/ru/other/tip/">🍽️ Чаевые</a>
-          <a href="/ru/other/gpa/">🎓 Средний балл</a>
-          <a href="/ru/other/">→</a>
+          <a href="/ru/other/workdays/">🗓️ Рабочие дни</a>
+          <a href="/ru/other/time/">⏱️ Калькулятор времени</a>
+          <a href="/ru/other/discount/">🏷️ Скидка</a>
+          <a href="/ru/other/" class="dropdown-all">Все другие →</a>
         </div></div>
       </div>
     </nav>
     <div class="header-actions">
       <div class="lang-switcher">
-        <div class="lang-current"><span class="lang-flag">🇷🇺</span>РУС<span class="arrow">▼</span></div>
+        <button type="button" class="lang-current" aria-haspopup="true" aria-expanded="false" aria-label="Язык"><span class="lang-flag">🇷🇺</span>РУС<span class="arrow">▼</span></button>
         <div class="lang-dropdown"><div class="lang-dropdown-inner">
-          <a class="lang-btn" href="/uk/other/electricity/"><span class="lang-flag">🇺🇦</span> Українська </a>
-          <a class="lang-btn active" href="/ru/other/electricity/"><span class="lang-flag">🇷🇺</span> Русский <span class="lang-check">✓</span></a>
+          <a class="lang-btn" href="/uk/other/electricity/" hreflang="uk" lang="uk"><span class="lang-flag">🇺🇦</span> Українська</a>
+          <a class="lang-btn active" href="/ru/other/electricity/" hreflang="ru" lang="ru"><span class="lang-flag">🇷🇺</span> Русский <span class="lang-check">✓</span></a>
         </div></div>
       </div>
-      <div class="burger" id="burger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+      <button type="button" class="burger" id="burger" aria-label="Меню" aria-controls="mainNav" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
     </div>
   </div>
 </header>
@@ -121,7 +143,7 @@
   </nav>
 </div>
 <div style="background:linear-gradient(135deg,var(--other-light),#fff);border-bottom:2px solid var(--other-primary);padding:36px 24px 28px;">
-  <div style="max-width:1200px;margin:0 auto;">
+  <div style="max-width:1152px;margin:0 auto;">
     <div style="font-size:44px;margin-bottom:10px;">⚡</div>
     <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--other-primary);margin-bottom:8px;">Калькулятор электроэнергии</h1>
     <p style="font-size:16px;color:var(--text-mid);max-width:580px;">Потребление и стоимость по тарифу</p>
@@ -150,18 +172,33 @@
     <h2>Частые вопросы</h2>
     <div class="faq-item">
       <div class="faq-question">Как рассчитать потребление электроэнергии?<span class="faq-arrow">▼</span></div>
-      <div class="faq-answer">Потребление (кВт·ч) = Мощность (Вт) × Время (ч) / 1000. Чайник 2000 Вт за 1 час: 2000×1/1000 = 2 кВт·ч.</div>
+      <div class="faq-answer">Потребление (кВт·ч) = Мощность (Вт) × Время (ч) / 1000. Чайник 2000 Вт за 1 ч: 2000×1/1000 = 2 кВт·ч.</div>
     </div>
     <div class="faq-item">
-      <div class="faq-question">Какой тариф на электроэнергию в Украине 2026?<span class="faq-arrow">▼</span></div>
+      <div class="faq-question">Какой тариф на электроэнергию в Украине?<span class="faq-arrow">▼</span></div>
       <div class="faq-answer">С июня 2024 года единый тариф для бытовых потребителей — 4.32 ₴/кВт·ч. Уточняйте у вашего поставщика.</div>
     </div>
     <div class="faq-item">
       <div class="faq-question">Какие приборы потребляют больше всего?<span class="faq-arrow">▼</span></div>
-      <div class="faq-answer">Больше всего: электроотопление (1000–3000 Вт), бойлер (1500–3000 Вт), кондиционер (700–3500 Вт). Меньше всего: LED лампы (5–15 Вт).</div>
+      <div class="faq-answer">Больше всего: электроотопление (1000–3000 Вт), бойлер (1500–3000 Вт), кондиционер (700–3500 Вт), стиральная машина (500–2500 Вт). Меньше всего: LED-лампы (5–15 Вт), зарядные устройства (5–20 Вт).</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Как уменьшить расходы на электроэнергию?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Замените лампы накаливания на LED (экономия до 80%), выключайте приборы из режима ожидания, используйте стиральную и посудомоечную машину ночью по ночному тарифу, утеплите помещение, чтобы уменьшить потребность в обогреве.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Как рассчитать стоимость электроэнергии для нескольких приборов?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Рассчитайте потребление каждого прибора отдельно (Мощность × Часы × Дни / 1000) и сложите кВт·ч. Умножьте на тариф — получите общую стоимость за месяц.</div>
     </div>
   </section>
-  <section class="seo-block" style="margin-bottom:40px;"><h2>Калькулятор электроэнергии онлайн</h2><p>Потребление и стоимость электроэнергии для любого прибора за день, месяц и год.</p></section>
+  <section class="seo-block" style="margin-bottom:40px;">
+  <h2>Калькулятор электроэнергии онлайн</h2>
+  <p>Калькулятор электроэнергии помогает рассчитать <strong>потребление и стоимость электричества</strong> для любого бытового прибора. Введите мощность в ваттах, время работы и количество приборов — и получите подробный расчёт за день, месяц и год в кВт·ч и гривнах.</p>
+  <h3>Формула расчёта потребления электроэнергии</h3>
+  <p>Потребление в кВт·ч = Мощность (Вт) × Время работы (ч) × Количество дней / 1000. Например, бойлер мощностью 2000 Вт, который работает 3 ч в день в течение 30 дней: 2000 × 3 × 30 / 1000 = <strong>180 кВт·ч в месяц</strong> или 777.6 ₴ по тарифу 4.32 ₴/кВт·ч.</p>
+  <h3>Тариф на электроэнергию в Украине</h3>
+  <p>Актуальный тариф для бытовых потребителей — <strong>4.32 ₴/кВт·ч</strong>. Вы можете изменить тариф в калькуляторе в соответствии с условиями вашего поставщика. Некоторые поставщики предлагают льготный ночной тариф (с 23:00 до 07:00), что позволяет существенно сэкономить на работе стиральной машины, посудомойки или зарядке электромобиля.</p>
+</section>
   <h2 class="section-title">Похожие калькуляторы</h2>
   <div class="related-grid" style="margin-bottom:48px;">    <a href="/ru/other/fuel/" class="related-card">
       <div class="related-icon">⛽</div>
@@ -179,35 +216,45 @@
       <div class="related-icon">🧾</div>
       <div class="related-name">НДС</div>
     </a></div>
+  <section class="seo-block page-meta">
+    <p class="page-updated">Обновлено: <time datetime="2026-12-16">16 декабря 2026</time> · Команда CalcSpace</p>
+  </section>
 </main>
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-grid">
       <div class="footer-brand"><div class="logo">Calc<span>Space</span></div>
-        <p>Бесплатные онлайн калькуляторы.</p>
+        <p>Бесплатные онлайн калькуляторы для повседневных задач: финансы, здоровье, ремонт, учёба.</p>
       </div>
-      <div class="footer-col"><h4>Финансы</h4>
+      <div class="footer-col">
+        <h4>Популярные</h4>
+        <a href="/ru/converter/currency/">Валюта (курс НБУ)</a>
         <a href="/ru/finance/mortgage/">Ипотека</a>
-        <a href="/ru/finance/vat/">НДС</a>
         <a href="/ru/finance/salary/">Зарплата</a>
-        <a href="/ru/finance/">→</a>
+        <a href="/ru/finance/fop/">Налоги ФЛП</a>
+        <a href="/ru/health/bmi/">ИМТ</a>
+        <a href="/ru/math/percentage/">Проценты</a>
+        <a href="/ru/construction/tiles/">Плитка</a>
       </div>
-      <div class="footer-col"><h4>Другие</h4>
-        <a href="/ru/other/discount/">Скидка</a>
-        <a href="/ru/other/fuel/">Топливо</a>
-        <a href="/ru/other/date/">Даты</a>
-        <a href="/ru/other/electricity/">Электрика</a>
-        <a href="/ru/other/">→</a>
+      <div class="footer-col">
+        <h4>Категории</h4>
+        <a href="/ru/finance/">Финансы</a>
+        <a href="/ru/health/">Здоровье</a>
+        <a href="/ru/construction/">Строительство</a>
+        <a href="/ru/math/">Математика</a>
+        <a href="/ru/converter/">Конвертеры</a>
+        <a href="/ru/other/">Другие</a>
       </div>
-      <div class="footer-col"><h4>Информация</h4>
+      <div class="footer-col">
+        <h4>Информация</h4>
         <a href="/ru/about/">О нас</a>
+        <a href="/ru/contact/">Контакты</a>
         <a href="/ru/privacy/">Конфиденциальность</a>
-        <a href="/sitemap.xml">Sitemap</a>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 CalcSpace.</span>
-      <div class="footer-langs"><a href="/uk/">🇺🇦 Українська</a><a href="/ru/">🇷🇺 Русский</a></div>
+      <span>© 2026 CalcSpace. Все права защищены.</span>
+      <div class="footer-langs"><a href="/uk/" hreflang="uk">🇺🇦 Українська</a><a href="/ru/" hreflang="ru">🇷🇺 Русский</a></div>
     </div>
   </div>
 </footer>

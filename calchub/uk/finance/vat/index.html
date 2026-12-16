@@ -18,19 +18,21 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Калькулятор ПДВ онлайн">
+  <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"WebApplication","name":"Калькулятор ПДВ онлайн",
+  {"@context":"https://schema.org","@type":"WebApplication", "dateModified":"2026-12-16", "publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},"name":"Калькулятор ПДВ онлайн",
   "url":"https://calc-space.online/uk/finance/vat/",
   "applicationCategory":"FinanceApplication","inLanguage":"uk",
   "isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0"}}
   </script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-      {"@type":"Question","name":"Як нарахувати ПДВ 20%?","acceptedAnswer":{"@type":"Answer","text":"Щоб нарахувати ПДВ 20%, помножте суму без ПДВ на 1.2. Наприклад: 10 000 грн × 1.2 = 12 000 грн. Сума ПДВ = 2 000 грн."}},
-      {"@type":"Question","name":"Як виділити ПДВ із суми?","acceptedAnswer":{"@type":"Answer","text":"Щоб виділити ПДВ 20% із суми з ПДВ: ПДВ = Сума × 20/120, або простіше — розділіть суму з ПДВ на 6."}},
-      {"@type":"Question","name":"Яка ставка ПДВ в Україні 2026?","acceptedAnswer":{"@type":"Answer","text":"В Україні діють ставки ПДВ: 20% (стандартна, більшість товарів і послуг), 14% (окремі сільськогосподарські товари за переліком ПКУ, зокрема зернові та олійні культури), 7% (лікарські засоби, медичні вироби та окремі послуги в сфері культури й енергетики), 0% (експорт)."}},
-      {"@type":"Question","name":"Яка різниця між нарахуванням та виділенням ПДВ?","acceptedAnswer":{"@type":"Answer","text":"Нарахування — додаємо ПДВ до суми без ПДВ. Виділення — знаходимо ПДВ всередині суми з ПДВ. Різні операції для різних ситуацій в бухобліку."}}
-    ]}
+    {"@type":"Question","name":"Як нарахувати ПДВ 20%?","acceptedAnswer":{"@type":"Answer","text":"Щоб нарахувати ПДВ 20%, помножте суму без ПДВ на 1.2. Наприклад: 10 000 грн × 1.2 = 12 000 грн. Сума ПДВ становить 2 000 грн. Або скористайтеся нашим калькулятором вище — просто введіть суму та оберіть ставку 20%."}},
+    {"@type":"Question","name":"Як виділити ПДВ із загальної суми?","acceptedAnswer":{"@type":"Answer","text":"Щоб виділити ПДВ 20% із суми з ПДВ, використовуйте формулу: ПДВ = Сума з ПДВ × 20 / 120. Або простіше — розділіть суму на 6. Наприклад: 12 000 ÷ 6 = 2 000 грн ПДВ. Для інших ставок: 14% — ділити на 8.14; 7% — ділити на 15.29."}},
+    {"@type":"Question","name":"Яка ставка ПДВ діє в Україні у 2026 році?","acceptedAnswer":{"@type":"Answer","text":"В Україні у 2026 році діють такі ставки ПДВ: 20% — стандартна ставка для більшості товарів і послуг; 14% — окремі сільськогосподарські товари за переліком Податкового кодексу, зокрема зернові та олійні культури; 7% — лікарські засоби, медичні вироби та окремі послуги в сфері культури й енергетики; 0% — експорт товарів, міжнародні перевезення."}},
+    {"@type":"Question","name":"Яка різниця між нарахуванням та виділенням ПДВ?","acceptedAnswer":{"@type":"Answer","text":"Нарахування ПДВ — це операція коли ви маєте ціну без ПДВ і хочете отримати ціну з ПДВ (ПДВ додається зверху). Виділення ПДВ — це операція коли у вас є загальна сума з ПДВ і вам потрібно знайти яка частина з неї є ПДВ (ПДВ знаходиться всередині суми). Ці дві операції застосовуються в різних ситуаціях в бухгалтерському обліку."}},
+    {"@type":"Question","name":"Хто є платником ПДВ в Україні?","acceptedAnswer":{"@type":"Answer","text":"Обов'язкова реєстрація платником ПДВ в Україні — якщо обсяг оподатковуваних операцій за останні 12 місяців перевищив 1 000 000 грн. Добровільна реєстрація можлива і при меншому обороті. ФОП на 3 групі єдиного податку можуть бути платниками ПДВ добровільно."}}
+  ]}
   </script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -39,72 +41,100 @@
     {"@type":"ListItem","position":3,"name":"Калькулятор ПДВ онлайн"}
   ]}
   </script>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1a6eb5">
   <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body>
 <header class="header">
   <div class="header-inner">
-    <a href="/uk/" class="logo">Calc<span>Space</span></a>
+    <a href="/uk/" class="logo" aria-label="Головна CalcSpace">Calc<span>Space</span></a>
     <nav class="nav" id="mainNav">
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#1a6eb5"></span>Фінанси</div>
+        <a class="nav-link" href="/uk/finance/" aria-current="true"><span class="dot" style="background:#1a6eb5"></span>Фінанси</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/uk/finance/mortgage/">🏠 Іпотека</a>
           <a href="/uk/finance/credit/">💳 Кредит</a>
           <a href="/uk/finance/deposit/">🏦 Депозит</a>
-          <a href="/uk/finance/vat/">🧾 ПДВ</a>
           <a href="/uk/finance/salary/">💵 Зарплата</a>
-          <a href="/uk/finance/investment/">📈 Інвестиції</a>
-          <a href="/uk/finance/">Всі фінансові →</a>
+          <a href="/uk/finance/vat/">🧾 ПДВ</a>
+          <a href="/uk/finance/fop/">🧑‍💼 Податки ФОП</a>
+          <a href="/uk/finance/customs/">🚗 Розмитнення авто</a>
+          <a href="/uk/finance/" class="dropdown-all">Усі фінансові →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#c0392b"></span>Здоров'я</div>
+        <a class="nav-link" href="/uk/health/"><span class="dot" style="background:#c0392b"></span>Здоров'я</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/uk/health/bmi/">⚖️ ІМТ</a>
           <a href="/uk/health/calories/">🥗 Калорії</a>
+          <a href="/uk/health/weight/">📏 Ідеальна вага</a>
+          <a href="/uk/health/body-fat/">💪 Відсоток жиру</a>
           <a href="/uk/health/pregnancy/">🤰 Вагітність</a>
-          <a href="/uk/health/">Всі медичні →</a>
+          <a href="/uk/health/ovulation/">🌸 Овуляція</a>
+          <a href="/uk/health/" class="dropdown-all">Усі медичні →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#d35400"></span>Будівництво</div>
+        <a class="nav-link" href="/uk/construction/"><span class="dot" style="background:#d35400"></span>Будівництво</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/uk/construction/tiles/">🏗️ Плитка</a>
           <a href="/uk/construction/concrete/">🧱 Бетон</a>
-          <a href="/uk/construction/floor/">🪵 Ламінат</a>
-          <a href="/uk/construction/">Всі будівельні →</a>
+          <a href="/uk/construction/floor/">📐 Ламінат</a>
+          <a href="/uk/construction/wallpaper/">🖼️ Шпалери</a>
+          <a href="/uk/construction/plaster/">🪣 Штукатурка</a>
+          <a href="/uk/construction/drywall/">🧰 Гіпсокартон</a>
+          <a href="/uk/construction/" class="dropdown-all">Усі будівельні →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#6c3483"></span>Математика</div>
+        <a class="nav-link" href="/uk/math/"><span class="dot" style="background:#6c3483"></span>Математика</a>
         <div class="dropdown"><div class="dropdown-inner">
           <a href="/uk/math/percentage/">📊 Відсотки</a>
           <a href="/uk/math/fractions/">➗ Дроби</a>
-          <a href="/uk/math/prime/">🔢 Прості числа</a>
-          <a href="/uk/math/">Всі математичні →</a>
+          <a href="/uk/math/proportion/">⚖️ Пропорції</a>
+          <a href="/uk/math/quadratic/">🧮 Квадратні рівняння</a>
+          <a href="/uk/math/power/">⚡ Степені та корені</a>
+          <a href="/uk/math/" class="dropdown-all">Усі математичні →</a>
         </div></div>
       </div>
       <div class="nav-item">
-        <div class="nav-link"><span class="dot" style="background:#0e7f6a"></span>Конвертери</div>
+        <a class="nav-link" href="/uk/converter/"><span class="dot" style="background:#0e7f6a"></span>Конвертери</a>
         <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/converter/currency/">💱 Валюта (курс НБУ)</a>
+          <a href="/uk/converter/length/">📏 Довжина</a>
+          <a href="/uk/converter/weight/">⚖️ Вага</a>
           <a href="/uk/converter/temperature/">🌡️ Температура</a>
           <a href="/uk/converter/area/">📐 Площа</a>
-          <a href="/uk/converter/speed/">🚀 Швидкість</a>
-          <a href="/uk/converter/time/">⏰ Час</a>
-          <a href="/uk/converter/">Всі конвертери →</a>
+          <a href="/uk/converter/number-system/">💻 Системи числення</a>
+          <a href="/uk/converter/" class="dropdown-all">Усі конвертери →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/other/"><span class="dot" style="background:#7d6608"></span>Інші</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/other/fuel/">⛽ Витрата палива</a>
+          <a href="/uk/other/electricity/">⚡ Електроенергія</a>
+          <a href="/uk/other/date/">📅 Дати</a>
+          <a href="/uk/other/workdays/">🗓️ Робочі дні</a>
+          <a href="/uk/other/time/">⏱️ Калькулятор часу</a>
+          <a href="/uk/other/discount/">🏷️ Знижка</a>
+          <a href="/uk/other/" class="dropdown-all">Усі інші →</a>
         </div></div>
       </div>
     </nav>
     <div class="header-actions">
       <div class="lang-switcher">
-        <div class="lang-current"><span class="lang-flag">🇺🇦</span>УКР<span class="arrow">▼</span></div>
+        <button type="button" class="lang-current" aria-haspopup="true" aria-expanded="false" aria-label="Мова"><span class="lang-flag">🇺🇦</span>УКР<span class="arrow">▼</span></button>
         <div class="lang-dropdown"><div class="lang-dropdown-inner">
-          <a class="lang-btn active" href="/uk/finance/vat/"><span class="lang-flag">🇺🇦</span> Українська <span class="lang-check">✓</span></a>
-          <a class="lang-btn" href="/ru/finance/vat/"><span class="lang-flag">🇷🇺</span> Русский </a>
+          <a class="lang-btn active" href="/uk/finance/vat/" hreflang="uk" lang="uk"><span class="lang-flag">🇺🇦</span> Українська <span class="lang-check">✓</span></a>
+          <a class="lang-btn" href="/ru/finance/vat/" hreflang="ru" lang="ru"><span class="lang-flag">🇷🇺</span> Русский</a>
         </div></div>
       </div>
-      <div class="burger" id="burger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+      <button type="button" class="burger" id="burger" aria-label="Меню" aria-controls="mainNav" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
     </div>
   </div>
 </header>
@@ -118,7 +148,7 @@
 </div>
 
 <div style="background:linear-gradient(135deg,var(--finance-light),#fff);border-bottom:2px solid var(--finance-primary);padding:36px 24px 28px;">
-  <div style="max-width:1200px;margin:0 auto;">
+  <div style="max-width:1152px;margin:0 auto;">
     <div style="font-size:44px;margin-bottom:10px;">🧾</div>
     <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--finance-primary);margin-bottom:8px;">Калькулятор ПДВ онлайн</h1>
     <p style="font-size:16px;color:var(--text-mid);max-width:580px;">Нарахування та виділення ПДВ 20%, 14%, 7% — швидко і точно</p>
@@ -335,40 +365,51 @@
     <a href="/uk/math/percentage/" class="related-card"><div class="related-icon">📊</div><div class="related-name">Калькулятор відсотків</div></a>
     <a href="/uk/finance/deposit/" class="related-card"><div class="related-icon">🏦</div><div class="related-name">Калькулятор депозиту</div></a>
   </div>
+  <section class="seo-block page-meta">
+    <p class="page-updated">Оновлено: <time datetime="2026-12-16">16 грудня 2026</time> · Команда CalcSpace</p>
+    <h3>Джерела та методика</h3>
+    <ul>
+      <li>Податковий кодекс України, ст. 193 — ставки ПДВ 20%, 14% і 7%</li>
+    </ul>
+    <p class="page-disclaimer">Результати мають довідковий характер. Точні умови уточнюйте в банку або у податковому консультанта.</p>
+  </section>
 </main>
 
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-grid">
       <div class="footer-brand"><div class="logo">Calc<span>Space</span></div>
-        <p>Безкоштовні онлайн калькулятори для вирішення щоденних задач.</p>
+        <p>Безкоштовні онлайн калькулятори для щоденних задач: фінанси, здоров'я, ремонт, навчання.</p>
       </div>
       <div class="footer-col">
-        <h4>Фінанси</h4>
+        <h4>Популярні</h4>
+        <a href="/uk/converter/currency/">Валюта (курс НБУ)</a>
         <a href="/uk/finance/mortgage/">Іпотека</a>
-        <a href="/uk/finance/credit/">Кредит</a>
-        <a href="/uk/finance/deposit/">Депозит</a>
-        <a href="/uk/finance/vat/">ПДВ</a>
         <a href="/uk/finance/salary/">Зарплата</a>
-        <a href="/uk/finance/">Всі →</a>
+        <a href="/uk/finance/fop/">Податки ФОП</a>
+        <a href="/uk/health/bmi/">ІМТ</a>
+        <a href="/uk/math/percentage/">Відсотки</a>
+        <a href="/uk/construction/tiles/">Плитка</a>
       </div>
       <div class="footer-col">
-        <h4>Здоров'я</h4>
-        <a href="/uk/health/bmi/">ІМТ</a>
-        <a href="/uk/health/calories/">Калорії</a>
-        <a href="/uk/health/weight/">Вага</a>
-        <a href="/uk/health/">Всі →</a>
+        <h4>Категорії</h4>
+        <a href="/uk/finance/">Фінанси</a>
+        <a href="/uk/health/">Здоров'я</a>
+        <a href="/uk/construction/">Будівництво</a>
+        <a href="/uk/math/">Математика</a>
+        <a href="/uk/converter/">Конвертери</a>
+        <a href="/uk/other/">Інші</a>
       </div>
       <div class="footer-col">
         <h4>Інформація</h4>
         <a href="/uk/about/">Про нас</a>
+        <a href="/uk/contact/">Контакти</a>
         <a href="/uk/privacy/">Конфіденційність</a>
-        <a href="/sitemap.xml">Sitemap</a>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 CalcSpace. Всі права захищені.</span>
-      <div class="footer-langs"><a href="/uk/">🇺🇦 Українська</a><a href="/ru/">🇷🇺 Русский</a></div>
+      <span>© 2026 CalcSpace. Усі права захищені.</span>
+      <div class="footer-langs"><a href="/uk/" hreflang="uk">🇺🇦 Українська</a><a href="/ru/" hreflang="ru">🇷🇺 Русский</a></div>
     </div>
   </div>
 </footer>
