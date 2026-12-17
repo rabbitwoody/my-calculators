@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Калькулятор темпу бігу — хв/км, швидкість і прогноз</title>
+  <meta name="description" content="Розрахуйте темп бігу в хвилинах на кілометр і швидкість у км/год за дистанцією та часом. Прогноз результату на 5 км, 10 км, півмарафон і марафон.">
+  <link rel="canonical" href="https://calc-space.online/uk/health/pace/">
+  <link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/health/pace/">
+  <link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/health/pace/">
+  <link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/health/pace/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Калькулятор темпу бігу">
+  <meta property="og:description" content="Розрахуйте темп бігу в хвилинах на кілометр і швидкість у км/год за дистанцією та часом. Прогноз результату на 5 км, 10 км, півмарафон і марафон.">
+  <meta property="og:url" content="https://calc-space.online/uk/health/pace/">
+  <meta property="og:site_name" content="CalcSpace">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://calc-space.online/assets/img/og/uk-health-pace.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Калькулятор темпу бігу">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","dateModified":"2026-12-17","publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},"name":"Калькулятор темпу бігу","url":"https://calc-space.online/uk/health/pace/","description":"Розрахуйте темп бігу в хвилинах на кілометр і швидкість у км/год за дистанцією та часом. Прогноз результату на 5 км, 10 км, півмарафон і марафон.","applicationCategory":"HealthApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript","inLanguage":"uk","isAccessibleForFree":true,"featureList":["Темп хв/км","Швидкість км/год","Прогноз за формулою Рігеля","5 км, 10 км, півмарафон, марафон"],"offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Як розрахувати темп бігу?","acceptedAnswer":{"@type":"Answer","text":"Темп = час / дистанція. Якщо ви пробігли 5 км за 30 хвилин, темп — 6:00 хв/км, а швидкість — 10 км/год. Темп зручніший за швидкість, бо годинники та трекери показують, скільки часу йде на кожен кілометр."}},{"@type":"Question","name":"Як працює прогноз на інші дистанції?","acceptedAnswer":{"@type":"Answer","text":"За формулою Рігеля: T₂ = T₁ × (D₂ / D₁)^1,06. Показник 1,06 враховує, що на довшій дистанції темп неминуче падає. Наприклад, 5 км за 25:00 дають прогноз на 10 км — 52:07, на півмарафон — 1:55:00."}},{"@type":"Question","name":"Наскільки точний прогноз на марафон?","acceptedAnswer":{"@type":"Answer","text":"Прогноз реалістичний, якщо ви тренувалися саме для цієї дистанції. Без довгих пробіжок марафон зазвичай виходить на 5–10% повільніше за прогноз. Найточніше прогнозувати з результату на півмарафоні."}},{"@type":"Question","name":"Який темп вважається хорошим?","acceptedAnswer":{"@type":"Answer","text":"Для аматорів 5 км за 30 хвилин (6:00 хв/км) — непоганий результат, за 25 хвилин (5:00 хв/км) — хороший. Легкі відновлювальні пробіжки варто бігати на 60–90 секунд на кілометр повільніше за змагальний темп."}},{"@type":"Question","name":"Як перевести км/год у темп?","acceptedAnswer":{"@type":"Answer","text":"Поділіть 60 на швидкість: 12 км/год — це 5:00 хв/км, 10 км/год — 6:00, 8 км/год — 7:30. На біговій доріжці швидкість у км/год, а на вулиці зручніше орієнтуватися на темп."}}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Головна","item":"https://calc-space.online/uk/"},{"@type":"ListItem","position":2,"name":"Здоров'я","item":"https://calc-space.online/uk/health/"},{"@type":"ListItem","position":3,"name":"Темп бігу"}]}
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1a6eb5">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header-inner">
+    <a href="/uk/" class="logo" aria-label="Головна CalcSpace">Calc<span>Space</span></a>
+    <nav class="nav" id="mainNav">
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/finance/"><span class="dot" style="background:#1a6eb5"></span>Фінанси</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/finance/mortgage/">🏠 Іпотека</a>
+          <a href="/uk/finance/credit/">💳 Кредит</a>
+          <a href="/uk/finance/deposit/">🏦 Депозит</a>
+          <a href="/uk/finance/salary/">💵 Зарплата</a>
+          <a href="/uk/finance/vat/">🧾 ПДВ</a>
+          <a href="/uk/finance/fop/">🧑‍💼 Податки ФОП</a>
+          <a href="/uk/finance/customs/">🚗 Розмитнення авто</a>
+          <a href="/uk/finance/" class="dropdown-all">Усі фінансові →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/health/" aria-current="true"><span class="dot" style="background:#c0392b"></span>Здоров'я</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/health/bmi/">⚖️ ІМТ</a>
+          <a href="/uk/health/calories/">🥗 Калорії</a>
+          <a href="/uk/health/weight/">📏 Ідеальна вага</a>
+          <a href="/uk/health/body-fat/">💪 Відсоток жиру</a>
+          <a href="/uk/health/pregnancy/">🤰 Вагітність</a>
+          <a href="/uk/health/ovulation/">🌸 Овуляція</a>
+          <a href="/uk/health/" class="dropdown-all">Усі медичні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/construction/"><span class="dot" style="background:#d35400"></span>Будівництво</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/construction/tiles/">🏗️ Плитка</a>
+          <a href="/uk/construction/concrete/">🧱 Бетон</a>
+          <a href="/uk/construction/floor/">📐 Ламінат</a>
+          <a href="/uk/construction/wallpaper/">🖼️ Шпалери</a>
+          <a href="/uk/construction/plaster/">🪣 Штукатурка</a>
+          <a href="/uk/construction/drywall/">🧰 Гіпсокартон</a>
+          <a href="/uk/construction/" class="dropdown-all">Усі будівельні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/math/"><span class="dot" style="background:#6c3483"></span>Математика</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/math/percentage/">📊 Відсотки</a>
+          <a href="/uk/math/fractions/">➗ Дроби</a>
+          <a href="/uk/math/proportion/">⚖️ Пропорції</a>
+          <a href="/uk/math/quadratic/">🧮 Квадратні рівняння</a>
+          <a href="/uk/math/power/">⚡ Степені та корені</a>
+          <a href="/uk/math/" class="dropdown-all">Усі математичні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/converter/"><span class="dot" style="background:#0e7f6a"></span>Конвертери</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/converter/currency/">💱 Валюта (курс НБУ)</a>
+          <a href="/uk/converter/length/">📏 Довжина</a>
+          <a href="/uk/converter/weight/">⚖️ Вага</a>
+          <a href="/uk/converter/temperature/">🌡️ Температура</a>
+          <a href="/uk/converter/area/">📐 Площа</a>
+          <a href="/uk/converter/number-system/">💻 Системи числення</a>
+          <a href="/uk/converter/" class="dropdown-all">Усі конвертери →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/other/"><span class="dot" style="background:#7d6608"></span>Інші</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/other/fuel/">⛽ Витрата палива</a>
+          <a href="/uk/other/electricity/">⚡ Електроенергія</a>
+          <a href="/uk/other/date/">📅 Дати</a>
+          <a href="/uk/other/workdays/">🗓️ Робочі дні</a>
+          <a href="/uk/other/time/">⏱️ Калькулятор часу</a>
+          <a href="/uk/other/discount/">🏷️ Знижка</a>
+          <a href="/uk/other/" class="dropdown-all">Усі інші →</a>
+        </div></div>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switcher">
+        <button type="button" class="lang-current" aria-haspopup="true" aria-expanded="false" aria-label="Мова"><span class="lang-flag">🇺🇦</span>УКР<span class="arrow">▼</span></button>
+        <div class="lang-dropdown"><div class="lang-dropdown-inner">
+          <a class="lang-btn active" href="/uk/health/pace/" hreflang="uk" lang="uk"><span class="lang-flag">🇺🇦</span> Українська <span class="lang-check">✓</span></a>
+          <a class="lang-btn" href="/ru/health/pace/" hreflang="ru" lang="ru"><span class="lang-flag">🇷🇺</span> Русский</a>
+        </div></div>
+      </div>
+      <button type="button" class="burger" id="burger" aria-label="Меню" aria-controls="mainNav" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="breadcrumb-bar">
+  <nav class="breadcrumb">
+    <a href="/uk/">Головна</a><span class="sep">›</span>
+    <a href="/uk/health/">Здоров'я</a><span class="sep">›</span>
+    <span>Темп бігу</span>
+  </nav>
+</div>
+<div style="background:linear-gradient(135deg,var(--health-light),#fff);border-bottom:2px solid var(--health-primary);padding:36px 24px 28px;">
+  <div style="max-width:1152px;margin:0 auto;">
+    <div style="font-size:44px;margin-bottom:10px;">🏅</div>
+    <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--health-primary);margin-bottom:8px;">Калькулятор темпу бігу</h1>
+    <p style="font-size:16px;color:var(--text-mid);max-width:620px;">Темп на кілометр, швидкість і прогноз часу на популярних дистанціях</p>
+  </div>
+</div>
+<main class="main">
+  <div class="calc-layout">
+    <div class="calc-card"><h2>Параметри</h2>
+      <div class="form-group"><label for="rDist">Дистанція</label><select id="rDist"><option value="5" selected>5 км</option><option value="10">10 км</option><option value="21.0975">Півмарафон (21,1 км)</option><option value="42.195">Марафон (42,2 км)</option><option value="c">Інша</option></select></div>
+      <div class="form-group" id="grpKm"><label for="rKm">Дистанція (км)</label><input type="number" id="rKm" value="8" min="0.1" step="0.1"></div>
+      <div class="form-group"><label for="rH">Години</label><input type="number" id="rH" value="0" min="0" step="1"></div>
+      <div class="form-group"><label for="rM">Хвилини</label><input type="number" id="rM" value="30" min="0" max="59" step="1"></div>
+      <div class="form-group"><label for="rS">Секунди</label><input type="number" id="rS" value="0" min="0" max="59" step="1"></div>
+      <div id="cErr" style="display:none;color:#c0392b;font-size:14px;margin:4px 0 12px;"></div>
+      <button class="calc-btn" style="background:linear-gradient(135deg,var(--health-primary),var(--health-accent))" onclick="calc()">Розрахувати темп</button>
+    </div>
+    <div class="result-card"><h2>Результат</h2>
+      <div class="result-main" id="cResult" style="display:none;background:var(--health-light);color:var(--health-primary)">
+        <div class="result-label">Темп</div>
+        <div class="result-value" id="rPace">—</div>
+      </div>
+      <div class="result-row"><span>Швидкість</span><span id="rSpeed">—</span></div>
+      <div class="result-row"><span>Прогноз на 5 км</span><span id="r5">—</span></div>
+      <div class="result-row"><span>Прогноз на 10 км</span><span id="r10">—</span></div>
+      <div class="result-row"><span>Прогноз на півмарафон</span><span id="r21">—</span></div>
+      <div class="result-row"><span>Прогноз на марафон</span><span id="r42">—</span></div>
+
+    </div>
+  </div>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Часті запитання</h2>
+    <div class="faq-item">
+      <div class="faq-question">Як розрахувати темп бігу?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Темп = час / дистанція. Якщо ви пробігли 5 км за 30 хвилин, темп — 6:00 хв/км, а швидкість — 10 км/год. Темп зручніший за швидкість, бо годинники та трекери показують, скільки часу йде на кожен кілометр.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Як працює прогноз на інші дистанції?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">За формулою Рігеля: T₂ = T₁ × (D₂ / D₁)^1,06. Показник 1,06 враховує, що на довшій дистанції темп неминуче падає. Наприклад, 5 км за 25:00 дають прогноз на 10 км — 52:07, на півмарафон — 1:55:00.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Наскільки точний прогноз на марафон?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Прогноз реалістичний, якщо ви тренувалися саме для цієї дистанції. Без довгих пробіжок марафон зазвичай виходить на 5–10% повільніше за прогноз. Найточніше прогнозувати з результату на півмарафоні.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Який темп вважається хорошим?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Для аматорів 5 км за 30 хвилин (6:00 хв/км) — непоганий результат, за 25 хвилин (5:00 хв/км) — хороший. Легкі відновлювальні пробіжки варто бігати на 60–90 секунд на кілометр повільніше за змагальний темп.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Як перевести км/год у темп?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Поділіть 60 на швидкість: 12 км/год — це 5:00 хв/км, 10 км/год — 6:00, 8 км/год — 7:30. На біговій доріжці швидкість у км/год, а на вулиці зручніше орієнтуватися на темп.</div>
+    </div>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Таблиця темпу</h2>
+    <div style="overflow-x:auto;margin-bottom:16px">
+      <table style="width:100%;border-collapse:collapse;font-size:14px">
+        <thead><tr style="background:var(--health-primary);color:#fff"><th style="padding:12px 16px;text-align:left">Темп, хв/км</th><th style="padding:12px 16px;text-align:left">Швидкість</th><th style="padding:12px 16px;text-align:left">5 км</th><th style="padding:12px 16px;text-align:left">10 км</th><th style="padding:12px 16px;text-align:left">Півмарафон</th><th style="padding:12px 16px;text-align:left">Марафон</th></tr></thead>
+        <tbody>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">4:00</td><td style="padding:11px 16px">15 км/год</td><td style="padding:11px 16px">20:00</td><td style="padding:11px 16px">40:00</td><td style="padding:11px 16px">1:24:23</td><td style="padding:11px 16px">2:48:47</td></tr>
+          <tr style="background:var(--bg-page)"><td style="padding:11px 16px;font-weight:700">5:00</td><td style="padding:11px 16px">12 км/год</td><td style="padding:11px 16px">25:00</td><td style="padding:11px 16px">50:00</td><td style="padding:11px 16px">1:45:29</td><td style="padding:11px 16px">3:30:59</td></tr>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">6:00</td><td style="padding:11px 16px">10 км/год</td><td style="padding:11px 16px">30:00</td><td style="padding:11px 16px">1:00:00</td><td style="padding:11px 16px">2:06:35</td><td style="padding:11px 16px">4:13:10</td></tr>
+          <tr style="background:var(--bg-page)"><td style="padding:11px 16px;font-weight:700">7:00</td><td style="padding:11px 16px">8,6 км/год</td><td style="padding:11px 16px">35:00</td><td style="padding:11px 16px">1:10:00</td><td style="padding:11px 16px">2:27:41</td><td style="padding:11px 16px">4:55:22</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:14px;color:var(--text-light)">Час за рівномірного темпу без прогнозного уповільнення.</p>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Як покращити темп</h2>
+    <p>Додайте одне інтервальне тренування на тиждень (наприклад, 6 × 800 м у темпі на 5 км), одну темпову пробіжку 20–30 хвилин і одну довгу легку. Решта пробіжок — у спокійному темпі, коли можна розмовляти. Збільшуйте тижневий обсяг не більше ніж на 10%.</p>
+  </section>
+  <h2 class="section-title">Схожі калькулятори</h2>
+  <div class="related-grid" style="margin-bottom:48px;">
+    <a href="/uk/health/calories-burned/" class="related-card">
+      <div class="related-icon">👟</div>
+      <div class="related-name">Витрата калорій</div>
+    </a>
+    <a href="/uk/health/pulse/" class="related-card">
+      <div class="related-icon">❤️</div>
+      <div class="related-name">Пульс</div>
+    </a>
+    <a href="/uk/converter/speed/" class="related-card">
+      <div class="related-icon">🚀</div>
+      <div class="related-name">Швидкість</div>
+    </a>
+    <a href="/uk/other/time/" class="related-card">
+      <div class="related-icon">⏱️</div>
+      <div class="related-name">Калькулятор часу</div>
+    </a>
+  </div>
+  <section class="seo-block page-meta">
+    <p class="page-updated">Оновлено: <time datetime="2026-12-17">17 грудня 2026</time> · Команда CalcSpace</p>
+    <h3>Джерела та методика</h3>
+    <ul>
+      <li>Формула Рігеля (Riegel, 1981) для прогнозу часу на іншій дистанції: T₂ = T₁ × (D₂ / D₁)^1,06</li>
+    </ul>
+    <p class="page-disclaimer">Результати мають довідковий характер і не замінюють консультацію лікаря.</p>
+  </section>
+</main>
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="logo">Calc<span>Space</span></div>
+        <p>Безкоштовні онлайн калькулятори для щоденних задач: фінанси, здоров'я, ремонт, навчання.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Популярні</h4>
+        <a href="/uk/converter/currency/">Валюта (курс НБУ)</a>
+        <a href="/uk/finance/mortgage/">Іпотека</a>
+        <a href="/uk/finance/salary/">Зарплата</a>
+        <a href="/uk/finance/fop/">Податки ФОП</a>
+        <a href="/uk/health/bmi/">ІМТ</a>
+        <a href="/uk/math/percentage/">Відсотки</a>
+        <a href="/uk/construction/tiles/">Плитка</a>
+      </div>
+      <div class="footer-col">
+        <h4>Категорії</h4>
+        <a href="/uk/finance/">Фінанси</a>
+        <a href="/uk/health/">Здоров'я</a>
+        <a href="/uk/construction/">Будівництво</a>
+        <a href="/uk/math/">Математика</a>
+        <a href="/uk/converter/">Конвертери</a>
+        <a href="/uk/other/">Інші</a>
+      </div>
+      <div class="footer-col">
+        <h4>Інформація</h4>
+        <a href="/uk/about/">Про нас</a>
+        <a href="/uk/contact/">Контакти</a>
+        <a href="/uk/privacy/">Конфіденційність</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CalcSpace. Усі права захищені.</span>
+      <div class="footer-langs"><a href="/uk/" hreflang="uk">🇺🇦 Українська</a><a href="/ru/" hreflang="ru">🇷🇺 Русский</a></div>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/main.js"></script>
+<script>
+var T={"err":"Вкажіть дистанцію і час.","pk":" хв/км","kmh":" км/год"};
+var LOC='uk-UA';
+function fmt(n,d){d=d||0;return Number(n).toLocaleString(LOC,{minimumFractionDigits:d,maximumFractionDigits:d});}
+function val(id){var e=document.getElementById(id);return e?parseFloat(String(e.value).replace(',','.')):NaN;}
+function setT(id,t){var e=document.getElementById(id);if(e)e.textContent=t;}
+function show(id,on){var e=document.getElementById(id);if(e)e.style.display=on?'':'none';}
+function err(msg){var e=document.getElementById('cErr');e.textContent=msg||'';e.style.display=msg?'block':'none';if(msg)document.getElementById('cResult').style.display='none';return !msg;}
+function done(){document.getElementById('cResult').style.display='block';}
+function gv(id){return document.getElementById(id).value;}
+
+function ts(s){s=Math.round(s);var h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return (h?h+':'+('0'+m).slice(-2):m)+':'+('0'+x).slice(-2);}
+function calc(){
+  var dv=gv('rDist'),d=dv==='c'?val('rKm'):parseFloat(dv);show('grpKm',dv==='c');
+  var t=(val('rH')||0)*3600+(val('rM')||0)*60+(val('rS')||0);
+  if(!(d>0)||!(t>0))return err(T.err);
+  err('');done();
+  setT('rPace',ts(t/d)+T.pk);setT('rSpeed',fmt(d/(t/3600),2)+T.kmh);
+  [[5,'r5'],[10,'r10'],[21.0975,'r21'],[42.195,'r42']].forEach(function(x){setT(x[1],ts(t*Math.pow(x[0]/d,1.06)));});
+}
+</script>
+</body>
+</html>
