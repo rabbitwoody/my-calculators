@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MZZGBCQ4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <title>Калькулятор алиментов — CalcSpace</title>
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://calc-space.online/ru/finance/alimony/">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <style>
+    body{background:transparent;margin:0}
+    .embed{padding:4px}
+    .embed-title{font-size:18px;font-weight:800;color:var(--finance-primary);margin:0 0 10px}
+    .embed .calc-layout{gap:16px;margin-bottom:8px;grid-template-columns:minmax(0,1fr)}
+    .embed input,.embed select{min-width:0;max-width:100%}
+    .embed .calc-card,.embed .result-card{padding:20px}
+    @media (min-width:640px){.embed .calc-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+    .embed .section-title{font-size:18px!important}
+    .embed-brand{font-size:13px;color:var(--text-light);text-align:right;padding:2px 4px}
+    .embed-brand a{color:var(--finance-primary);font-weight:700}
+  </style>
+</head>
+<body>
+<div class="embed">
+<div class="embed-title">🧸 Калькулятор алиментов</div>
+<div class="calc-layout">
+    <div class="calc-card"><h2>Параметры</h2>
+      <div class="form-group"><label for="aInc">Доход плательщика после налогов (₴ в месяц)</label><input type="number" id="aInc" value="25000" min="0" step="any"></div>
+      <div class="form-group"><label for="aKids6">Детей до 6 лет</label><input type="number" id="aKids6" value="0" min="0" max="10" step="1"></div>
+      <div class="form-group"><label for="aKids18">Детей от 6 до 18 лет</label><input type="number" id="aKids18" value="1" min="0" max="10" step="1"></div>
+      <div class="form-group"><label for="aPm6">Прожиточный минимум для ребёнка до 6 лет (₴)</label><input type="number" id="aPm6" value="2817" min="0" step="1"></div>
+      <div class="form-group"><label for="aPm18">Прожиточный минимум для ребёнка 6–18 лет (₴)</label><input type="number" id="aPm18" value="3512" min="0" step="1"></div>
+      <div id="cErr" style="display:none;color:#c0392b;font-size:14px;margin:4px 0 12px;"></div>
+      <button class="calc-btn" style="background:linear-gradient(135deg,var(--finance-primary),var(--finance-accent))" onclick="calc()">Рассчитать алименты</button>
+    </div>
+    <div class="result-card"><h2>Результат</h2>
+      <div class="result-main" id="cResult" style="display:none;background:var(--finance-light);color:var(--finance-primary)">
+        <div class="result-label">Алименты в месяц</div>
+        <div class="result-value" id="aTotal">—</div>
+      </div>
+      <div class="result-row"><span>Доля дохода по закону</span><span id="aShare">—</span></div>
+      <div class="result-row" id="row6"><span>На ребёнка до 6 лет</span><span id="aPer6">—</span></div>
+      <div class="result-row" id="row18"><span>На ребёнка 6–18 лет</span><span id="aPer18">—</span></div>
+      <div class="result-row"><span>Останется плательщику</span><span id="aLeft">—</span></div>
+      <div class="result-row"><span>Рекомендуемый минимум (100% ПМ)</span><span id="aRec">—</span></div>
+
+    </div>
+  </div>
+<div class="embed-brand">Калькулятор от <a href="https://calc-space.online/ru/finance/alimony/?utm_source=widget&amp;utm_medium=embed" target="_blank" rel="noopener">CalcSpace</a></div>
+</div>
+<script>Element.prototype.scrollIntoView=function(){};</script>
+<script src="/assets/js/main.js"></script>
+<script>
+var T={"err":"Укажите доход и количество детей.","cur":" ₴","min":" (повышено до минимума 50% ПМ)","max":" (ограничено 10 ПМ)","sh":{"1":"1/4 (25%)","2":"1/3 (33,3%)","3":"1/2 (50%)"}};
+var LOC='ru-RU';
+function fmt(n,d){d=d||0;return Number(n).toLocaleString(LOC,{minimumFractionDigits:d,maximumFractionDigits:d});}
+function val(id){var e=document.getElementById(id);return e?parseFloat(String(e.value).replace(',','.')):NaN;}
+function setT(id,t){var e=document.getElementById(id);if(e)e.textContent=t;}
+function show(id,on){var e=document.getElementById(id);if(e)e.style.display=on?'':'none';}
+function err(msg){var e=document.getElementById('cErr');e.textContent=msg||'';e.style.display=msg?'block':'none';if(msg)document.getElementById('cResult').style.display='none';return !msg;}
+function done(){document.getElementById('cResult').style.display='block';}
+
+function calc(){
+  var inc=val('aInc'),k6=Math.round(val('aKids6')||0),k18=Math.round(val('aKids18')||0),p6=val('aPm6')||2817,p18=val('aPm18')||3512,n=k6+k18;
+  show('row6',k6>0);show('row18',k18>0);
+  if(!(inc>=0)||n<1)return err(T.err);
+  err('');done();
+  var sh=n===1?1/4:(n===2?1/3:1/2),per=inc*sh/n;
+  function one(pm){var x=per,note='';if(x<pm*0.5){x=pm*0.5;note=T.min;}else if(x>pm*10){x=pm*10;note=T.max;}return [x,note];}
+  var a=one(p6),b=one(p18),tot=a[0]*k6+b[0]*k18;
+  setT('aTotal',fmt(tot,2)+T.cur);setT('aShare',T.sh[n>=3?'3':String(n)]);
+  setT('aPer6',fmt(a[0],2)+T.cur+a[1]);setT('aPer18',fmt(b[0],2)+T.cur+b[1]);
+  setT('aLeft',fmt(inc-tot,2)+T.cur);setT('aRec',fmt(p6*k6+p18*k18,2)+T.cur);
+}
+</script>
+<script>
+(function(){
+  var el=document.querySelector('.embed');
+  function send(){parent.postMessage({calcspace:1,h:Math.ceil(el.getBoundingClientRect().height)},'*');}
+  if(window.ResizeObserver)new ResizeObserver(send).observe(el);
+  window.addEventListener('load',send);send();
+})();
+</script>
+</body>
+</html>

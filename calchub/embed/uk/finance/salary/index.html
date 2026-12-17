@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MZZGBCQ4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <title>Калькулятор зарплати — CalcSpace</title>
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://calc-space.online/uk/finance/salary/">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <style>
+    body{background:transparent;margin:0}
+    .embed{padding:4px}
+    .embed-title{font-size:18px;font-weight:800;color:var(--finance-primary);margin:0 0 10px}
+    .embed .calc-layout{gap:16px;margin-bottom:8px;grid-template-columns:minmax(0,1fr)}
+    .embed input,.embed select{min-width:0;max-width:100%}
+    .embed .calc-card,.embed .result-card{padding:20px}
+    @media (min-width:640px){.embed .calc-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+    .embed .section-title{font-size:18px!important}
+    .embed-brand{font-size:13px;color:var(--text-light);text-align:right;padding:2px 4px}
+    .embed-brand a{color:var(--finance-primary);font-weight:700}
+  </style>
+</head>
+<body>
+<div class="embed">
+<div class="embed-title">💵 Калькулятор зарплати</div>
+<div class="calc-layout">
+    <div class="calc-card">
+      <h2>Параметри</h2>
+
+      <div class="form-group">
+        <label for="salType">Тип розрахунку</label>
+        <select id="salType" onchange="updateSalForm()">
+          <option value="gross2net">Розрахувати "на руки" з брутто</option>
+          <option value="net2gross">Розрахувати брутто з нетто</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="salAmount" id="salLabel">Зарплата брутто (до вирахування податків) (₴)</label>
+        <input type="number" id="salAmount" value="30000" min="1">
+      </div>
+      <div class="form-group">
+        <label for="salCat">Категорія</label>
+        <select id="salCat">
+          <option value="standard">Звичайний працівник</option>
+          <option value="disabled">Особа з інвалідністю</option>
+          <option value="fop">ФОП 3 група (єдиний податок)</option>
+        </select>
+      </div>
+      <div id="salError" style="display:none;color:#c0392b;font-size:14px;margin-top:4px;"></div>
+      <button class="calc-btn calc-btn-finance" onclick="calcSalary()">Розрахувати зарплату</button>
+    </div>
+    <div class="result-card">
+      <h2>Результат</h2>
+
+      <div class="result-main result-finance" id="salResult" style="display:none">
+        <div class="result-label" id="salResLbl">Зарплата "на руки"</div>
+        <div class="result-value" id="salResVal">—</div>
+      </div>
+      <div class="result-row"><span>Зарплата брутто</span><span id="salGross">—</span></div>
+      <div class="result-row"><span id="salPdfoLabel">ПДФО 18%</span><span id="salPdfo" style="color:var(--health-primary)">—</span></div>
+      <div class="result-row"><span id="salVZLabel">Військовий збір 5%</span><span id="salVZ" style="color:var(--health-primary)">—</span></div>
+      <div class="result-row"><span>Всього утримань</span><span id="salTotal" style="color:var(--health-primary);font-weight:700">—</span></div>
+      <div class="result-row"><span>Зарплата нетто ("на руки")</span><span id="salNet" style="color:var(--finance-primary);font-weight:700">—</span></div>
+    </div>
+  </div>
+<div class="embed-brand">Калькулятор від <a href="https://calc-space.online/uk/finance/salary/?utm_source=widget&amp;utm_medium=embed" target="_blank" rel="noopener">CalcSpace</a></div>
+</div>
+<script>Element.prototype.scrollIntoView=function(){};</script>
+<script src="/assets/js/main.js"></script>
+<script>
+function updateSalForm() {
+  var type = document.getElementById('salType').value;
+  document.getElementById('salLabel').textContent = type === 'gross2net' ? 'Зарплата брутто (до вирахування податків) (₴)' : 'Зарплата нетто (на руки) (₴)';
+}
+
+function calcSalary() {
+  var errEl = document.getElementById('salError');
+  errEl.style.display = 'none';
+  errEl.textContent = '';
+
+  var amount = parseFloat(document.getElementById('salAmount').value);
+  var type = document.getElementById('salType').value;
+  var cat = document.getElementById('salCat').value;
+
+  if (!(amount > 0)) {
+    errEl.textContent = 'Введіть суму більше нуля.';
+    errEl.style.display = 'block';
+    return;
+  }
+
+  var gross, pdfoRate = 0.18, vzRate = 0.05, pdfoLabel = 'ПДФО 18%', vzLabel = 'Військовий збір 5%';
+
+  if (cat === 'disabled') {
+    pdfoRate = 0;
+    pdfoLabel = 'ПДФО (звільнено)';
+  }
+  if (cat === 'fop') {
+    pdfoRate = 0.05;
+    vzRate = 0.01;
+    pdfoLabel = 'Єдиний податок 5%';
+    vzLabel = 'Військовий збір 1%';
+  }
+
+  if (type === 'gross2net') {
+    gross = amount;
+  } else {
+    gross = amount / (1 - pdfoRate - vzRate);
+  }
+
+  var pdfo = gross * pdfoRate;
+  var vz = gross * vzRate;
+  var net = gross - pdfo - vz;
+
+  document.getElementById('salResult').style.display = 'block';
+  document.getElementById('salResLbl').textContent = type === 'gross2net' ? 'Зарплата на руки' : 'Зарплата брутто';
+  document.getElementById('salResVal').textContent = formatNumber(type === 'gross2net' ? net : gross) + ' ₴';
+  document.getElementById('salGross').textContent = formatNumber(gross) + ' ₴';
+  document.getElementById('salPdfoLabel').textContent = pdfoLabel;
+  document.getElementById('salVZLabel').textContent = vzLabel;
+  document.getElementById('salPdfo').textContent = '-' + formatNumber(pdfo) + ' ₴';
+  document.getElementById('salVZ').textContent = '-' + formatNumber(vz) + ' ₴';
+  document.getElementById('salTotal').textContent = '-' + formatNumber(pdfo + vz) + ' ₴';
+  document.getElementById('salNet').textContent = formatNumber(net) + ' ₴';
+}
+</script>
+<script>
+(function(){
+  var el=document.querySelector('.embed');
+  function send(){parent.postMessage({calcspace:1,h:Math.ceil(el.getBoundingClientRect().height)},'*');}
+  if(window.ResizeObserver)new ResizeObserver(send).observe(el);
+  window.addEventListener('load',send);send();
+})();
+</script>
+</body>
+</html>

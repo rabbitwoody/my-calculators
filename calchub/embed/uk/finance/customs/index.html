@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MZZGBCQ4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <title>Калькулятор розмитнення авто — CalcSpace</title>
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://calc-space.online/uk/finance/customs/">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <style>
+    body{background:transparent;margin:0}
+    .embed{padding:4px}
+    .embed-title{font-size:18px;font-weight:800;color:var(--finance-primary);margin:0 0 10px}
+    .embed .calc-layout{gap:16px;margin-bottom:8px;grid-template-columns:minmax(0,1fr)}
+    .embed input,.embed select{min-width:0;max-width:100%}
+    .embed .calc-card,.embed .result-card{padding:20px}
+    @media (min-width:640px){.embed .calc-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+    .embed .section-title{font-size:18px!important}
+    .embed-brand{font-size:13px;color:var(--text-light);text-align:right;padding:2px 4px}
+    .embed-brand a{color:var(--finance-primary);font-weight:700}
+  </style>
+</head>
+<body>
+<div class="embed">
+<div class="embed-title">🚗 Калькулятор розмитнення авто</div>
+<div class="calc-layout">
+    <div class="calc-card"><h2>Параметри</h2>
+      <div class="form-group"><label for="cPrice">Вартість авто (€)</label><input type="number" id="cPrice" value="10000" min="0" step="100"></div>
+      <div class="form-group"><label for="cFuel">Тип двигуна</label><select id="cFuel"><option value="petrol" selected>Бензин / гібрид</option><option value="diesel">Дизель</option><option value="electric">Електромобіль</option></select></div>
+      <div class="form-group" id="grpVolume"><label for="cVolume">Об'єм двигуна (см³)</label><input type="number" id="cVolume" value="1600" min="0" max="10000" step="1"></div>
+      <div class="form-group" id="grpBattery"><label for="cBattery">Ємність батареї (кВт·год)</label><input type="number" id="cBattery" value="60" min="0" max="300" step="1"></div>
+      <div class="form-group" id="grpYear"><label for="cYear">Рік випуску</label><input type="number" id="cYear" value="2018" min="1950" max="2027" step="1"></div>
+      <div class="form-group"><label for="cOrigin">Країна походження</label><select id="cOrigin"><option value="eu" selected>ЄС / Велика Британія (сертифікат EUR.1) — мито 0%</option><option value="other">Інші країни (США, Корея, Японія…) — мито 10%</option></select></div>
+      <div class="form-group"><label for="cRate">Курс євро, ₴ (НБУ)</label><input type="number" id="cRate" value="48.67" min="1" step="0.01"></div>
+      <p id="cRateNote" style="font-size:13px;color:var(--text-light);margin:-8px 0 16px;">Курс підтягується автоматично з сайту НБУ на сьогодні; його можна змінити вручну.</p>
+      <div id="cErr" style="display:none;color:#c0392b;font-size:14px;margin:4px 0 12px;"></div>
+      <button class="calc-btn" style="background:linear-gradient(135deg,var(--finance-primary),var(--finance-accent))" onclick="calc()">Розрахувати розмитнення</button>
+    </div>
+    <div class="result-card"><h2>Результат</h2>
+      <div class="result-main" id="cResult" style="display:none;background:var(--finance-light);color:var(--finance-primary)">
+        <div class="result-label">Разом митні платежі</div>
+        <div class="result-value" id="cTotalUah">—</div>
+      </div>
+      <div class="result-row"><span>Разом у євро</span><span id="cTotalEur">—</span></div>
+      <div class="result-row"><span>Мито</span><span id="cDuty">—</span></div>
+      <div class="result-row"><span>Акцизний податок</span><span id="cExcise">—</span></div>
+      <div class="result-row"><span>ПДВ 20%</span><span id="cVat">—</span></div>
+      <div class="result-row" id="rowCoef"><span>Коефіцієнт віку</span><span id="cCoef">—</span></div>
+      <div class="result-row"><span>Авто + розмитнення</span><span id="cFull">—</span></div>
+
+    </div>
+  </div>
+<div class="embed-brand">Калькулятор від <a href="https://calc-space.online/uk/finance/customs/?utm_source=widget&amp;utm_medium=embed" target="_blank" rel="noopener">CalcSpace</a></div>
+</div>
+<script>Element.prototype.scrollIntoView=function(){};</script>
+<script src="/assets/js/main.js"></script>
+<script>
+var T={"errPrice":"Вкажіть вартість авто.","errVol":"Вкажіть об'єм двигуна.","errBat":"Вкажіть ємність батареї.","errYear":"Перевірте рік випуску.","rateOk":"Курс НБУ на "};
+var LOC='uk-UA';
+function fmt(n,d){d=d||0;return Number(n).toLocaleString(LOC,{minimumFractionDigits:d,maximumFractionDigits:d});}
+function val(id){var e=document.getElementById(id);return e?parseFloat(String(e.value).replace(',','.')):NaN;}
+function setT(id,t){var e=document.getElementById(id);if(e)e.textContent=t;}
+function show(id,on){var e=document.getElementById(id);if(e)e.style.display=on?'':'none';}
+function err(msg){var e=document.getElementById('cErr');e.textContent=msg||'';e.style.display=msg?'block':'none';if(msg)document.getElementById('cResult').style.display='none';return !msg;}
+function done(){document.getElementById('cResult').style.display='block';}
+
+function toggleFuel(){var el=document.getElementById('cFuel').value==='electric';show('grpVolume',!el);show('grpBattery',el);show('grpYear',!el);show('rowCoef',!el);}
+document.getElementById('cFuel').addEventListener('change',toggleFuel);toggleFuel();
+fetch('https://bank.gov.ua/NBUStatService/v1/statdirectory/exchange?valcode=EUR&json').then(function(r){return r.json();}).then(function(d){
+  if(d&&d[0]&&d[0].rate){document.getElementById('cRate').value=d[0].rate.toFixed(2);setT('cRateNote',T.rateOk+d[0].exchangedate+': '+fmt(d[0].rate,4)+' ₴');if(document.getElementById('cResult').style.display==='block')calc();}
+}).catch(function(){});
+function calc(){
+  var price=val('cPrice'),fuel=document.getElementById('cFuel').value,rate=val('cRate'),origin=document.getElementById('cOrigin').value;
+  if(!(price>0)) return err(T.errPrice);
+  var duty=0,excise=0,k=1;
+  if(fuel==='electric'){
+    var bat=val('cBattery'); if(!(bat>0)) return err(T.errBat);
+    excise=bat*1;
+  } else {
+    var vol=val('cVolume'),year=val('cYear'),now=new Date().getFullYear();
+    if(!(vol>0)) return err(T.errVol);
+    if(!(year>=1950&&year<=now+1)) return err(T.errYear);
+    k=Math.min(15,Math.max(1,now-year-1));
+    var base=fuel==='diesel'?(vol<=3500?75:150):(vol<=3000?50:100);
+    excise=base*vol/1000*k;
+    if(origin==='other') duty=price*0.10;
+  }
+  err('');
+  var vat=(price+duty+excise)*0.20, total=duty+excise+vat;
+  done();
+  setT('cTotalUah',fmt(total*rate)+' ₴');
+  setT('cTotalEur',fmt(total,2)+' €');
+  setT('cDuty',fmt(duty,2)+' €');
+  setT('cExcise',fmt(excise,2)+' €');
+  setT('cVat',fmt(vat,2)+' €');
+  setT('cCoef',String(k));
+  setT('cFull',fmt((price+total)*rate)+' ₴ ('+fmt(price+total)+' €)');
+}
+</script>
+<script>
+(function(){
+  var el=document.querySelector('.embed');
+  function send(){parent.postMessage({calcspace:1,h:Math.ceil(el.getBoundingClientRect().height)},'*');}
+  if(window.ResizeObserver)new ResizeObserver(send).observe(el);
+  window.addEventListener('load',send);send();
+})();
+</script>
+</body>
+</html>

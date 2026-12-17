@@ -739,3 +739,15 @@ a.cat-header:hover .cat-title { text-decoration: underline; }
 /* lang-btn працює і як <button> і як <a> */
 a.lang-btn { text-decoration: none; display: inline-block; line-height: 1.6; }
 a.lang-btn:hover { color: var(--text-dark); }
+/* ===== ВІДЖЕТИ ДЛЯ ВСТАВКИ ===== */
+.embed-offer { max-width: 1200px; margin: -24px 0 40px; border: 1px dashed var(--border); border-radius: var(--radius); padding: 12px 18px; background: var(--bg-white); }
+.embed-offer summary { cursor: pointer; font-weight: 600; color: var(--text-mid); }
+.embed-offer p { font-size: 14px; color: var(--text-mid); margin: 10px 0; }
+.embed-offer textarea, .widget-item textarea { width: 100%; font: 12px/1.4 Consolas, monospace; padding: 10px; border: 1px solid var(--border); border-radius: 8px; resize: vertical; background: var(--bg-page); }
+.embed-copy { margin: 8px 12px 4px 0; padding: 8px 16px; border: 0; border-radius: 8px; background: var(--finance-primary); color: #fff; font-weight: 600; cursor: pointer; }
+.embed-all { font-size: 14px; color: var(--finance-primary); font-weight: 600; }
+.widget-item { border: 1px solid var(--border); border-radius: var(--radius); padding: 18px 20px; margin: 16px 0; background: var(--bg-white); }
+.widget-item h3 { margin: 0 0 4px; font-size: 18px; }
+.widget-item h3 a { color: var(--finance-primary); }
+.widget-item p { font-size: 14px; margin: 0 0 10px; }
+.widget-item p a { color: var(--finance-primary); }

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MZZGBCQ4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <title>Калькулятор НДС онлайн — CalcSpace</title>
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://calc-space.online/ru/finance/vat/">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <style>
+    body{background:transparent;margin:0}
+    .embed{padding:4px}
+    .embed-title{font-size:18px;font-weight:800;color:var(--finance-primary);margin:0 0 10px}
+    .embed .calc-layout{gap:16px;margin-bottom:8px;grid-template-columns:minmax(0,1fr)}
+    .embed input,.embed select{min-width:0;max-width:100%}
+    .embed .calc-card,.embed .result-card{padding:20px}
+    @media (min-width:640px){.embed .calc-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+    .embed .section-title{font-size:18px!important}
+    .embed-brand{font-size:13px;color:var(--text-light);text-align:right;padding:2px 4px}
+    .embed-brand a{color:var(--finance-primary);font-weight:700}
+  </style>
+</head>
+<body>
+<div class="embed">
+<div class="embed-title">🧾 Калькулятор НДС онлайн</div>
+<div class="calc-layout">
+    <div class="calc-card">
+      <h2>Параметры расчёта</h2>
+      <div class="form-group">
+        <label>Сумма (₴)</label>
+        <input type="number" id="vatAmount" value="10000" min="0" placeholder="Введите сумму...">
+      </div>
+      <div class="form-group">
+        <label>Ставка НДС</label>
+        <select id="vatRate">
+          <option value="20">20% — стандартная</option>
+          <option value="14">14% — отдельные прод. товары</option>
+          <option value="7">7% — лекарства, книги, гостиницы</option>
+          <option value="0">0% — льготный / экспорт</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Операция</label>
+        <select id="vatOp">
+          <option value="add">Начислить НДС (добавить к сумме без НДС)</option>
+          <option value="extract">Выделить НДС (найти НДС в сумме с НДС)</option>
+        </select>
+      </div>
+      <button class="calc-btn calc-btn-finance" onclick="calcVat()">Рассчитать НДС</button>
+    </div>
+
+    <div class="result-card">
+      <h2>Результат</h2>
+      <div class="result-main result-finance" id="vatResMain" style="display:none">
+        <div class="result-label" id="vatResLabel">—</div>
+        <div class="result-value" id="vatResVal">—</div>
+      </div>
+      <div class="result-row"><span>Сумма без НДС</span><span id="vatNoVat">—</span></div>
+      <div class="result-row"><span>Сумма НДС</span><span id="vatTax" style="color:var(--finance-primary);font-weight:700">—</span></div>
+      <div class="result-row"><span>Сумма с НДС</span><span id="vatWithVat">—</span></div>
+      <div class="result-row"><span>Ставка</span><span id="vatRateRes">—</span></div>
+    </div>
+  </div>
+<div class="embed-brand">Калькулятор от <a href="https://calc-space.online/ru/finance/vat/?utm_source=widget&amp;utm_medium=embed" target="_blank" rel="noopener">CalcSpace</a></div>
+</div>
+<script>Element.prototype.scrollIntoView=function(){};</script>
+<script src="/assets/js/main.js"></script>
+<script>
+function calcVat() {
+  var amount = parseFloat(document.getElementById('vatAmount').value) || 0;
+  var rate = parseFloat(document.getElementById('vatRate').value);
+  var op = document.getElementById('vatOp').value;
+  var noVat, tax, withVat;
+  if (op === 'add') {
+    noVat = amount; tax = amount * rate / 100; withVat = amount + tax;
+  } else {
+    withVat = amount; noVat = amount * 100 / (100 + rate); tax = withVat - noVat;
+  }
+  var lbl = op === 'add'
+    ? 'Сумма с НДС'
+    : 'Сумма без НДС';
+  var mainVal = op === 'add' ? withVat : noVat;
+  document.getElementById('vatResMain').style.display = 'block';
+  document.getElementById('vatResLabel').textContent = lbl;
+  document.getElementById('vatResVal').textContent = formatNumber(mainVal) + ' ₴';
+  document.getElementById('vatNoVat').textContent = formatNumber(noVat) + ' ₴';
+  document.getElementById('vatTax').textContent = formatNumber(tax) + ' ₴';
+  document.getElementById('vatWithVat').textContent = formatNumber(withVat) + ' ₴';
+  document.getElementById('vatRateRes').textContent = rate + '%';
+}
+</script>
+<script>
+(function(){
+  var el=document.querySelector('.embed');
+  function send(){parent.postMessage({calcspace:1,h:Math.ceil(el.getBoundingClientRect().height)},'*');}
+  if(window.ResizeObserver)new ResizeObserver(send).observe(el);
+  window.addEventListener('load',send);send();
+})();
+</script>
+</body>
+</html>

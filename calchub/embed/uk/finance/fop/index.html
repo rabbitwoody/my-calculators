@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MZZGBCQ4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <title>Калькулятор податків ФОП — CalcSpace</title>
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://calc-space.online/uk/finance/fop/">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <style>
+    body{background:transparent;margin:0}
+    .embed{padding:4px}
+    .embed-title{font-size:18px;font-weight:800;color:var(--finance-primary);margin:0 0 10px}
+    .embed .calc-layout{gap:16px;margin-bottom:8px;grid-template-columns:minmax(0,1fr)}
+    .embed input,.embed select{min-width:0;max-width:100%}
+    .embed .calc-card,.embed .result-card{padding:20px}
+    @media (min-width:640px){.embed .calc-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+    .embed .section-title{font-size:18px!important}
+    .embed-brand{font-size:13px;color:var(--text-light);text-align:right;padding:2px 4px}
+    .embed-brand a{color:var(--finance-primary);font-weight:700}
+  </style>
+</head>
+<body>
+<div class="embed">
+<div class="embed-title">🧑‍💼 Калькулятор податків ФОП</div>
+<div class="calc-layout">
+    <div class="calc-card"><h2>Параметри</h2>
+      <div class="form-group"><label for="fGroup">Група єдиного податку</label><select id="fGroup"><option value="1">1 група — фіксований податок</option><option value="2">2 група — фіксований податок</option><option value="3" selected>3 група — 5% від доходу</option><option value="3v">3 група — 3% + ПДВ</option></select></div>
+      <div class="form-group"><label for="fPeriod">Період</label><select id="fPeriod"><option value="1">Місяць</option><option value="3" selected>Квартал</option><option value="12">Рік</option></select></div>
+      <div class="form-group" id="grpIncome"><label for="fIncome">Дохід за період (₴)</label><input type="number" id="fIncome" value="300000" min="0" step="1000"></div>
+      <div class="form-group" id="grpRateFix"><label for="fRateFix">Ставка єдиного податку (% від ПМ / МЗП)</label><input type="number" id="fRateFix" value="10" min="0" max="20" step="0.1"></div>
+      <div class="form-group"><label for="fEsv">ЄСВ за себе</label><select id="fEsv"><option value="1" selected>Сплачую мінімальний ЄСВ (22% МЗП)</option><option value="0">Звільнений (пенсіонер, особа з інвалідністю, мобілізований)</option></select></div>
+      <div class="form-group"><label for="fMzp">Мінімальна зарплата (₴)</label><input type="number" id="fMzp" value="8647" min="1" step="1"></div>
+      <div class="form-group" id="grpPm"><label for="fPm">Прожитковий мінімум для працездатних (₴)</label><input type="number" id="fPm" value="3328" min="1" step="1"></div>
+      <p id="fNote" style="font-size:13px;color:var(--text-light);margin:-8px 0 16px;">Значення МЗП і ПМ — станом на 01.01.2026. Якщо з нового року вони змінились, введіть актуальні.</p>
+      <div id="cErr" style="display:none;color:#c0392b;font-size:14px;margin:4px 0 12px;"></div>
+      <button class="calc-btn" style="background:linear-gradient(135deg,var(--finance-primary),var(--finance-accent))" onclick="calc()">Розрахувати податки</button>
+    </div>
+    <div class="result-card"><h2>Результат</h2>
+      <div class="result-main" id="cResult" style="display:none;background:var(--finance-light);color:var(--finance-primary)">
+        <div class="result-label">Разом податків за період</div>
+        <div class="result-value" id="fTotal">—</div>
+      </div>
+      <div class="result-row"><span>Єдиний податок</span><span id="fEp">—</span></div>
+      <div class="result-row"><span>Військовий збір</span><span id="fVz">—</span></div>
+      <div class="result-row"><span>ЄСВ</span><span id="fEsvOut">—</span></div>
+      <div class="result-row" id="rowShare"><span>Частка від доходу</span><span id="fShare">—</span></div>
+      <div class="result-row" id="rowNet"><span>Залишається після податків</span><span id="fNet">—</span></div>
+      <div class="result-row"><span>Річний ліміт доходу групи</span><span id="fLimit">—</span></div>
+
+    </div>
+  </div>
+<div class="embed-brand">Калькулятор від <a href="https://calc-space.online/uk/finance/fop/?utm_source=widget&amp;utm_medium=embed" target="_blank" rel="noopener">CalcSpace</a></div>
+</div>
+<script>Element.prototype.scrollIntoView=function(){};</script>
+<script src="/assets/js/main.js"></script>
+<script>
+var T={"errInc":"Вкажіть дохід за період.","errMzp":"Вкажіть мінімальну зарплату.","rate1":"Ставка єдиного податку (% від прожиткового мінімуму, до 10%)","rate2":"Ставка єдиного податку (% від мінімальної зарплати, до 20%)","over":" — перевищено!"};
+var LOC='uk-UA';
+function fmt(n,d){d=d||0;return Number(n).toLocaleString(LOC,{minimumFractionDigits:d,maximumFractionDigits:d});}
+function val(id){var e=document.getElementById(id);return e?parseFloat(String(e.value).replace(',','.')):NaN;}
+function setT(id,t){var e=document.getElementById(id);if(e)e.textContent=t;}
+function show(id,on){var e=document.getElementById(id);if(e)e.style.display=on?'':'none';}
+function err(msg){var e=document.getElementById('cErr');e.textContent=msg||'';e.style.display=msg?'block':'none';if(msg)document.getElementById('cResult').style.display='none';return !msg;}
+function done(){document.getElementById('cResult').style.display='block';}
+
+function toggleGroup(){
+  var g=document.getElementById('fGroup').value, fixed=(g==='1'||g==='2');
+  show('grpIncome',!fixed);show('grpRateFix',fixed);show('grpPm',g==='1');show('rowShare',!fixed);show('rowNet',!fixed);
+  var lab=document.querySelector('#grpRateFix label'), r=document.getElementById('fRateFix');
+  if(g==='1'){lab.textContent=T.rate1;r.max=10;if(+r.value>10||+r.value===20)r.value=10;}
+  if(g==='2'){lab.textContent=T.rate2;r.max=20;if(+r.value===10||!r.value)r.value=20;}
+}
+document.getElementById('fGroup').addEventListener('change',toggleGroup);toggleGroup();
+function calc(){
+  var g=document.getElementById('fGroup').value, m=val('fPeriod'), mzp=val('fMzp'), pm=val('fPm');
+  var inc=val('fIncome'), esvOn=document.getElementById('fEsv').value==='1';
+  if(!(mzp>0)) return err(T.errMzp);
+  var ep=0,vz=0,limit=0;
+  if(g==='1'||g==='2'){
+    var rate=val('fRateFix')||0;
+    ep=(g==='1'?pm:mzp)*rate/100*m; vz=mzp*0.10*m; limit=(g==='1'?167:834)*mzp;
+  } else {
+    if(!(inc>=0)||isNaN(inc)) return err(T.errInc);
+    ep=inc*(g==='3'?0.05:0.03); vz=inc*0.01; limit=1167*mzp;
+  }
+  err('');
+  var esv=esvOn?mzp*0.22*m:0, total=ep+vz+esv;
+  done();
+  setT('fTotal',fmt(total,2)+' ₴');
+  setT('fEp',fmt(ep,2)+' ₴');setT('fVz',fmt(vz,2)+' ₴');setT('fEsvOut',fmt(esv,2)+' ₴');
+  if(g==='3'||g==='3v'){setT('fShare',inc>0?fmt(total/inc*100,1)+'%':'—');setT('fNet',fmt(inc-total,2)+' ₴');}
+  var annual=(g==='3'||g==='3v')?inc*12/m:0;
+  setT('fLimit',fmt(limit)+' ₴'+(annual>limit?T.over:''));
+}
+</script>
+<script>
+(function(){
+  var el=document.querySelector('.embed');
+  function send(){parent.postMessage({calcspace:1,h:Math.ceil(el.getBoundingClientRect().height)},'*');}
+  if(window.ResizeObserver)new ResizeObserver(send).observe(el);
+  window.addEventListener('load',send);send();
+})();
+</script>
+</body>
+</html>

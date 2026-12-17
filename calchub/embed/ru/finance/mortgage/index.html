@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MZZGBCQ4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <title>Калькулятор ипотеки онлайн — CalcSpace</title>
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://calc-space.online/ru/finance/mortgage/">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <style>
+    body{background:transparent;margin:0}
+    .embed{padding:4px}
+    .embed-title{font-size:18px;font-weight:800;color:var(--finance-primary);margin:0 0 10px}
+    .embed .calc-layout{gap:16px;margin-bottom:8px;grid-template-columns:minmax(0,1fr)}
+    .embed input,.embed select{min-width:0;max-width:100%}
+    .embed .calc-card,.embed .result-card{padding:20px}
+    @media (min-width:640px){.embed .calc-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+    .embed .section-title{font-size:18px!important}
+    .embed-brand{font-size:13px;color:var(--text-light);text-align:right;padding:2px 4px}
+    .embed-brand a{color:var(--finance-primary);font-weight:700}
+  </style>
+</head>
+<body>
+<div class="embed">
+<div class="embed-title">🏠 Калькулятор ипотеки онлайн</div>
+<div class="calc-layout">
+    <div class="calc-card">
+      <h2>Параметры ипотеки</h2>
+      <div class="form-group">
+        <label for="mPrice">Стоимость жилья (₴)</label>
+        <input type="number" id="mPrice" value="2500000" min="10000">
+      </div>
+      <div class="form-group">
+        <label for="mDown">Первый взнос (%)</label>
+        <input type="number" id="mDown" value="20" min="0" max="99" step="1">
+      </div>
+      <div class="form-group">
+        <label for="mRate">Процентная ставка (% годовых)</label>
+        <input type="number" id="mRate" value="15" min="0.1" max="100" step="0.1">
+      </div>
+      <div class="form-group">
+        <label for="mTerm">Срок кредита (лет)</label>
+        <input type="number" id="mTerm" value="20" min="1" max="30">
+      </div>
+      <div class="form-group">
+        <label for="mType">Тип платежа</label>
+        <select id="mType">
+          <option value="annuity">Аннуитетный (одинаковые каждый месяц)</option>
+          <option value="diff">Дифференцированный (уменьшаются)</option>
+        </select>
+      </div>
+      <div id="mError" style="display:none;color:#c0392b;font-size:14px;margin-top:4px;"></div>
+      <button class="calc-btn calc-btn-finance" onclick="calcMortgage()">Рассчитать ипотеку</button>
+    </div>
+
+    <div class="result-card">
+      <h2>Результат расчёта</h2>
+      <div class="result-main result-finance" id="mResult" style="display:none">
+        <div class="result-label" id="mMonthlyLabel">Ежемесячный платёж</div>
+        <div class="result-value" id="mMonthly">—</div>
+      </div>
+      <div class="result-row" id="rowMDown"><span>Первый взнос</span><span id="mDownRes">—</span></div>
+      <div class="result-row"><span>Сумма кредита</span><span id="mAmountRes">—</span></div>
+      <div class="result-row"><span>Общая сумма выплат</span><span id="mTotal">—</span></div>
+      <div class="result-row"><span>Переплата</span><span id="mOver" style="color:var(--health-primary)">—</span></div>
+      <div class="result-row"><span>Срок</span><span id="mTermRes">—</span></div>
+    </div>
+  </div>
+<div id="mScheduleSection" style="display:none;margin-bottom:48px">
+    <h2 class="section-title" style="margin-bottom:16px">График платежей (первые 24 месяца)</h2>
+    <div style="overflow-x:auto">
+      <table id="mScheduleTable" style="width:100%;border-collapse:collapse;background:var(--bg-white);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)">
+        <thead>
+          <tr style="background:var(--finance-primary);color:white">
+            <th style="padding:12px 16px;text-align:left;font-size:14px">Месяц</th>
+            <th style="padding:12px 16px;text-align:right;font-size:14px">Платёж</th>
+            <th style="padding:12px 16px;text-align:right;font-size:14px">Основной долг</th>
+            <th style="padding:12px 16px;text-align:right;font-size:14px">Проценты</th>
+            <th style="padding:12px 16px;text-align:right;font-size:14px">Остаток</th>
+          </tr>
+        </thead>
+        <tbody id="mScheduleBody"></tbody>
+      </table>
+    </div>
+  </div>
+<div class="embed-brand">Калькулятор от <a href="https://calc-space.online/ru/finance/mortgage/?utm_source=widget&amp;utm_medium=embed" target="_blank" rel="noopener">CalcSpace</a></div>
+</div>
+<script>Element.prototype.scrollIntoView=function(){};</script>
+<script src="/assets/js/main.js"></script>
+<script>
+function plRu(n, f1, f2, f5) {
+  var a = n % 10, b = n % 100;
+  if (b >= 11 && b <= 14) return f5;
+  if (a === 1) return f1;
+  if (a >= 2 && a <= 4) return f2;
+  return f5;
+}
+function calcMortgage() {
+  var errEl = document.getElementById('mError');
+  errEl.style.display = 'none';
+  errEl.textContent = '';
+  var price = parseFloat(document.getElementById('mPrice').value);
+  var downPct = parseFloat(document.getElementById('mDown').value) || 0;
+  var rate = parseFloat(document.getElementById('mRate').value);
+  var term = parseFloat(document.getElementById('mTerm').value);
+  var type = document.getElementById('mType').value;
+  if (downPct < 0 || downPct >= 100) {
+    errEl.textContent = 'Первый взнос должен быть от 0 до 99% стоимости жилья.';
+    errEl.style.display = 'block';
+    return;
+  }
+  var down = price * downPct / 100;
+  var amount = price - down;
+  if (!(amount > 0) || !(rate > 0) || !(term > 0)) {
+    errEl.textContent = 'Заполните все поля корректными значениями: стоимость, ставка и срок должны быть больше нуля.';
+    errEl.style.display = 'block';
+    return;
+  }
+  var months = Math.round(term * 12);
+  var r = rate / 100 / 12;
+  var monthly, total;
+  if (type === 'annuity') {
+    monthly = amount * (r * Math.pow(1 + r, months)) / (Math.pow(1 + r, months) - 1);
+    total = monthly * months;
+  } else {
+    var principal = amount / months;
+    monthly = principal + amount * r;
+    total = amount + (amount * r * (months + 1) / 2);
+  }
+  var over = total - amount;
+  var yrs = Math.floor(months / 12), ml = months % 12;
+  var termText = yrs + ' ' + plRu(yrs, 'год', 'года', 'лет') + (ml ? ' ' + ml + ' ' + plRu(ml, 'месяц', 'месяца', 'месяцев') : '');
+  document.getElementById('mResult').style.display = 'block';
+  document.getElementById('mMonthlyLabel').textContent = type === 'annuity' ? 'Ежемесячный платёж' : 'Первый платёж (наибольший)';
+  document.getElementById('mMonthly').textContent = formatNumber(monthly) + ' ₴';
+  document.getElementById('rowMDown').style.display = down > 0 ? '' : 'none';
+  document.getElementById('mDownRes').textContent = formatNumber(down) + ' ₴ (' + downPct + '%)';
+  document.getElementById('mAmountRes').textContent = formatNumber(amount) + ' ₴';
+  document.getElementById('mTotal').textContent = formatNumber(total) + ' ₴';
+  document.getElementById('mOver').textContent = formatNumber(over) + ' ₴';
+  document.getElementById('mTermRes').textContent = termText;
+  buildSchedule(amount, r, months, type);
+  document.getElementById('mScheduleSection').style.display = 'block';
+}
+function buildSchedule(amount, r, months, type) {
+  var tbody = document.getElementById('mScheduleBody');
+  tbody.innerHTML = '';
+  var balance = amount;
+  var principal = amount / months;
+  var limit = Math.min(24, months);
+  for (var i = 1; i <= limit; i++) {
+    var payment, princ, interest;
+    if (type === 'annuity') {
+      payment = amount * (r * Math.pow(1+r,months)) / (Math.pow(1+r,months) - 1);
+      interest = balance * r;
+      princ = payment - interest;
+    } else {
+      interest = balance * r;
+      princ = principal;
+      payment = princ + interest;
+    }
+    balance -= princ;
+    if (balance < 0) balance = 0;
+    var tr = document.createElement('tr');
+    tr.style.background = i % 2 === 0 ? 'var(--bg-page)' : 'var(--bg-white)';
+    tr.innerHTML = '<td style="padding:10px 16px;font-size:14px">'+i+'</td>' +
+      '<td style="padding:10px 16px;text-align:right;font-size:14px;font-weight:600">'+formatNumber(payment)+' ₴</td>' +
+      '<td style="padding:10px 16px;text-align:right;font-size:14px;color:var(--finance-primary)">'+formatNumber(princ)+' ₴</td>' +
+      '<td style="padding:10px 16px;text-align:right;font-size:14px;color:var(--health-primary)">'+formatNumber(interest)+' ₴</td>' +
+      '<td style="padding:10px 16px;text-align:right;font-size:14px">'+formatNumber(balance)+' ₴</td>';
+    tbody.appendChild(tr);
+  }
+}
+</script>
+<script>
+(function(){
+  var el=document.querySelector('.embed');
+  function send(){parent.postMessage({calcspace:1,h:Math.ceil(el.getBoundingClientRect().height)},'*');}
+  if(window.ResizeObserver)new ResizeObserver(send).observe(el);
+  window.addEventListener('load',send);send();
+})();
+</script>
+</body>
+</html>

@@ -1785,4 +1785,22 @@
     <priority>0.3</priority>
   </url>
 
+  <url>
+    <loc>https://calc-space.online/uk/widgets/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/widgets/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/widgets/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/widgets/"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://calc-space.online/ru/widgets/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/widgets/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/widgets/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/widgets/"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
 </urlset>

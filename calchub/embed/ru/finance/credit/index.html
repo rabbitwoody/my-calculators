@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MZZGBCQ4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <title>Кредитный калькулятор онлайн — CalcSpace</title>
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://calc-space.online/ru/finance/credit/">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <style>
+    body{background:transparent;margin:0}
+    .embed{padding:4px}
+    .embed-title{font-size:18px;font-weight:800;color:var(--finance-primary);margin:0 0 10px}
+    .embed .calc-layout{gap:16px;margin-bottom:8px;grid-template-columns:minmax(0,1fr)}
+    .embed input,.embed select{min-width:0;max-width:100%}
+    .embed .calc-card,.embed .result-card{padding:20px}
+    @media (min-width:640px){.embed .calc-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+    .embed .section-title{font-size:18px!important}
+    .embed-brand{font-size:13px;color:var(--text-light);text-align:right;padding:2px 4px}
+    .embed-brand a{color:var(--finance-primary);font-weight:700}
+  </style>
+</head>
+<body>
+<div class="embed">
+<div class="embed-title">💳 Кредитный калькулятор онлайн</div>
+<div class="calc-layout">
+    <div class="calc-card">
+      <h2>Параметры кредита</h2>
+      <div class="form-group">
+        <label for="crAmount">Стоимость покупки или сумма кредита (₴)</label>
+        <input type="number" id="crAmount" value="100000" min="0" step="any" inputmode="decimal">
+      </div>
+      <div class="form-group">
+        <label for="crDown">Первый взнос</label>
+        <div style="display:flex;gap:8px">
+          <input type="number" id="crDown" value="0" min="0" step="any" inputmode="decimal" style="flex:1">
+          <select id="crDownType" aria-label="Первый взнос" style="width:auto;flex:0 0 auto"><option value="pct" selected>% от стоимости</option><option value="uah">₴</option></select>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="crRate">Процентная ставка (% годовых)</label>
+        <input type="number" id="crRate" value="24" min="0" max="200" step="0.1" inputmode="decimal">
+      </div>
+      <div class="form-group">
+        <label for="crTerm">Срок кредита (месяцев)</label>
+        <input type="number" id="crTerm" value="24" min="1" max="360" step="1">
+      </div>
+      <div class="form-group">
+        <label for="crType">Тип платежа</label>
+        <select id="crType"><option value="annuity" selected>Аннуитетный (одинаковые каждый месяц)</option><option value="diff">Дифференцированный (уменьшаются)</option></select>
+      </div>
+      <div class="form-group">
+        <label for="crFee1">Разовая комиссия (% от суммы кредита)</label>
+        <input type="number" id="crFee1" value="0" min="0" step="0.01" inputmode="decimal">
+      </div>
+      <div class="form-group">
+        <label for="crFeeM">Ежемесячная комиссия (% от суммы кредита)</label>
+        <input type="number" id="crFeeM" value="0" min="0" step="0.01" inputmode="decimal">
+      </div>
+      <p style="font-size:13px;color:var(--text-light);margin:-8px 0 16px;">Комиссии банк указывает в паспорте потребительского кредита. Если их нет — оставьте 0.</p>
+      <div id="crErr" style="display:none;color:#c0392b;font-size:14px;margin:4px 0 12px;"></div>
+      <button class="calc-btn calc-btn-finance" onclick="calcCredit()">Рассчитать кредит</button>
+    </div>
+
+    <div class="result-card">
+      <h2>Результат расчёта</h2>
+      <div class="result-main result-finance" id="crResult" style="display:none">
+        <div class="result-label">Ежемесячный платёж</div>
+        <div class="result-value" id="crMonthly">—</div>
+      </div>
+      <div class="result-row"><span>Сумма кредита</span><span id="crAmountRes">—</span></div>
+      <div class="result-row" id="rowDown"><span>Первый взнос</span><span id="crDownRes">—</span></div>
+      <div class="result-row"><span>Общая сумма выплат банку</span><span id="crTotal">—</span></div>
+      <div class="result-row"><span>Переплата (проценты + комиссии)</span><span id="crOver" style="color:var(--health-primary)">—</span></div>
+      <div class="result-row" id="rowFees"><span>Из них комиссии</span><span id="crFees">—</span></div>
+      <div class="result-row" id="rowFull"><span>Полная стоимость покупки</span><span id="crFull">—</span></div>
+      <div class="result-row"><span>Реальная годовая ставка (ЭПС)</span><span id="crEff">—</span></div>
+    </div>
+  </div>
+<div class="embed-brand">Калькулятор от <a href="https://calc-space.online/ru/finance/credit/?utm_source=widget&amp;utm_medium=embed" target="_blank" rel="noopener">CalcSpace</a></div>
+</div>
+<script>Element.prototype.scrollIntoView=function(){};</script>
+<script src="/assets/js/main.js"></script>
+<script>
+function calcCredit() {
+  var C = {"loc": "ru-RU", "errFill": "Заполните стоимость, ставку и срок.", "errDown": "Первый взнос должен быть меньше стоимости покупки."};
+  function v(id){ return parseFloat(String(document.getElementById(id).value).replace(',', '.')); }
+  function money(x){ return Math.round(x).toLocaleString(C.loc) + ' ₴'; }
+  var err = document.getElementById('crErr');
+  function fail(m){ err.textContent = m; err.style.display = 'block'; document.getElementById('crResult').style.display = 'none'; }
+  var price = v('crAmount'), down = v('crDown') || 0, rate = v('crRate'), term = Math.round(v('crTerm'));
+  var fee1 = (v('crFee1') || 0) / 100, feeM = (v('crFeeM') || 0) / 100;
+  var type = document.getElementById('crType').value;
+  if (!(price > 0) || !(rate >= 0) || !(term >= 1)) return fail(C.errFill);
+  if (document.getElementById('crDownType').value === 'pct') down = price * down / 100;
+  if (down < 0 || down >= price) return fail(C.errDown);
+  err.style.display = 'none';
+  var amount = price - down, r = rate / 100 / 12, pays = [], i;
+  for (i = 0; i < term; i++) {
+    var p;
+    if (type === 'annuity') p = r > 0 ? amount * r * Math.pow(1 + r, term) / (Math.pow(1 + r, term) - 1) : amount / term;
+    else p = amount / term + (amount - amount / term * i) * r;
+    pays.push(p + amount * feeM);
+  }
+  var total = pays.reduce(function(a, b){ return a + b; }, 0) + amount * fee1;
+  var fees = amount * fee1 + amount * feeM * term;
+  var over = total - amount;
+  // реальна ставка: IRR грошового потоку (отримали amount − разова комісія, сплачуємо pays)
+  var lo = 0, hi = 1, net = amount - amount * fee1;
+  function npv(m){ var s = 0, d = 1; for (var k = 0; k < term; k++){ d /= (1 + m); s += pays[k] * d; } return s - net; }
+  if (npv(0) <= 0) { hi = 0; } else { for (var it = 0; it < 200; it++){ var mid = (lo + hi) / 2; if (npv(mid) > 0) lo = mid; else hi = mid; } }
+  var eff = (Math.pow(1 + hi, 12) - 1) * 100;
+  document.getElementById('crResult').style.display = 'block';
+  document.getElementById('crMonthly').textContent = type === 'annuity' ? money(pays[0]) : money(pays[0]) + ' → ' + money(pays[term - 1]);
+  document.getElementById('crAmountRes').textContent = money(amount);
+  document.getElementById('rowDown').style.display = down > 0 ? '' : 'none';
+  document.getElementById('crDownRes').textContent = money(down) + ' (' + (down / price * 100).toFixed(1).replace('.', ',') + '%)';
+  document.getElementById('crTotal').textContent = money(total);
+  document.getElementById('crOver').textContent = money(over);
+  document.getElementById('rowFees').style.display = fees > 0 ? '' : 'none';
+  document.getElementById('crFees').textContent = money(fees);
+  document.getElementById('rowFull').style.display = down > 0 ? '' : 'none';
+  document.getElementById('crFull').textContent = money(down + total);
+  document.getElementById('crEff').textContent = eff.toFixed(1).replace('.', ',') + '%';
+}
+</script>
+<script>
+(function(){
+  var el=document.querySelector('.embed');
+  function send(){parent.postMessage({calcspace:1,h:Math.ceil(el.getBoundingClientRect().height)},'*');}
+  if(window.ResizeObserver)new ResizeObserver(send).observe(el);
+  window.addEventListener('load',send);send();
+})();
+</script>
+</body>
+</html>

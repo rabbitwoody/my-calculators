@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MZZGBCQ4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <title>Калькулятор депозиту онлайн — CalcSpace</title>
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://calc-space.online/uk/finance/deposit/">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <style>
+    body{background:transparent;margin:0}
+    .embed{padding:4px}
+    .embed-title{font-size:18px;font-weight:800;color:var(--finance-primary);margin:0 0 10px}
+    .embed .calc-layout{gap:16px;margin-bottom:8px;grid-template-columns:minmax(0,1fr)}
+    .embed input,.embed select{min-width:0;max-width:100%}
+    .embed .calc-card,.embed .result-card{padding:20px}
+    @media (min-width:640px){.embed .calc-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+    .embed .section-title{font-size:18px!important}
+    .embed-brand{font-size:13px;color:var(--text-light);text-align:right;padding:2px 4px}
+    .embed-brand a{color:var(--finance-primary);font-weight:700}
+  </style>
+</head>
+<body>
+<div class="embed">
+<div class="embed-title">🏦 Калькулятор депозиту онлайн</div>
+<div class="calc-layout">
+    <div class="calc-card">
+      <h2>Параметри депозиту</h2>
+      <div class="form-group"><label for="depAmount">Сума депозиту (₴)</label><input type="number" id="depAmount" value="100000" min="100"></div>
+      <div class="form-group"><label for="depRate">Процентна ставка (% річних)</label><input type="number" id="depRate" value="14" min="0.1" max="50" step="0.1"></div>
+      <div class="form-group"><label for="depTerm">Строк (місяців)</label><input type="number" id="depTerm" value="12" min="1" max="120"></div>
+      <div class="form-group"><label for="depAdd">Щомісячне поповнення (₴)</label><input type="number" id="depAdd" value="0" min="0" step="100"></div>
+      <div class="form-group"><label for="depTax">Податки</label>
+        <select id="depTax">
+          <option value="yes">Утримати 23% (ПДФО 18% + військовий збір 5%)</option>
+          <option value="no">Не враховувати (дохід до оподаткування)</option>
+        </select>
+      </div>
+      <div class="form-group"><label for="depType">Тип нарахування</label>
+        <select id="depType">
+          <option value="simple">Простий (без капіталізації)</option>
+          <option value="monthly">Щомісячна капіталізація</option>
+          <option value="quarterly">Щоквартальна капіталізація</option>
+        </select>
+      </div>
+      <button class="calc-btn calc-btn-finance" onclick="calcDeposit()">Розрахувати депозит</button>
+    </div>
+    <div class="result-card">
+      <h2>Результат</h2>
+      <div class="result-main result-finance" id="depResult" style="display:none">
+        <div class="result-label">Сума в кінці строку</div>
+        <div class="result-value" id="depTotal">—</div>
+      </div>
+      <div class="result-row"><span>Внесено власних коштів</span><span id="depInit">—</span></div>
+      <div class="result-row"><span>Нараховані відсотки</span><span id="depGross">—</span></div>
+      <div class="result-row" id="rowDepTax"><span>Податки (23%)</span><span id="depTaxRes">—</span></div>
+      <div class="result-row"><span>Чистий дохід</span><span id="depIncome" style="color:var(--finance-primary);font-weight:700">—</span></div>
+      <div class="result-row"><span>Ефективна ставка</span><span id="depEff">—</span></div>
+      <div class="result-row"><span>Строк</span><span id="depTermRes">—</span></div>
+    </div>
+  </div>
+<div class="embed-brand">Калькулятор від <a href="https://calc-space.online/uk/finance/deposit/?utm_source=widget&amp;utm_medium=embed" target="_blank" rel="noopener">CalcSpace</a></div>
+</div>
+<script>Element.prototype.scrollIntoView=function(){};</script>
+<script src="/assets/js/main.js"></script>
+<script>
+function pluralizeMonthsUk(n) {
+  var mod100 = n % 100;
+  var mod10 = n % 10;
+  if (mod100 >= 11 && mod100 <= 14) return 'місяців';
+  if (mod10 === 1) return 'місяць';
+  if (mod10 >= 2 && mod10 <= 4) return 'місяці';
+  return 'місяців';
+}
+
+function calcDeposit() {
+  var p = parseFloat(document.getElementById('depAmount').value);
+  var r = parseFloat(document.getElementById('depRate').value);
+  var n = parseInt(document.getElementById('depTerm').value, 10);
+  var type = document.getElementById('depType').value;
+  var add = parseFloat(document.getElementById('depAdd').value) || 0;
+  var tax = document.getElementById('depTax').value === 'yes' ? 0.23 : 0;
+
+  if (!(p > 0) || isNaN(r) || r < 0 || !(n > 0) || add < 0) return;
+
+  // Відсотки нараховуються щомісяця; податок утримується з кожного нарахування.
+  var mr = r / 100 / 12, bal = p, pend = 0, paid = 0, gross = 0, taxSum = 0, contrib = p;
+  for (var m = 1; m <= n; m++) {
+    if (m > 1 && add > 0) { bal += add; contrib += add; }
+    var i = bal * mr, tx = i * tax, net = i - tx;
+    gross += i; taxSum += tx;
+    if (type === 'monthly') bal += net;
+    else if (type === 'quarterly') { pend += net; if (m % 3 === 0) { bal += pend; pend = 0; } }
+    else paid += net;
+  }
+  var total = bal + pend + paid;
+  var eff = type === 'simple' ? r : type === 'monthly'
+    ? (Math.pow(1 + r / 100 / 12, 12) - 1) * 100
+    : (Math.pow(1 + r / 100 / 4, 4) - 1) * 100;
+  var mo = pluralizeMonthsUk(n);
+
+  document.getElementById('depResult').style.display = 'block';
+  document.getElementById('depTotal').textContent = formatNumber(total) + ' ₴';
+  document.getElementById('depInit').textContent = formatNumber(contrib) + ' ₴';
+  document.getElementById('depGross').textContent = formatNumber(gross) + ' ₴';
+  document.getElementById('rowDepTax').style.display = tax ? '' : 'none';
+  document.getElementById('depTaxRes').textContent = '−' + formatNumber(taxSum) + ' ₴';
+  document.getElementById('depIncome').textContent = '+' + formatNumber(total - contrib) + ' ₴';
+  document.getElementById('depEff').textContent = eff.toFixed(2) + '%';
+  document.getElementById('depTermRes').textContent = n + ' ' + mo;
+}
+</script>
+<script>
+(function(){
+  var el=document.querySelector('.embed');
+  function send(){parent.postMessage({calcspace:1,h:Math.ceil(el.getBoundingClientRect().height)},'*');}
+  if(window.ResizeObserver)new ResizeObserver(send).observe(el);
+  window.addEventListener('load',send);send();
+})();
+</script>
+</body>
+</html>
