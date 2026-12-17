@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Калькулятор радиаторов отопления — количество секций</title>
+  <meta name="description" content="Рассчитайте мощность отопления комнаты и количество секций радиатора с учётом площади, высоты потолка, утепления, угловой комнаты, окон и чердака.">
+  <link rel="canonical" href="https://calc-space.online/ru/construction/radiators/">
+  <link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/construction/radiators/">
+  <link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/construction/radiators/">
+  <link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/construction/radiators/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Калькулятор радиаторов отопления">
+  <meta property="og:description" content="Рассчитайте мощность отопления комнаты и количество секций радиатора с учётом площади, высоты потолка, утепления, угловой комнаты, окон и чердака.">
+  <meta property="og:url" content="https://calc-space.online/ru/construction/radiators/">
+  <meta property="og:site_name" content="CalcSpace">
+  <meta property="og:locale" content="ru_UA">
+  <meta property="og:image" content="https://calc-space.online/assets/img/og/ru-construction-radiators.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Калькулятор радиаторов отопления">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","dateModified":"2026-12-17","publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},"name":"Калькулятор радиаторов отопления","url":"https://calc-space.online/ru/construction/radiators/","description":"Рассчитайте мощность отопления комнаты и количество секций радиатора с учётом площади, высоты потолка, утепления, угловой комнаты, окон и чердака.","applicationCategory":"UtilitiesApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript","inLanguage":"ru","isAccessibleForFree":true,"featureList":["Мощность в Вт и кВт","Количество секций","Угловая комната, окна, чердак","Уровень утепления"],"offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Сколько секций радиатора нужно на комнату?","acceptedAnswer":{"@type":"Answer","text":"Упрощённое правило — 100 Вт на 1 м² при потолке 2,7 м. Комнате 18 м² нужно 1 800 Вт, то есть 10 секций биметаллического радиатора по 180 Вт. Для угловой комнаты или старого дома без утепления — на 20–30% больше."}},{"@type":"Question","name":"Какая мощность одной секции?","acceptedAnswer":{"@type":"Answer","text":"Зависит от материала и межосевого расстояния. Для высоты 500 мм: биметаллическая — 160–200 Вт, алюминиевая — 170–210 Вт, чугунная — 120–160 Вт. Точное значение указано в паспорте радиатора — обычно для перепада температур 70 °C."}},{"@type":"Question","name":"Почему реальная мощность бывает меньше паспортной?","acceptedAnswer":{"@type":"Answer","text":"Паспортная мощность указывается для горячего теплоносителя (около 90/70 °C). В низкотемпературных системах с тепловым насосом или конденсационным котлом радиатор отдаёт на 30–50% меньше. В таком случае секций нужно больше."}},{"@type":"Question","name":"Зачем запас 10%?","acceptedAnswer":{"@type":"Answer","text":"Запас компенсирует сильные морозы, неточность исходных данных и снижение теплоотдачи из-за покраски и замурованных ниш. Избыток легко убрать терморегулятором, а нехватку тепла — нет."}},{"@type":"Question","name":"Как лучше разместить радиатор?","acceptedAnswer":{"@type":"Answer","text":"Под окном: тёплый поток перекрывает холодный воздух от стекла. Отступ от пола — 8–12 см, от подоконника — 5–10 см, от стены — 3–5 см. Не закрывайте радиатор плотными шторами или декоративными экранами."}}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://calc-space.online/ru/"},{"@type":"ListItem","position":2,"name":"Строительство","item":"https://calc-space.online/ru/construction/"},{"@type":"ListItem","position":3,"name":"Радиаторы"}]}
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1a6eb5">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header-inner">
+    <a href="/ru/" class="logo" aria-label="Главная CalcSpace">Calc<span>Space</span></a>
+    <nav class="nav" id="mainNav">
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/finance/"><span class="dot" style="background:#1a6eb5"></span>Финансы</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/finance/mortgage/">🏠 Ипотека</a>
+          <a href="/ru/finance/credit/">💳 Кредит</a>
+          <a href="/ru/finance/deposit/">🏦 Депозит</a>
+          <a href="/ru/finance/salary/">💵 Зарплата</a>
+          <a href="/ru/finance/vat/">🧾 НДС</a>
+          <a href="/ru/finance/fop/">🧑‍💼 Налоги ФЛП</a>
+          <a href="/ru/finance/customs/">🚗 Растаможка авто</a>
+          <a href="/ru/finance/" class="dropdown-all">Все финансовые →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/health/"><span class="dot" style="background:#c0392b"></span>Здоровье</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/health/bmi/">⚖️ ИМТ</a>
+          <a href="/ru/health/calories/">🥗 Калории</a>
+          <a href="/ru/health/weight/">📏 Идеальный вес</a>
+          <a href="/ru/health/body-fat/">💪 Процент жира</a>
+          <a href="/ru/health/pregnancy/">🤰 Беременность</a>
+          <a href="/ru/health/ovulation/">🌸 Овуляция</a>
+          <a href="/ru/health/" class="dropdown-all">Все медицинские →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/construction/" aria-current="true"><span class="dot" style="background:#d35400"></span>Строительство</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/construction/tiles/">🏗️ Плитка</a>
+          <a href="/ru/construction/concrete/">🧱 Бетон</a>
+          <a href="/ru/construction/floor/">📐 Ламинат</a>
+          <a href="/ru/construction/wallpaper/">🖼️ Обои</a>
+          <a href="/ru/construction/plaster/">🪣 Штукатурка</a>
+          <a href="/ru/construction/drywall/">🧰 Гипсокартон</a>
+          <a href="/ru/construction/" class="dropdown-all">Все строительные →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/math/"><span class="dot" style="background:#6c3483"></span>Математика</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/math/percentage/">📊 Проценты</a>
+          <a href="/ru/math/fractions/">➗ Дроби</a>
+          <a href="/ru/math/proportion/">⚖️ Пропорции</a>
+          <a href="/ru/math/quadratic/">🧮 Квадратные уравнения</a>
+          <a href="/ru/math/power/">⚡ Степени и корни</a>
+          <a href="/ru/math/" class="dropdown-all">Все математические →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/converter/"><span class="dot" style="background:#0e7f6a"></span>Конвертеры</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/converter/currency/">💱 Валюта (курс НБУ)</a>
+          <a href="/ru/converter/length/">📏 Длина</a>
+          <a href="/ru/converter/weight/">⚖️ Вес</a>
+          <a href="/ru/converter/temperature/">🌡️ Температура</a>
+          <a href="/ru/converter/area/">📐 Площадь</a>
+          <a href="/ru/converter/number-system/">💻 Системы счисления</a>
+          <a href="/ru/converter/" class="dropdown-all">Все конвертеры →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/other/"><span class="dot" style="background:#7d6608"></span>Другие</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/other/fuel/">⛽ Расход топлива</a>
+          <a href="/ru/other/electricity/">⚡ Электроэнергия</a>
+          <a href="/ru/other/date/">📅 Даты</a>
+          <a href="/ru/other/workdays/">🗓️ Рабочие дни</a>
+          <a href="/ru/other/time/">⏱️ Калькулятор времени</a>
+          <a href="/ru/other/discount/">🏷️ Скидка</a>
+          <a href="/ru/other/" class="dropdown-all">Все другие →</a>
+        </div></div>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switcher">
+        <button type="button" class="lang-current" aria-haspopup="true" aria-expanded="false" aria-label="Язык"><span class="lang-flag">🇷🇺</span>РУС<span class="arrow">▼</span></button>
+        <div class="lang-dropdown"><div class="lang-dropdown-inner">
+          <a class="lang-btn" href="/uk/construction/radiators/" hreflang="uk" lang="uk"><span class="lang-flag">🇺🇦</span> Українська</a>
+          <a class="lang-btn active" href="/ru/construction/radiators/" hreflang="ru" lang="ru"><span class="lang-flag">🇷🇺</span> Русский <span class="lang-check">✓</span></a>
+        </div></div>
+      </div>
+      <button type="button" class="burger" id="burger" aria-label="Меню" aria-controls="mainNav" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="breadcrumb-bar">
+  <nav class="breadcrumb">
+    <a href="/ru/">Главная</a><span class="sep">›</span>
+    <a href="/ru/construction/">Строительство</a><span class="sep">›</span>
+    <span>Радиаторы</span>
+  </nav>
+</div>
+<div style="background:linear-gradient(135deg,var(--construction-light),#fff);border-bottom:2px solid var(--construction-primary);padding:36px 24px 28px;">
+  <div style="max-width:1152px;margin:0 auto;">
+    <div style="font-size:44px;margin-bottom:10px;">♨️</div>
+    <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--construction-primary);margin-bottom:8px;">Калькулятор радиаторов отопления</h1>
+    <p style="font-size:16px;color:var(--text-mid);max-width:620px;">Сколько тепла нужно комнате и сколько секций радиатора поставить</p>
+  </div>
+</div>
+<main class="main">
+  <div class="calc-layout">
+    <div class="calc-card"><h2>Параметры</h2>
+      <div class="form-group"><label for="hArea">Площадь комнаты (м²)</label><input type="number" id="hArea" value="18" min="0" step="any"></div>
+      <div class="form-group"><label for="hH">Высота потолка (м)</label><input type="number" id="hH" value="2.7" min="2" max="6" step="0.05"></div>
+      <div class="form-group"><label for="hIns">Утепление дома</label><select id="hIns"><option value="0.85">Хорошее (утеплённые стены, энергосберегающие окна)</option><option value="1" selected>Среднее</option><option value="1.27">Плохое (старый дом без утепления)</option></select></div>
+      <div class="form-group"><label for="hCorner">Расположение комнаты</label><select id="hCorner"><option value="1" selected>Одна наружная стена</option><option value="1.2">Угловая (две наружные стены)</option></select></div>
+      <div class="form-group"><label for="hWin">Окна</label><select id="hWin"><option value="1" selected>Обычные</option><option value="1.1">Большие или панорамные</option></select></div>
+      <div class="form-group"><label for="hTop">Над комнатой</label><select id="hTop"><option value="1" selected>Отапливаемое помещение</option><option value="1.1">Чердак или крыша</option></select></div>
+      <div class="form-group"><label for="hSec">Мощность одной секции (Вт)</label><input type="number" id="hSec" value="180" min="10" step="1"></div>
+      <div id="cErr" style="display:none;color:#c0392b;font-size:14px;margin:4px 0 12px;"></div>
+      <button class="calc-btn" style="background:linear-gradient(135deg,var(--construction-primary),var(--construction-accent))" onclick="calc()">Рассчитать радиаторы</button>
+    </div>
+    <div class="result-card"><h2>Результат</h2>
+      <div class="result-main" id="cResult" style="display:none;background:var(--construction-light);color:var(--construction-primary)">
+        <div class="result-label">Нужная тепловая мощность</div>
+        <div class="result-value" id="hPow">—</div>
+      </div>
+      <div class="result-row"><span>Количество секций</span><span id="hSecs">—</span></div>
+      <div class="result-row"><span>С запасом 10%</span><span id="hSecs10">—</span></div>
+      <div class="result-row"><span>На 1 м²</span><span id="hPerM">—</span></div>
+
+    </div>
+  </div>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Частые вопросы</h2>
+    <div class="faq-item">
+      <div class="faq-question">Сколько секций радиатора нужно на комнату?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Упрощённое правило — 100 Вт на 1 м² при потолке 2,7 м. Комнате 18 м² нужно 1 800 Вт, то есть 10 секций биметаллического радиатора по 180 Вт. Для угловой комнаты или старого дома без утепления — на 20–30% больше.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Какая мощность одной секции?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Зависит от материала и межосевого расстояния. Для высоты 500 мм: биметаллическая — 160–200 Вт, алюминиевая — 170–210 Вт, чугунная — 120–160 Вт. Точное значение указано в паспорте радиатора — обычно для перепада температур 70 °C.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Почему реальная мощность бывает меньше паспортной?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Паспортная мощность указывается для горячего теплоносителя (около 90/70 °C). В низкотемпературных системах с тепловым насосом или конденсационным котлом радиатор отдаёт на 30–50% меньше. В таком случае секций нужно больше.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Зачем запас 10%?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Запас компенсирует сильные морозы, неточность исходных данных и снижение теплоотдачи из-за покраски и замурованных ниш. Избыток легко убрать терморегулятором, а нехватку тепла — нет.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Как лучше разместить радиатор?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Под окном: тёплый поток перекрывает холодный воздух от стекла. Отступ от пола — 8–12 см, от подоконника — 5–10 см, от стены — 3–5 см. Не закрывайте радиатор плотными шторами или декоративными экранами.</div>
+    </div>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Мощность и секции для комнат</h2>
+    <div style="overflow-x:auto;margin-bottom:16px">
+      <table style="width:100%;border-collapse:collapse;font-size:14px">
+        <thead><tr style="background:var(--construction-primary);color:#fff"><th style="padding:12px 16px;text-align:left">Площадь</th><th style="padding:12px 16px;text-align:left">Мощность</th><th style="padding:12px 16px;text-align:left">Секций по 180 Вт</th><th style="padding:12px 16px;text-align:left">Угловая комната</th></tr></thead>
+        <tbody>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">10 м²</td><td style="padding:11px 16px">1 000 Вт</td><td style="padding:11px 16px">6</td><td style="padding:11px 16px">7</td></tr>
+          <tr style="background:var(--bg-page)"><td style="padding:11px 16px;font-weight:700">15 м²</td><td style="padding:11px 16px">1 500 Вт</td><td style="padding:11px 16px">9</td><td style="padding:11px 16px">10</td></tr>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">18 м²</td><td style="padding:11px 16px">1 800 Вт</td><td style="padding:11px 16px">10</td><td style="padding:11px 16px">12</td></tr>
+          <tr style="background:var(--bg-page)"><td style="padding:11px 16px;font-weight:700">25 м²</td><td style="padding:11px 16px">2 500 Вт</td><td style="padding:11px 16px">14</td><td style="padding:11px 16px">17</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:14px;color:var(--text-light)">Для потолка 2,7 м и среднего утепления.</p>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Как считает калькулятор</h2>
+    <p>Базовая потребность — 100 Вт на 1 м² при высоте потолка 2,7 м; для более высоких потолков она пропорционально растёт. Затем применяются коэффициенты: утепление (0,85–1,27), угловая комната (1,2), большие окна (1,1), чердак над комнатой (1,1). Для точного проекта отопления нужен теплотехнический расчёт от инженера.</p>
+  </section>
+  <h2 class="section-title">Похожие калькуляторы</h2>
+  <div class="related-grid" style="margin-bottom:48px;">
+    <a href="/ru/other/electricity/" class="related-card">
+      <div class="related-icon">⚡</div>
+      <div class="related-name">Электроэнергия</div>
+    </a>
+    <a href="/ru/converter/power/" class="related-card">
+      <div class="related-icon">⚡</div>
+      <div class="related-name">Мощность</div>
+    </a>
+    <a href="/ru/construction/area/" class="related-card">
+      <div class="related-icon">📐</div>
+      <div class="related-name">Площадь помещения</div>
+    </a>
+    <a href="/ru/converter/temperature/" class="related-card">
+      <div class="related-icon">🌡️</div>
+      <div class="related-name">Температура</div>
+    </a>
+  </div>
+  <section class="seo-block page-meta">
+    <p class="page-updated">Обновлено: <time datetime="2026-12-17">17 декабря 2026</time> · Команда CalcSpace</p>
+  </section>
+</main>
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="logo">Calc<span>Space</span></div>
+        <p>Бесплатные онлайн калькуляторы для повседневных задач: финансы, здоровье, ремонт, учёба.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Популярные</h4>
+        <a href="/ru/converter/currency/">Валюта (курс НБУ)</a>
+        <a href="/ru/finance/mortgage/">Ипотека</a>
+        <a href="/ru/finance/salary/">Зарплата</a>
+        <a href="/ru/finance/fop/">Налоги ФЛП</a>
+        <a href="/ru/health/bmi/">ИМТ</a>
+        <a href="/ru/math/percentage/">Проценты</a>
+        <a href="/ru/construction/tiles/">Плитка</a>
+      </div>
+      <div class="footer-col">
+        <h4>Категории</h4>
+        <a href="/ru/finance/">Финансы</a>
+        <a href="/ru/health/">Здоровье</a>
+        <a href="/ru/construction/">Строительство</a>
+        <a href="/ru/math/">Математика</a>
+        <a href="/ru/converter/">Конвертеры</a>
+        <a href="/ru/other/">Другие</a>
+      </div>
+      <div class="footer-col">
+        <h4>Информация</h4>
+        <a href="/ru/about/">О нас</a>
+        <a href="/ru/contact/">Контакты</a>
+        <a href="/ru/privacy/">Конфиденциальность</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CalcSpace. Все права защищены.</span>
+      <div class="footer-langs"><a href="/uk/" hreflang="uk">🇺🇦 Українська</a><a href="/ru/" hreflang="ru">🇷🇺 Русский</a></div>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/main.js"></script>
+<script>
+var T={"err":"Укажите площадь и высоту потолка.","w":" Вт","kw":" кВт","pcs":" шт."};
+var LOC='ru-RU';
+function fmt(n,d){d=d||0;return Number(n).toLocaleString(LOC,{minimumFractionDigits:d,maximumFractionDigits:d});}
+function val(id){var e=document.getElementById(id);return e?parseFloat(String(e.value).replace(',','.')):NaN;}
+function setT(id,t){var e=document.getElementById(id);if(e)e.textContent=t;}
+function show(id,on){var e=document.getElementById(id);if(e)e.style.display=on?'':'none';}
+function err(msg){var e=document.getElementById('cErr');e.textContent=msg||'';e.style.display=msg?'block':'none';if(msg)document.getElementById('cResult').style.display='none';return !msg;}
+function done(){document.getElementById('cResult').style.display='block';}
+function gv(id){return document.getElementById(id).value;}
+
+function calc(){
+  var a=val('hArea'),h=val('hH'),sec=val('hSec');
+  if(!(a>0)||!(h>0)||!(sec>0))return err(T.err);
+  err('');done();
+  var P=a*100*(h/2.7)*(+gv('hIns'))*(+gv('hCorner'))*(+gv('hWin'))*(+gv('hTop'));
+  setT('hPow',fmt(P)+T.w+' ('+fmt(P/1000,2)+T.kw+')');setT('hSecs',Math.ceil(P/sec)+T.pcs);setT('hSecs10',Math.ceil(P*1.1/sec)+T.pcs);setT('hPerM',fmt(P/a)+T.w);
+}
+</script>
+</body>
+</html>

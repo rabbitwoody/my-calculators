@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Калькулятор логарифмов онлайн — log, ln, lg</title>
+  <meta name="description" content="Вычислите логарифм онлайн по любому основанию: десятичный lg, натуральный ln, двоичный log₂ и произвольный log_b x. С проверкой и свойствами логарифмов.">
+  <link rel="canonical" href="https://calc-space.online/ru/math/logarithm/">
+  <link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/math/logarithm/">
+  <link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/math/logarithm/">
+  <link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/math/logarithm/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Калькулятор логарифмов">
+  <meta property="og:description" content="Вычислите логарифм онлайн по любому основанию: десятичный lg, натуральный ln, двоичный log₂ и произвольный log_b x. С проверкой и свойствами логарифмов.">
+  <meta property="og:url" content="https://calc-space.online/ru/math/logarithm/">
+  <meta property="og:site_name" content="CalcSpace">
+  <meta property="og:locale" content="ru_UA">
+  <meta property="og:image" content="https://calc-space.online/assets/img/og/ru-math-logarithm.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Калькулятор логарифмов">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","dateModified":"2026-12-17","publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},"name":"Калькулятор логарифмов","url":"https://calc-space.online/ru/math/logarithm/","description":"Вычислите логарифм онлайн по любому основанию: десятичный lg, натуральный ln, двоичный log₂ и произвольный log_b x. С проверкой и свойствами логарифмов.","applicationCategory":"EducationalApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript","inLanguage":"ru","isAccessibleForFree":true,"featureList":["lg, ln, log₂","Любое основание","Проверка через степень","Точность до 10 знаков"],"offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Что такое логарифм?","acceptedAnswer":{"@type":"Answer","text":"Логарифм числа x по основанию b — это степень, в которую нужно возвести b, чтобы получить x. log₂ 8 = 3, потому что 2³ = 8. lg 1000 = 3, потому что 10³ = 1000. Логарифм отвечает на вопрос «сколько раз нужно умножить основание само на себя»."}},{"@type":"Question","name":"Чем ln отличается от lg?","acceptedAnswer":{"@type":"Answer","text":"lg — десятичный логарифм (основание 10), ln — натуральный (основание e ≈ 2,71828). Они связаны соотношением ln x = 2,302585 × lg x. Натуральный логарифм используют в математическом анализе, физике и финансах."}},{"@type":"Question","name":"Как вычислить логарифм по произвольному основанию?","acceptedAnswer":{"@type":"Answer","text":"По формуле перехода: log_b x = ln x / ln b. Например, log₃ 81 = ln 81 / ln 3 = 4,394 / 1,0986 = 4. Именно так считает калькулятор."}},{"@type":"Question","name":"Почему нельзя взять логарифм отрицательного числа?","acceptedAnswer":{"@type":"Answer","text":"Любое положительное число в любой степени даёт положительный результат, поэтому получить отрицательное число или ноль невозможно. Логарифм определён только для x > 0, а основание должно быть положительным и не равным 1."}},{"@type":"Question","name":"Где применяют логарифмы?","acceptedAnswer":{"@type":"Answer","text":"Шкала Рихтера для землетрясений, децибелы для громкости, pH кислотности, сложные проценты (через сколько лет вклад удвоится), сложность алгоритмов в информатике. Например, вклад под 10% удвоится за ln 2 / ln 1,1 ≈ 7,3 года."}}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://calc-space.online/ru/"},{"@type":"ListItem","position":2,"name":"Математика","item":"https://calc-space.online/ru/math/"},{"@type":"ListItem","position":3,"name":"Логарифмы"}]}
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1a6eb5">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header-inner">
+    <a href="/ru/" class="logo" aria-label="Главная CalcSpace">Calc<span>Space</span></a>
+    <nav class="nav" id="mainNav">
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/finance/"><span class="dot" style="background:#1a6eb5"></span>Финансы</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/finance/mortgage/">🏠 Ипотека</a>
+          <a href="/ru/finance/credit/">💳 Кредит</a>
+          <a href="/ru/finance/deposit/">🏦 Депозит</a>
+          <a href="/ru/finance/salary/">💵 Зарплата</a>
+          <a href="/ru/finance/vat/">🧾 НДС</a>
+          <a href="/ru/finance/fop/">🧑‍💼 Налоги ФЛП</a>
+          <a href="/ru/finance/customs/">🚗 Растаможка авто</a>
+          <a href="/ru/finance/" class="dropdown-all">Все финансовые →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/health/"><span class="dot" style="background:#c0392b"></span>Здоровье</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/health/bmi/">⚖️ ИМТ</a>
+          <a href="/ru/health/calories/">🥗 Калории</a>
+          <a href="/ru/health/weight/">📏 Идеальный вес</a>
+          <a href="/ru/health/body-fat/">💪 Процент жира</a>
+          <a href="/ru/health/pregnancy/">🤰 Беременность</a>
+          <a href="/ru/health/ovulation/">🌸 Овуляция</a>
+          <a href="/ru/health/" class="dropdown-all">Все медицинские →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/construction/"><span class="dot" style="background:#d35400"></span>Строительство</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/construction/tiles/">🏗️ Плитка</a>
+          <a href="/ru/construction/concrete/">🧱 Бетон</a>
+          <a href="/ru/construction/floor/">📐 Ламинат</a>
+          <a href="/ru/construction/wallpaper/">🖼️ Обои</a>
+          <a href="/ru/construction/plaster/">🪣 Штукатурка</a>
+          <a href="/ru/construction/drywall/">🧰 Гипсокартон</a>
+          <a href="/ru/construction/" class="dropdown-all">Все строительные →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/math/" aria-current="true"><span class="dot" style="background:#6c3483"></span>Математика</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/math/percentage/">📊 Проценты</a>
+          <a href="/ru/math/fractions/">➗ Дроби</a>
+          <a href="/ru/math/proportion/">⚖️ Пропорции</a>
+          <a href="/ru/math/quadratic/">🧮 Квадратные уравнения</a>
+          <a href="/ru/math/power/">⚡ Степени и корни</a>
+          <a href="/ru/math/" class="dropdown-all">Все математические →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/converter/"><span class="dot" style="background:#0e7f6a"></span>Конвертеры</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/converter/currency/">💱 Валюта (курс НБУ)</a>
+          <a href="/ru/converter/length/">📏 Длина</a>
+          <a href="/ru/converter/weight/">⚖️ Вес</a>
+          <a href="/ru/converter/temperature/">🌡️ Температура</a>
+          <a href="/ru/converter/area/">📐 Площадь</a>
+          <a href="/ru/converter/number-system/">💻 Системы счисления</a>
+          <a href="/ru/converter/" class="dropdown-all">Все конвертеры →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/other/"><span class="dot" style="background:#7d6608"></span>Другие</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/other/fuel/">⛽ Расход топлива</a>
+          <a href="/ru/other/electricity/">⚡ Электроэнергия</a>
+          <a href="/ru/other/date/">📅 Даты</a>
+          <a href="/ru/other/workdays/">🗓️ Рабочие дни</a>
+          <a href="/ru/other/time/">⏱️ Калькулятор времени</a>
+          <a href="/ru/other/discount/">🏷️ Скидка</a>
+          <a href="/ru/other/" class="dropdown-all">Все другие →</a>
+        </div></div>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switcher">
+        <button type="button" class="lang-current" aria-haspopup="true" aria-expanded="false" aria-label="Язык"><span class="lang-flag">🇷🇺</span>РУС<span class="arrow">▼</span></button>
+        <div class="lang-dropdown"><div class="lang-dropdown-inner">
+          <a class="lang-btn" href="/uk/math/logarithm/" hreflang="uk" lang="uk"><span class="lang-flag">🇺🇦</span> Українська</a>
+          <a class="lang-btn active" href="/ru/math/logarithm/" hreflang="ru" lang="ru"><span class="lang-flag">🇷🇺</span> Русский <span class="lang-check">✓</span></a>
+        </div></div>
+      </div>
+      <button type="button" class="burger" id="burger" aria-label="Меню" aria-controls="mainNav" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="breadcrumb-bar">
+  <nav class="breadcrumb">
+    <a href="/ru/">Главная</a><span class="sep">›</span>
+    <a href="/ru/math/">Математика</a><span class="sep">›</span>
+    <span>Логарифмы</span>
+  </nav>
+</div>
+<div style="background:linear-gradient(135deg,var(--math-light),#fff);border-bottom:2px solid var(--math-primary);padding:36px 24px 28px;">
+  <div style="max-width:1152px;margin:0 auto;">
+    <div style="font-size:44px;margin-bottom:10px;">🧮</div>
+    <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--math-primary);margin-bottom:8px;">Калькулятор логарифмов</h1>
+    <p style="font-size:16px;color:var(--text-mid);max-width:620px;">Логарифм по основанию 10, e, 2 или любому другому — с проверкой результата</p>
+  </div>
+</div>
+<main class="main">
+  <div class="calc-layout">
+    <div class="calc-card"><h2>Параметры</h2>
+      <div class="form-group"><label for="gX">Число x</label><input type="number" id="gX" value="1000" step="any"></div>
+      <div class="form-group"><label for="gBase">Основание</label><select id="gBase"><option value="10" selected>10 (десятичный, lg)</option><option value="e">e ≈ 2,718 (натуральный, ln)</option><option value="2">2 (двоичный)</option><option value="c">Другое основание</option></select></div>
+      <div class="form-group" id="grpB"><label for="gB">Основание b</label><input type="number" id="gB" value="3" step="any"></div>
+      <div id="cErr" style="display:none;color:#c0392b;font-size:14px;margin:4px 0 12px;"></div>
+      <button class="calc-btn" style="background:linear-gradient(135deg,var(--math-primary),var(--math-accent))" onclick="calc()">Вычислить логарифм</button>
+    </div>
+    <div class="result-card"><h2>Результат</h2>
+      <div class="result-main" id="cResult" style="display:none;background:var(--math-light);color:var(--math-primary)">
+        <div class="result-label">Результат</div>
+        <div class="result-value" id="gRes">—</div>
+      </div>
+      <div class="result-row"><span>ln x</span><span id="gLn">—</span></div>
+      <div class="result-row"><span>lg x</span><span id="gLg">—</span></div>
+      <div class="result-row"><span>log₂ x</span><span id="gL2">—</span></div>
+      <div class="result-row"><span>Проверка</span><span id="gChk">—</span></div>
+
+    </div>
+  </div>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Частые вопросы</h2>
+    <div class="faq-item">
+      <div class="faq-question">Что такое логарифм?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Логарифм числа x по основанию b — это степень, в которую нужно возвести b, чтобы получить x. log₂ 8 = 3, потому что 2³ = 8. lg 1000 = 3, потому что 10³ = 1000. Логарифм отвечает на вопрос «сколько раз нужно умножить основание само на себя».</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Чем ln отличается от lg?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">lg — десятичный логарифм (основание 10), ln — натуральный (основание e ≈ 2,71828). Они связаны соотношением ln x = 2,302585 × lg x. Натуральный логарифм используют в математическом анализе, физике и финансах.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Как вычислить логарифм по произвольному основанию?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">По формуле перехода: log_b x = ln x / ln b. Например, log₃ 81 = ln 81 / ln 3 = 4,394 / 1,0986 = 4. Именно так считает калькулятор.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Почему нельзя взять логарифм отрицательного числа?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Любое положительное число в любой степени даёт положительный результат, поэтому получить отрицательное число или ноль невозможно. Логарифм определён только для x > 0, а основание должно быть положительным и не равным 1.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Где применяют логарифмы?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Шкала Рихтера для землетрясений, децибелы для громкости, pH кислотности, сложные проценты (через сколько лет вклад удвоится), сложность алгоритмов в информатике. Например, вклад под 10% удвоится за ln 2 / ln 1,1 ≈ 7,3 года.</div>
+    </div>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Основные свойства логарифмов</h2>
+    <p>log_b (xy) = log_b x + log_b y<br>log_b (x / y) = log_b x − log_b y<br>log_b xⁿ = n · log_b x<br>log_b x = ln x / ln b<br>log_b b = 1, log_b 1 = 0</p>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Таблица значений</h2>
+    <div style="overflow-x:auto;margin-bottom:16px">
+      <table style="width:100%;border-collapse:collapse;font-size:14px">
+        <thead><tr style="background:var(--math-primary);color:#fff"><th style="padding:12px 16px;text-align:left">x</th><th style="padding:12px 16px;text-align:left">lg x</th><th style="padding:12px 16px;text-align:left">ln x</th><th style="padding:12px 16px;text-align:left">log₂ x</th></tr></thead>
+        <tbody>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">1</td><td style="padding:11px 16px">0</td><td style="padding:11px 16px">0</td><td style="padding:11px 16px">0</td></tr>
+          <tr style="background:var(--bg-page)"><td style="padding:11px 16px;font-weight:700">2</td><td style="padding:11px 16px">0,30103</td><td style="padding:11px 16px">0,69315</td><td style="padding:11px 16px">1</td></tr>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">10</td><td style="padding:11px 16px">1</td><td style="padding:11px 16px">2,30259</td><td style="padding:11px 16px">3,32193</td></tr>
+          <tr style="background:var(--bg-page)"><td style="padding:11px 16px;font-weight:700">100</td><td style="padding:11px 16px">2</td><td style="padding:11px 16px">4,60517</td><td style="padding:11px 16px">6,64386</td></tr>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">1024</td><td style="padding:11px 16px">3,0103</td><td style="padding:11px 16px">6,93147</td><td style="padding:11px 16px">10</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <h2 class="section-title">Похожие калькуляторы</h2>
+  <div class="related-grid" style="margin-bottom:48px;">
+    <a href="/ru/math/power/" class="related-card">
+      <div class="related-icon">²</div>
+      <div class="related-name">Степени и корни</div>
+    </a>
+    <a href="/ru/math/quadratic/" class="related-card">
+      <div class="related-icon">📈</div>
+      <div class="related-name">Квадратные уравнения</div>
+    </a>
+    <a href="/ru/finance/deposit/" class="related-card">
+      <div class="related-icon">🏦</div>
+      <div class="related-name">Сложные проценты</div>
+    </a>
+    <a href="/ru/converter/number-system/" class="related-card">
+      <div class="related-icon">💻</div>
+      <div class="related-name">Системы счисления</div>
+    </a>
+  </div>
+  <section class="seo-block page-meta">
+    <p class="page-updated">Обновлено: <time datetime="2026-12-17">17 декабря 2026</time> · Команда CalcSpace</p>
+  </section>
+</main>
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="logo">Calc<span>Space</span></div>
+        <p>Бесплатные онлайн калькуляторы для повседневных задач: финансы, здоровье, ремонт, учёба.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Популярные</h4>
+        <a href="/ru/converter/currency/">Валюта (курс НБУ)</a>
+        <a href="/ru/finance/mortgage/">Ипотека</a>
+        <a href="/ru/finance/salary/">Зарплата</a>
+        <a href="/ru/finance/fop/">Налоги ФЛП</a>
+        <a href="/ru/health/bmi/">ИМТ</a>
+        <a href="/ru/math/percentage/">Проценты</a>
+        <a href="/ru/construction/tiles/">Плитка</a>
+      </div>
+      <div class="footer-col">
+        <h4>Категории</h4>
+        <a href="/ru/finance/">Финансы</a>
+        <a href="/ru/health/">Здоровье</a>
+        <a href="/ru/construction/">Строительство</a>
+        <a href="/ru/math/">Математика</a>
+        <a href="/ru/converter/">Конвертеры</a>
+        <a href="/ru/other/">Другие</a>
+      </div>
+      <div class="footer-col">
+        <h4>Информация</h4>
+        <a href="/ru/about/">О нас</a>
+        <a href="/ru/contact/">Контакты</a>
+        <a href="/ru/privacy/">Конфиденциальность</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CalcSpace. Все права защищены.</span>
+      <div class="footer-langs"><a href="/uk/" hreflang="uk">🇺🇦 Українська</a><a href="/ru/" hreflang="ru">🇷🇺 Русский</a></div>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/main.js"></script>
+<script>
+var T={"errX":"Логарифм определён только для x > 0.","errB":"Основание должно быть больше 0 и не равно 1."};
+var LOC='ru-RU';
+function fmt(n,d){d=d||0;return Number(n).toLocaleString(LOC,{minimumFractionDigits:d,maximumFractionDigits:d});}
+function val(id){var e=document.getElementById(id);return e?parseFloat(String(e.value).replace(',','.')):NaN;}
+function setT(id,t){var e=document.getElementById(id);if(e)e.textContent=t;}
+function show(id,on){var e=document.getElementById(id);if(e)e.style.display=on?'':'none';}
+function err(msg){var e=document.getElementById('cErr');e.textContent=msg||'';e.style.display=msg?'block':'none';if(msg)document.getElementById('cResult').style.display='none';return !msg;}
+function done(){document.getElementById('cResult').style.display='block';}
+function gv(id){return document.getElementById(id).value;}
+
+function nf(x){var ax=Math.abs(x);if(ax!==0&&(ax>=1e15||ax<1e-9))return x.toExponential(6).replace('.',',').replace(/e\+?/,' × 10^');return Number(x).toLocaleString(LOC,{maximumFractionDigits:10});}
+function calc(){
+  var x=val('gX'),bs=gv('gBase'),b=bs==='e'?Math.E:(bs==='c'?val('gB'):+bs);
+  show('grpB',bs==='c');
+  if(!(x>0))return err(T.errX);
+  if(!(b>0)||b===1)return err(T.errB);
+  err('');done();
+  var y=Math.log(x)/Math.log(b),r=Math.abs(y-Math.round(y))<1e-12?Math.round(y):y;
+  var bn=bs==='e'?'e':nf(b),name=bs==='e'?'ln':(bs==='10'?'lg':'log<sub>'+bn+'</sub>');
+  document.getElementById('gRes').innerHTML=name+' '+nf(x)+' = '+nf(r);
+  setT('gLn',nf(Math.log(x)));setT('gLg',nf(Math.log10(x)));setT('gL2',nf(Math.log2(x)));
+  setT('gChk',bn+'^'+nf(r)+' = '+nf(Math.pow(b,r)));
+}
+</script>
+</body>
+</html>

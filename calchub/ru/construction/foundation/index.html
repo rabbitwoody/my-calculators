@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Калькулятор фундамента — бетон, арматура, опалубка</title>
+  <meta name="description" content="Рассчитайте ленточный фундамент или монолитную плиту: объём бетона, количество арматуры в метрах и килограммах, площадь опалубки и цемент для замеса.">
+  <link rel="canonical" href="https://calc-space.online/ru/construction/foundation/">
+  <link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/construction/foundation/">
+  <link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/construction/foundation/">
+  <link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/construction/foundation/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Калькулятор фундамента">
+  <meta property="og:description" content="Рассчитайте ленточный фундамент или монолитную плиту: объём бетона, количество арматуры в метрах и килограммах, площадь опалубки и цемент для замеса.">
+  <meta property="og:url" content="https://calc-space.online/ru/construction/foundation/">
+  <meta property="og:site_name" content="CalcSpace">
+  <meta property="og:locale" content="ru_UA">
+  <meta property="og:image" content="https://calc-space.online/assets/img/og/ru-construction-foundation.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Калькулятор фундамента">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","dateModified":"2026-12-17","publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},"name":"Калькулятор фундамента","url":"https://calc-space.online/ru/construction/foundation/","description":"Рассчитайте ленточный фундамент или монолитную плиту: объём бетона, количество арматуры в метрах и килограммах, площадь опалубки и цемент для замеса.","applicationCategory":"UtilitiesApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript","inLanguage":"ru","isAccessibleForFree":true,"featureList":["Ленточный фундамент и плита","Объём бетона с запасом","Арматура в метрах и кг","Площадь опалубки"],"offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Как рассчитать бетон на ленточный фундамент?","acceptedAnswer":{"@type":"Answer","text":"Объём = длина ленты × ширина × высота. Длина — периметр дома плюс внутренние несущие стены. Для дома 10 × 8 м с 8 м внутренних стен, ленты 0,4 × 1,2 м: (36 + 8) × 0,4 × 1,2 = 21,1 м³ бетона."}},{"@type":"Question","name":"Сколько арматуры нужно на фундамент?","acceptedAnswer":{"@type":"Answer","text":"Для ленты обычно 4 продольных стержня Ø10–14 мм (по 2 сверху и снизу) плюс хомуты Ø6–8 мм каждые 40–50 см. Для плиты — две сетки с шагом 20 см. Калькулятор учитывает 10% на нахлёсты стержней."}},{"@type":"Question","name":"Какую марку бетона выбрать?","acceptedAnswer":{"@type":"Answer","text":"Для фундамента частного дома обычно берут бетон C16/20 (М200) или C20/25 (М250). Для тяжёлых домов из кирпича или на проблемных грунтах — C20/25 и выше. Заказывайте бетон из миксера: так проще залить фундамент без перерывов."}},{"@type":"Question","name":"Что выгоднее — лента или плита?","acceptedAnswer":{"@type":"Answer","text":"Плита дороже по бетону и арматуре, но лучше работает на слабых и пучинистых грунтах и сразу даёт основание для пола. Лента дешевле и позволяет сделать подвал. Выбор зависит от геологии участка — желательно заказать изыскания."}},{"@type":"Question","name":"Зачем запас бетона 5%?","acceptedAnswer":{"@type":"Answer","text":"Траншея или опалубка редко имеют идеальные размеры, часть бетона остаётся в миксере и насосе, а нехватка посреди заливки образует холодный шов. Поэтому заказывают на 3–5% больше расчёта."}}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://calc-space.online/ru/"},{"@type":"ListItem","position":2,"name":"Строительство","item":"https://calc-space.online/ru/construction/"},{"@type":"ListItem","position":3,"name":"Фундамент"}]}
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1a6eb5">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header-inner">
+    <a href="/ru/" class="logo" aria-label="Главная CalcSpace">Calc<span>Space</span></a>
+    <nav class="nav" id="mainNav">
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/finance/"><span class="dot" style="background:#1a6eb5"></span>Финансы</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/finance/mortgage/">🏠 Ипотека</a>
+          <a href="/ru/finance/credit/">💳 Кредит</a>
+          <a href="/ru/finance/deposit/">🏦 Депозит</a>
+          <a href="/ru/finance/salary/">💵 Зарплата</a>
+          <a href="/ru/finance/vat/">🧾 НДС</a>
+          <a href="/ru/finance/fop/">🧑‍💼 Налоги ФЛП</a>
+          <a href="/ru/finance/customs/">🚗 Растаможка авто</a>
+          <a href="/ru/finance/" class="dropdown-all">Все финансовые →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/health/"><span class="dot" style="background:#c0392b"></span>Здоровье</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/health/bmi/">⚖️ ИМТ</a>
+          <a href="/ru/health/calories/">🥗 Калории</a>
+          <a href="/ru/health/weight/">📏 Идеальный вес</a>
+          <a href="/ru/health/body-fat/">💪 Процент жира</a>
+          <a href="/ru/health/pregnancy/">🤰 Беременность</a>
+          <a href="/ru/health/ovulation/">🌸 Овуляция</a>
+          <a href="/ru/health/" class="dropdown-all">Все медицинские →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/construction/" aria-current="true"><span class="dot" style="background:#d35400"></span>Строительство</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/construction/tiles/">🏗️ Плитка</a>
+          <a href="/ru/construction/concrete/">🧱 Бетон</a>
+          <a href="/ru/construction/floor/">📐 Ламинат</a>
+          <a href="/ru/construction/wallpaper/">🖼️ Обои</a>
+          <a href="/ru/construction/plaster/">🪣 Штукатурка</a>
+          <a href="/ru/construction/drywall/">🧰 Гипсокартон</a>
+          <a href="/ru/construction/" class="dropdown-all">Все строительные →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/math/"><span class="dot" style="background:#6c3483"></span>Математика</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/math/percentage/">📊 Проценты</a>
+          <a href="/ru/math/fractions/">➗ Дроби</a>
+          <a href="/ru/math/proportion/">⚖️ Пропорции</a>
+          <a href="/ru/math/quadratic/">🧮 Квадратные уравнения</a>
+          <a href="/ru/math/power/">⚡ Степени и корни</a>
+          <a href="/ru/math/" class="dropdown-all">Все математические →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/converter/"><span class="dot" style="background:#0e7f6a"></span>Конвертеры</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/converter/currency/">💱 Валюта (курс НБУ)</a>
+          <a href="/ru/converter/length/">📏 Длина</a>
+          <a href="/ru/converter/weight/">⚖️ Вес</a>
+          <a href="/ru/converter/temperature/">🌡️ Температура</a>
+          <a href="/ru/converter/area/">📐 Площадь</a>
+          <a href="/ru/converter/number-system/">💻 Системы счисления</a>
+          <a href="/ru/converter/" class="dropdown-all">Все конвертеры →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/other/"><span class="dot" style="background:#7d6608"></span>Другие</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/other/fuel/">⛽ Расход топлива</a>
+          <a href="/ru/other/electricity/">⚡ Электроэнергия</a>
+          <a href="/ru/other/date/">📅 Даты</a>
+          <a href="/ru/other/workdays/">🗓️ Рабочие дни</a>
+          <a href="/ru/other/time/">⏱️ Калькулятор времени</a>
+          <a href="/ru/other/discount/">🏷️ Скидка</a>
+          <a href="/ru/other/" class="dropdown-all">Все другие →</a>
+        </div></div>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switcher">
+        <button type="button" class="lang-current" aria-haspopup="true" aria-expanded="false" aria-label="Язык"><span class="lang-flag">🇷🇺</span>РУС<span class="arrow">▼</span></button>
+        <div class="lang-dropdown"><div class="lang-dropdown-inner">
+          <a class="lang-btn" href="/uk/construction/foundation/" hreflang="uk" lang="uk"><span class="lang-flag">🇺🇦</span> Українська</a>
+          <a class="lang-btn active" href="/ru/construction/foundation/" hreflang="ru" lang="ru"><span class="lang-flag">🇷🇺</span> Русский <span class="lang-check">✓</span></a>
+        </div></div>
+      </div>
+      <button type="button" class="burger" id="burger" aria-label="Меню" aria-controls="mainNav" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="breadcrumb-bar">
+  <nav class="breadcrumb">
+    <a href="/ru/">Главная</a><span class="sep">›</span>
+    <a href="/ru/construction/">Строительство</a><span class="sep">›</span>
+    <span>Фундамент</span>
+  </nav>
+</div>
+<div style="background:linear-gradient(135deg,var(--construction-light),#fff);border-bottom:2px solid var(--construction-primary);padding:36px 24px 28px;">
+  <div style="max-width:1152px;margin:0 auto;">
+    <div style="font-size:44px;margin-bottom:10px;">🏗️</div>
+    <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--construction-primary);margin-bottom:8px;">Калькулятор фундамента</h1>
+    <p style="font-size:16px;color:var(--text-mid);max-width:620px;">Бетон, арматура и опалубка для ленточного фундамента или монолитной плиты</p>
+  </div>
+</div>
+<main class="main">
+  <div class="calc-layout">
+    <div class="calc-card"><h2>Параметры</h2>
+      <div class="form-group"><label for="fMode">Тип фундамента</label><select id="fMode"><option value="strip" selected>Ленточный</option><option value="slab">Монолитная плита</option></select></div>
+      <div class="form-group"><label for="fL">Длина дома (м)</label><input type="number" id="fL" value="10" min="0" step="any"></div>
+      <div class="form-group"><label for="fW">Ширина дома (м)</label><input type="number" id="fW" value="8" min="0" step="any"></div>
+      <div class="form-group" id="grpIn"><label for="fIn">Длина внутренних несущих стен (м)</label><input type="number" id="fIn" value="8" min="0" step="any"></div>
+      <div class="form-group" id="grpB"><label for="fB">Ширина ленты (м)</label><input type="number" id="fB" value="0.4" min="0.1" step="0.05"></div>
+      <div class="form-group"><label for="fH">Высота ленты (м)</label><input type="number" id="fH" value="1.2" min="0.05" step="0.05"></div>
+      <div class="form-group"><label for="fD">Диаметр арматуры (мм)</label><select id="fD"><option value="10">10 мм</option><option value="12" selected>12 мм</option><option value="14">14 мм</option><option value="16">16 мм</option></select></div>
+      <div class="form-group" id="grpN"><label for="fN">Продольных стержней в сечении</label><select id="fN"><option value="4" selected>4 (2 сверху + 2 снизу)</option><option value="6">6 (3 + 3)</option></select></div>
+      <div class="form-group" id="grpStep"><label for="fStep">Шаг сетки арматуры (м)</label><input type="number" id="fStep" value="0.2" min="0.1" max="0.5" step="0.05"></div>
+      <div id="cErr" style="display:none;color:#c0392b;font-size:14px;margin:4px 0 12px;"></div>
+      <button class="calc-btn" style="background:linear-gradient(135deg,var(--construction-primary),var(--construction-accent))" onclick="calc()">Рассчитать фундамент</button>
+    </div>
+    <div class="result-card"><h2>Результат</h2>
+      <div class="result-main" id="cResult" style="display:none;background:var(--construction-light);color:var(--construction-primary)">
+        <div class="result-label">Объём бетона</div>
+        <div class="result-value" id="fVol">—</div>
+      </div>
+      <div class="result-row"><span>Заказать с запасом 5%</span><span id="fOrder">—</span></div>
+      <div class="result-row"><span>Длина ленты / площадь плиты</span><span id="fLen">—</span></div>
+      <div class="result-row"><span>Арматура продольная</span><span id="fRebar">—</span></div>
+      <div class="result-row" id="rowStir"><span>Хомуты</span><span id="fStir">—</span></div>
+      <div class="result-row"><span>Опалубка</span><span id="fForm">—</span></div>
+      <div class="result-row"><span>Мешков цемента М400 (если мешать самому)</span><span id="fMix">—</span></div>
+
+    </div>
+  </div>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Частые вопросы</h2>
+    <div class="faq-item">
+      <div class="faq-question">Как рассчитать бетон на ленточный фундамент?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Объём = длина ленты × ширина × высота. Длина — периметр дома плюс внутренние несущие стены. Для дома 10 × 8 м с 8 м внутренних стен, ленты 0,4 × 1,2 м: (36 + 8) × 0,4 × 1,2 = 21,1 м³ бетона.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Сколько арматуры нужно на фундамент?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Для ленты обычно 4 продольных стержня Ø10–14 мм (по 2 сверху и снизу) плюс хомуты Ø6–8 мм каждые 40–50 см. Для плиты — две сетки с шагом 20 см. Калькулятор учитывает 10% на нахлёсты стержней.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Какую марку бетона выбрать?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Для фундамента частного дома обычно берут бетон C16/20 (М200) или C20/25 (М250). Для тяжёлых домов из кирпича или на проблемных грунтах — C20/25 и выше. Заказывайте бетон из миксера: так проще залить фундамент без перерывов.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Что выгоднее — лента или плита?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Плита дороже по бетону и арматуре, но лучше работает на слабых и пучинистых грунтах и сразу даёт основание для пола. Лента дешевле и позволяет сделать подвал. Выбор зависит от геологии участка — желательно заказать изыскания.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Зачем запас бетона 5%?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Траншея или опалубка редко имеют идеальные размеры, часть бетона остаётся в миксере и насосе, а нехватка посреди заливки образует холодный шов. Поэтому заказывают на 3–5% больше расчёта.</div>
+    </div>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Пример: дом 10 × 8 м</h2>
+    <div style="overflow-x:auto;margin-bottom:16px">
+      <table style="width:100%;border-collapse:collapse;font-size:14px">
+        <thead><tr style="background:var(--construction-primary);color:#fff"><th style="padding:12px 16px;text-align:left">Тип</th><th style="padding:12px 16px;text-align:left">Размеры</th><th style="padding:12px 16px;text-align:left">Бетон</th><th style="padding:12px 16px;text-align:left">Арматура Ø12</th></tr></thead>
+        <tbody>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">Лента</td><td style="padding:11px 16px">0,4 × 1,2 м, 44 м</td><td style="padding:11px 16px">21,1 м³</td><td style="padding:11px 16px">≈ 194 м</td></tr>
+          <tr style="background:var(--bg-page)"><td style="padding:11px 16px;font-weight:700">Лента</td><td style="padding:11px 16px">0,3 × 0,8 м, 44 м</td><td style="padding:11px 16px">10,6 м³</td><td style="padding:11px 16px">≈ 194 м</td></tr>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">Плита</td><td style="padding:11px 16px">толщина 0,25 м</td><td style="padding:11px 16px">20,0 м³</td><td style="padding:11px 16px">≈ 1 718 м</td></tr>
+          <tr style="background:var(--bg-page)"><td style="padding:11px 16px;font-weight:700">Плита</td><td style="padding:11px 16px">толщина 0,3 м</td><td style="padding:11px 16px">24,0 м³</td><td style="padding:11px 16px">≈ 1 718 м</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Порядок работ</h2>
+    <p>Разметка и земляные работы, песчаная подушка 15–30 см с уплотнением, гидроизоляция, опалубка, армирование, заливка бетона с вибрированием. Опалубку снимают через 7–10 дней, а нагружать фундамент стенами можно после набора 70% прочности — примерно через 2–3 недели летом.</p>
+  </section>
+  <h2 class="section-title">Похожие калькуляторы</h2>
+  <div class="related-grid" style="margin-bottom:48px;">
+    <a href="/ru/construction/concrete/" class="related-card">
+      <div class="related-icon">🏗️</div>
+      <div class="related-name">Бетон</div>
+    </a>
+    <a href="/ru/construction/metal/" class="related-card">
+      <div class="related-icon">🔩</div>
+      <div class="related-name">Вес металла</div>
+    </a>
+    <a href="/ru/construction/brick/" class="related-card">
+      <div class="related-icon">🧱</div>
+      <div class="related-name">Кирпич</div>
+    </a>
+    <a href="/ru/construction/roof/" class="related-card">
+      <div class="related-icon">🛖</div>
+      <div class="related-name">Кровля</div>
+    </a>
+  </div>
+  <section class="seo-block page-meta">
+    <p class="page-updated">Обновлено: <time datetime="2026-12-17">17 декабря 2026</time> · Команда CalcSpace</p>
+    <h3>Источники и методика</h3>
+    <ul>
+      <li>Масса арматуры: 0,00617 × d² кг на метр (сталь 7850 кг/м³): Ø10 — 0,617 кг/м, Ø12 — 0,888 кг/м, Ø14 — 1,21 кг/м, Ø16 — 1,58 кг/м</li>
+      <li>Бетон класса C16/20 (М200): около 320 кг цемента М400 на 1 м³</li>
+    </ul>
+  </section>
+</main>
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="logo">Calc<span>Space</span></div>
+        <p>Бесплатные онлайн калькуляторы для повседневных задач: финансы, здоровье, ремонт, учёба.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Популярные</h4>
+        <a href="/ru/converter/currency/">Валюта (курс НБУ)</a>
+        <a href="/ru/finance/mortgage/">Ипотека</a>
+        <a href="/ru/finance/salary/">Зарплата</a>
+        <a href="/ru/finance/fop/">Налоги ФЛП</a>
+        <a href="/ru/health/bmi/">ИМТ</a>
+        <a href="/ru/math/percentage/">Проценты</a>
+        <a href="/ru/construction/tiles/">Плитка</a>
+      </div>
+      <div class="footer-col">
+        <h4>Категории</h4>
+        <a href="/ru/finance/">Финансы</a>
+        <a href="/ru/health/">Здоровье</a>
+        <a href="/ru/construction/">Строительство</a>
+        <a href="/ru/math/">Математика</a>
+        <a href="/ru/converter/">Конвертеры</a>
+        <a href="/ru/other/">Другие</a>
+      </div>
+      <div class="footer-col">
+        <h4>Информация</h4>
+        <a href="/ru/about/">О нас</a>
+        <a href="/ru/contact/">Контакты</a>
+        <a href="/ru/privacy/">Конфиденциальность</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CalcSpace. Все права защищены.</span>
+      <div class="footer-langs"><a href="/uk/" hreflang="uk">🇺🇦 Українська</a><a href="/ru/" hreflang="ru">🇷🇺 Русский</a></div>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/main.js"></script>
+<script>
+var T={"err":"Укажите размеры фундамента.","m3":" м³","m2":" м²","m":" м","kg":" кг","pcs":" шт. по 25 кг","hS":"Высота ленты (м)","stir":" шт. (Ø6–8 мм, шаг 50 см)","hP":"Толщина плиты (м)"};
+var LOC='ru-RU';
+function fmt(n,d){d=d||0;return Number(n).toLocaleString(LOC,{minimumFractionDigits:d,maximumFractionDigits:d});}
+function val(id){var e=document.getElementById(id);return e?parseFloat(String(e.value).replace(',','.')):NaN;}
+function setT(id,t){var e=document.getElementById(id);if(e)e.textContent=t;}
+function show(id,on){var e=document.getElementById(id);if(e)e.style.display=on?'':'none';}
+function err(msg){var e=document.getElementById('cErr');e.textContent=msg||'';e.style.display=msg?'block':'none';if(msg)document.getElementById('cResult').style.display='none';return !msg;}
+function done(){document.getElementById('cResult').style.display='block';}
+function gv(id){return document.getElementById(id).value;}
+function lbl(id,t){var e=document.querySelector('label[for="'+id+'"]');if(e)e.textContent=t;}
+
+function calc(){
+  var st=gv('fMode')==='strip',L=val('fL'),W=val('fW'),inn=val('fIn')||0,b=val('fB'),h=val('fH'),d=+gv('fD'),n=+gv('fN'),step=val('fStep')||0.2;
+  show('grpIn',st);show('rowStir',st);show('grpB',st);show('grpN',st);show('grpStep',!st);lbl('fH',st?T.hS:T.hP);
+  if(!(L>0)||!(W>0)||!(h>0)||(st&&!(b>0)))return err(T.err);
+  err('');done();
+  var kgm=d*d*0.0061654,vol,len,reb,form;
+  if(st){len=2*(L+W)+inn;vol=len*b*h;reb=len*n*1.1;setT('fStir',Math.ceil(len/0.5)+T.stir);form=2*len*h;
+    setT('fLen',fmt(len,1)+T.m);}
+  else{vol=L*W*h;var nx=Math.floor(L/step)+1,ny=Math.floor(W/step)+1;reb=(nx*W+ny*L)*2*1.05;form=2*(L+W)*h;
+    setT('fLen',fmt(L*W,1)+T.m2);}
+  setT('fVol',fmt(vol,2)+T.m3);setT('fOrder',fmt(Math.ceil(vol*1.05*4)/4,2)+T.m3);
+  setT('fRebar',fmt(reb)+T.m+' · '+fmt(reb*kgm)+T.kg+' (Ø'+d+')');setT('fForm',fmt(form,1)+T.m2);
+  setT('fMix',Math.ceil(vol*1.05*320/25)+T.pcs);
+}
+</script>
+</body>
+</html>

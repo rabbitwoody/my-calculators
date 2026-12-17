@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Калькулятор покрівлі — площа даху і кількість листів</title>
+  <meta name="description" content="Розрахуйте площу двосхилого чи односхилого даху з урахуванням кута нахилу і звисів, довжину ската, висоту коника та кількість листів металочерепиці.">
+  <link rel="canonical" href="https://calc-space.online/uk/construction/roof/">
+  <link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/construction/roof/">
+  <link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/construction/roof/">
+  <link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/construction/roof/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Калькулятор покрівлі">
+  <meta property="og:description" content="Розрахуйте площу двосхилого чи односхилого даху з урахуванням кута нахилу і звисів, довжину ската, висоту коника та кількість листів металочерепиці.">
+  <meta property="og:url" content="https://calc-space.online/uk/construction/roof/">
+  <meta property="og:site_name" content="CalcSpace">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://calc-space.online/assets/img/og/uk-construction-roof.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Калькулятор покрівлі">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","dateModified":"2026-12-17","publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},"name":"Калькулятор покрівлі","url":"https://calc-space.online/uk/construction/roof/","description":"Розрахуйте площу двосхилого чи односхилого даху з урахуванням кута нахилу і звисів, довжину ската, висоту коника та кількість листів металочерепиці.","applicationCategory":"UtilitiesApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript","inLanguage":"uk","isAccessibleForFree":true,"featureList":["Двосхилий і односхилий дах","Кут нахилу і звиси","Кількість листів","Висота коника"],"offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Як розрахувати площу двосхилого даху?","acceptedAnswer":{"@type":"Answer","text":"Довжина ската = половина ширини будинку / cos(кута) + звис. Площа = 2 × довжина ската × (довжина будинку + 2 звиси). Для будинку 10 × 8 м з кутом 30° і звисами 0,5 м: скат 5,12 м, площа 2 × 5,12 × 11 = 112,6 м²."}},{"@type":"Question","name":"Який кут нахилу даху обрати?","acceptedAnswer":{"@type":"Answer","text":"Для металочерепиці — від 14°, для профнастилу — від 8–12°, для бітумної черепиці — від 12°, для керамічної — від 22°. Найпоширеніші кути для приватних будинків — 25–40°: сніг сходить добре, а горище залишається придатним."}},{"@type":"Question","name":"Скільки листів металочерепиці потрібно?","acceptedAnswer":{"@type":"Answer","text":"Кількість листів у ряду = довжина ската вздовж будинку / корисна ширина листа (зазвичай 1,1 м для металочерепиці і 1,15 м для профнастилу). Листи замовляють довжиною на весь скат, тому кількість дорівнює кількості рядів на обох скатах."}},{"@type":"Question","name":"Навіщо запас 10%?","acceptedAnswer":{"@type":"Answer","text":"Запас покриває нахлести, підрізку біля вікон, ендов і труб та можливий брак. Для простих двосхилих дахів досить 5–10%, для складних багатосхилих — 15–20%."}},{"@type":"Question","name":"Як дізнатися висоту коника?","acceptedAnswer":{"@type":"Answer","text":"Висота коника над стінами = половина ширини будинку × tg(кута). Для ширини 8 м і кута 30° це 2,31 м. Знаючи висоту, можна оцінити, чи вийде житлова мансарда."}}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Головна","item":"https://calc-space.online/uk/"},{"@type":"ListItem","position":2,"name":"Будівництво","item":"https://calc-space.online/uk/construction/"},{"@type":"ListItem","position":3,"name":"Покрівля"}]}
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1a6eb5">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header-inner">
+    <a href="/uk/" class="logo" aria-label="Головна CalcSpace">Calc<span>Space</span></a>
+    <nav class="nav" id="mainNav">
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/finance/"><span class="dot" style="background:#1a6eb5"></span>Фінанси</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/finance/mortgage/">🏠 Іпотека</a>
+          <a href="/uk/finance/credit/">💳 Кредит</a>
+          <a href="/uk/finance/deposit/">🏦 Депозит</a>
+          <a href="/uk/finance/salary/">💵 Зарплата</a>
+          <a href="/uk/finance/vat/">🧾 ПДВ</a>
+          <a href="/uk/finance/fop/">🧑‍💼 Податки ФОП</a>
+          <a href="/uk/finance/customs/">🚗 Розмитнення авто</a>
+          <a href="/uk/finance/" class="dropdown-all">Усі фінансові →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/health/"><span class="dot" style="background:#c0392b"></span>Здоров'я</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/health/bmi/">⚖️ ІМТ</a>
+          <a href="/uk/health/calories/">🥗 Калорії</a>
+          <a href="/uk/health/weight/">📏 Ідеальна вага</a>
+          <a href="/uk/health/body-fat/">💪 Відсоток жиру</a>
+          <a href="/uk/health/pregnancy/">🤰 Вагітність</a>
+          <a href="/uk/health/ovulation/">🌸 Овуляція</a>
+          <a href="/uk/health/" class="dropdown-all">Усі медичні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/construction/" aria-current="true"><span class="dot" style="background:#d35400"></span>Будівництво</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/construction/tiles/">🏗️ Плитка</a>
+          <a href="/uk/construction/concrete/">🧱 Бетон</a>
+          <a href="/uk/construction/floor/">📐 Ламінат</a>
+          <a href="/uk/construction/wallpaper/">🖼️ Шпалери</a>
+          <a href="/uk/construction/plaster/">🪣 Штукатурка</a>
+          <a href="/uk/construction/drywall/">🧰 Гіпсокартон</a>
+          <a href="/uk/construction/" class="dropdown-all">Усі будівельні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/math/"><span class="dot" style="background:#6c3483"></span>Математика</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/math/percentage/">📊 Відсотки</a>
+          <a href="/uk/math/fractions/">➗ Дроби</a>
+          <a href="/uk/math/proportion/">⚖️ Пропорції</a>
+          <a href="/uk/math/quadratic/">🧮 Квадратні рівняння</a>
+          <a href="/uk/math/power/">⚡ Степені та корені</a>
+          <a href="/uk/math/" class="dropdown-all">Усі математичні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/converter/"><span class="dot" style="background:#0e7f6a"></span>Конвертери</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/converter/currency/">💱 Валюта (курс НБУ)</a>
+          <a href="/uk/converter/length/">📏 Довжина</a>
+          <a href="/uk/converter/weight/">⚖️ Вага</a>
+          <a href="/uk/converter/temperature/">🌡️ Температура</a>
+          <a href="/uk/converter/area/">📐 Площа</a>
+          <a href="/uk/converter/number-system/">💻 Системи числення</a>
+          <a href="/uk/converter/" class="dropdown-all">Усі конвертери →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/other/"><span class="dot" style="background:#7d6608"></span>Інші</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/other/fuel/">⛽ Витрата палива</a>
+          <a href="/uk/other/electricity/">⚡ Електроенергія</a>
+          <a href="/uk/other/date/">📅 Дати</a>
+          <a href="/uk/other/workdays/">🗓️ Робочі дні</a>
+          <a href="/uk/other/time/">⏱️ Калькулятор часу</a>
+          <a href="/uk/other/discount/">🏷️ Знижка</a>
+          <a href="/uk/other/" class="dropdown-all">Усі інші →</a>
+        </div></div>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switcher">
+        <button type="button" class="lang-current" aria-haspopup="true" aria-expanded="false" aria-label="Мова"><span class="lang-flag">🇺🇦</span>УКР<span class="arrow">▼</span></button>
+        <div class="lang-dropdown"><div class="lang-dropdown-inner">
+          <a class="lang-btn active" href="/uk/construction/roof/" hreflang="uk" lang="uk"><span class="lang-flag">🇺🇦</span> Українська <span class="lang-check">✓</span></a>
+          <a class="lang-btn" href="/ru/construction/roof/" hreflang="ru" lang="ru"><span class="lang-flag">🇷🇺</span> Русский</a>
+        </div></div>
+      </div>
+      <button type="button" class="burger" id="burger" aria-label="Меню" aria-controls="mainNav" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="breadcrumb-bar">
+  <nav class="breadcrumb">
+    <a href="/uk/">Головна</a><span class="sep">›</span>
+    <a href="/uk/construction/">Будівництво</a><span class="sep">›</span>
+    <span>Покрівля</span>
+  </nav>
+</div>
+<div style="background:linear-gradient(135deg,var(--construction-light),#fff);border-bottom:2px solid var(--construction-primary);padding:36px 24px 28px;">
+  <div style="max-width:1152px;margin:0 auto;">
+    <div style="font-size:44px;margin-bottom:10px;">🛖</div>
+    <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--construction-primary);margin-bottom:8px;">Калькулятор покрівлі</h1>
+    <p style="font-size:16px;color:var(--text-mid);max-width:620px;">Площа даху, довжина ската, висота коника і кількість листів покрівлі</p>
+  </div>
+</div>
+<main class="main">
+  <div class="calc-layout">
+    <div class="calc-card"><h2>Параметри</h2>
+      <div class="form-group"><label for="rType">Тип даху</label><select id="rType"><option value="gable" selected>Двосхилий</option><option value="shed">Односхилий</option></select></div>
+      <div class="form-group"><label for="rL">Довжина будинку вздовж коника (м)</label><input type="number" id="rL" value="10" min="0" step="any"></div>
+      <div class="form-group"><label for="rW">Ширина будинку (м)</label><input type="number" id="rW" value="8" min="0" step="any"></div>
+      <div class="form-group"><label for="rAng">Кут нахилу (°)</label><input type="number" id="rAng" value="30" min="1" max="75" step="1"></div>
+      <div class="form-group"><label for="rOver">Звис з кожного боку (м)</label><input type="number" id="rOver" value="0.5" min="0" max="2" step="0.05"></div>
+      <div class="form-group"><label for="rUw">Корисна ширина листа покрівлі (м)</label><input type="number" id="rUw" value="1.1" min="0.1" step="0.01"></div>
+      <div id="cErr" style="display:none;color:#c0392b;font-size:14px;margin:4px 0 12px;"></div>
+      <button class="calc-btn" style="background:linear-gradient(135deg,var(--construction-primary),var(--construction-accent))" onclick="calc()">Розрахувати покрівлю</button>
+    </div>
+    <div class="result-card"><h2>Результат</h2>
+      <div class="result-main" id="cResult" style="display:none;background:var(--construction-light);color:var(--construction-primary)">
+        <div class="result-label">Площа покрівлі</div>
+        <div class="result-value" id="rArea">—</div>
+      </div>
+      <div class="result-row"><span>Матеріалу з запасом 10%</span><span id="rMat">—</span></div>
+      <div class="result-row"><span>Довжина ската (із звисом)</span><span id="rSlope">—</span></div>
+      <div class="result-row"><span>Листів (довжиною на скат)</span><span id="rSheets">—</span></div>
+      <div class="result-row"><span>Висота коника над стінами</span><span id="rH">—</span></div>
+      <div class="result-row" id="rowRidge"><span>Довжина коника</span><span id="rRidge">—</span></div>
+
+    </div>
+  </div>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Часті запитання</h2>
+    <div class="faq-item">
+      <div class="faq-question">Як розрахувати площу двосхилого даху?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Довжина ската = половина ширини будинку / cos(кута) + звис. Площа = 2 × довжина ската × (довжина будинку + 2 звиси). Для будинку 10 × 8 м з кутом 30° і звисами 0,5 м: скат 5,12 м, площа 2 × 5,12 × 11 = 112,6 м².</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Який кут нахилу даху обрати?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Для металочерепиці — від 14°, для профнастилу — від 8–12°, для бітумної черепиці — від 12°, для керамічної — від 22°. Найпоширеніші кути для приватних будинків — 25–40°: сніг сходить добре, а горище залишається придатним.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Скільки листів металочерепиці потрібно?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Кількість листів у ряду = довжина ската вздовж будинку / корисна ширина листа (зазвичай 1,1 м для металочерепиці і 1,15 м для профнастилу). Листи замовляють довжиною на весь скат, тому кількість дорівнює кількості рядів на обох скатах.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Навіщо запас 10%?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Запас покриває нахлести, підрізку біля вікон, ендов і труб та можливий брак. Для простих двосхилих дахів досить 5–10%, для складних багатосхилих — 15–20%.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Як дізнатися висоту коника?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Висота коника над стінами = половина ширини будинку × tg(кута). Для ширини 8 м і кута 30° це 2,31 м. Знаючи висоту, можна оцінити, чи вийде житлова мансарда.</div>
+    </div>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Площа покрівлі будинку 10 × 8 м</h2>
+    <div style="overflow-x:auto;margin-bottom:16px">
+      <table style="width:100%;border-collapse:collapse;font-size:14px">
+        <thead><tr style="background:var(--construction-primary);color:#fff"><th style="padding:12px 16px;text-align:left">Кут нахилу</th><th style="padding:12px 16px;text-align:left">Довжина ската</th><th style="padding:12px 16px;text-align:left">Висота коника</th><th style="padding:12px 16px;text-align:left">Площа (звис 0,5 м)</th></tr></thead>
+        <tbody>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">20°</td><td style="padding:11px 16px">4,76 м</td><td style="padding:11px 16px">1,46 м</td><td style="padding:11px 16px">104,6 м²</td></tr>
+          <tr style="background:var(--bg-page)"><td style="padding:11px 16px;font-weight:700">30°</td><td style="padding:11px 16px">5,12 м</td><td style="padding:11px 16px">2,31 м</td><td style="padding:11px 16px">112,6 м²</td></tr>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">40°</td><td style="padding:11px 16px">5,72 м</td><td style="padding:11px 16px">3,36 м</td><td style="padding:11px 16px">125,9 м²</td></tr>
+          <tr style="background:var(--bg-page)"><td style="padding:11px 16px;font-weight:700">45°</td><td style="padding:11px 16px">6,16 м</td><td style="padding:11px 16px">4,00 м</td><td style="padding:11px 16px">135,5 м²</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Що ще врахувати</h2>
+    <p>Окрім покрівельного матеріалу, знадобляться гідро- або вітрозахисна мембрана (площа даху + 15% на нахлести), контррейка і лати, конькові та торцеві планки, водостічна система. Кількість лат залежить від кроку хвилі металочерепиці — найчастіше 35 см.</p>
+  </section>
+  <h2 class="section-title">Схожі калькулятори</h2>
+  <div class="related-grid" style="margin-bottom:48px;">
+    <a href="/uk/construction/area/" class="related-card">
+      <div class="related-icon">📐</div>
+      <div class="related-name">Площа приміщення</div>
+    </a>
+    <a href="/uk/construction/lumber/" class="related-card">
+      <div class="related-icon">🌲</div>
+      <div class="related-name">Кубатурник</div>
+    </a>
+    <a href="/uk/construction/metal/" class="related-card">
+      <div class="related-icon">🔩</div>
+      <div class="related-name">Вага металу</div>
+    </a>
+    <a href="/uk/math/triangle/" class="related-card">
+      <div class="related-icon">📐</div>
+      <div class="related-name">Трикутник</div>
+    </a>
+  </div>
+  <section class="seo-block page-meta">
+    <p class="page-updated">Оновлено: <time datetime="2026-12-17">17 грудня 2026</time> · Команда CalcSpace</p>
+  </section>
+</main>
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="logo">Calc<span>Space</span></div>
+        <p>Безкоштовні онлайн калькулятори для щоденних задач: фінанси, здоров'я, ремонт, навчання.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Популярні</h4>
+        <a href="/uk/converter/currency/">Валюта (курс НБУ)</a>
+        <a href="/uk/finance/mortgage/">Іпотека</a>
+        <a href="/uk/finance/salary/">Зарплата</a>
+        <a href="/uk/finance/fop/">Податки ФОП</a>
+        <a href="/uk/health/bmi/">ІМТ</a>
+        <a href="/uk/math/percentage/">Відсотки</a>
+        <a href="/uk/construction/tiles/">Плитка</a>
+      </div>
+      <div class="footer-col">
+        <h4>Категорії</h4>
+        <a href="/uk/finance/">Фінанси</a>
+        <a href="/uk/health/">Здоров'я</a>
+        <a href="/uk/construction/">Будівництво</a>
+        <a href="/uk/math/">Математика</a>
+        <a href="/uk/converter/">Конвертери</a>
+        <a href="/uk/other/">Інші</a>
+      </div>
+      <div class="footer-col">
+        <h4>Інформація</h4>
+        <a href="/uk/about/">Про нас</a>
+        <a href="/uk/contact/">Контакти</a>
+        <a href="/uk/privacy/">Конфіденційність</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CalcSpace. Усі права захищені.</span>
+      <div class="footer-langs"><a href="/uk/" hreflang="uk">🇺🇦 Українська</a><a href="/ru/" hreflang="ru">🇷🇺 Русский</a></div>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/main.js"></script>
+<script>
+var T={"err":"Вкажіть розміри будинку і кут.","m2":" м²","m":" м","pcs":" шт.","per":" на скат"};
+var LOC='uk-UA';
+function fmt(n,d){d=d||0;return Number(n).toLocaleString(LOC,{minimumFractionDigits:d,maximumFractionDigits:d});}
+function val(id){var e=document.getElementById(id);return e?parseFloat(String(e.value).replace(',','.')):NaN;}
+function setT(id,t){var e=document.getElementById(id);if(e)e.textContent=t;}
+function show(id,on){var e=document.getElementById(id);if(e)e.style.display=on?'':'none';}
+function err(msg){var e=document.getElementById('cErr');e.textContent=msg||'';e.style.display=msg?'block':'none';if(msg)document.getElementById('cResult').style.display='none';return !msg;}
+function done(){document.getElementById('cResult').style.display='block';}
+function gv(id){return document.getElementById(id).value;}
+
+function calc(){
+  var g=gv('rType')==='gable',L=val('rL'),W=val('rW'),a=val('rAng'),o=val('rOver')||0,uw=val('rUw');
+  show('rowRidge',g);
+  if(!(L>0)||!(W>0)||!(a>0&&a<90)||!(uw>0))return err(T.err);
+  err('');done();
+  var R=a*Math.PI/180,run=g?W/2:W,s=run/Math.cos(R)+(g?o:2*o),Lr=L+2*o,n=g?2:1,area=s*Lr*n,per=Math.ceil(Lr/uw);
+  setT('rArea',fmt(area,1)+T.m2);setT('rMat',fmt(area*1.1,1)+T.m2);setT('rSlope',fmt(s,2)+T.m);
+  setT('rSheets',per*n+T.pcs+(g?' ('+per+T.per+')':''));setT('rH',fmt(run*Math.tan(R),2)+T.m);setT('rRidge',fmt(Lr,2)+T.m);
+}
+</script>
+</body>
+</html>

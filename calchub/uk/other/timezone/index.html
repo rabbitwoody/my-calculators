@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Конвертер часових поясів — різниця в часі між містами</title>
+  <meta name="description" content="Дізнайтеся, котра година в Нью-Йорку, Лондоні, Варшаві чи Токіо, коли в Києві певний час. Різниця в часі між містами з урахуванням літнього часу.">
+  <link rel="canonical" href="https://calc-space.online/uk/other/timezone/">
+  <link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/other/timezone/">
+  <link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/other/timezone/">
+  <link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/other/timezone/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Конвертер часових поясів">
+  <meta property="og:description" content="Дізнайтеся, котра година в Нью-Йорку, Лондоні, Варшаві чи Токіо, коли в Києві певний час. Різниця в часі між містами з урахуванням літнього часу.">
+  <meta property="og:url" content="https://calc-space.online/uk/other/timezone/">
+  <meta property="og:site_name" content="CalcSpace">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://calc-space.online/assets/img/og/uk-other-timezone.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Конвертер часових поясів">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","dateModified":"2026-12-17","publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},"name":"Конвертер часових поясів","url":"https://calc-space.online/uk/other/timezone/","description":"Дізнайтеся, котра година в Нью-Йорку, Лондоні, Варшаві чи Токіо, коли в Києві певний час. Різниця в часі між містами з урахуванням літнього часу.","applicationCategory":"UtilitiesApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript","inLanguage":"uk","isAccessibleForFree":true,"featureList":["28 міст і UTC","Урахування літнього часу","Будь-яка дата","Час в усіх містах одразу"],"offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Яка різниця в часі між Києвом і Нью-Йорком?","acceptedAnswer":{"@type":"Answer","text":"Зазвичай 7 годин: Київ попереду. Коли в Києві 15:00, у Нью-Йорку 8:00. Кілька тижнів навесні та восени різниця становить 6 годин, бо США і Європа переходять на літній час у різні дати. Калькулятор враховує це автоматично."}},{"@type":"Question","name":"Яка різниця в часі між Києвом і Лондоном, Варшавою, Берліном?","acceptedAnswer":{"@type":"Answer","text":"Лондон відстає від Києва на 2 години, Варшава, Берлін, Прага, Париж і Рим — на 1 годину. Різниця зберігається цілий рік, бо всі ці країни переходять на літній час в один день."}},{"@type":"Question","name":"Чи враховується літній час?","acceptedAnswer":{"@type":"Answer","text":"Так. Калькулятор використовує базу часових поясів IANA, вбудовану у ваш браузер, — ту саму, що й смартфони та комп'ютери. Вона знає правила переходу на літній час для кожної країни на будь-яку дату."}},{"@type":"Question","name":"Що таке UTC?","acceptedAnswer":{"@type":"Answer","text":"UTC — всесвітній координований час, від якого відраховуються всі часові пояси. Наприклад, UTC+2 означає, що місцевий час на 2 години попереду UTC. Саме в UTC зазвичай вказують час авіарейсів, онлайн-подій і серверних логів."}},{"@type":"Question","name":"Як запланувати дзвінок з людьми в різних країнах?","acceptedAnswer":{"@type":"Answer","text":"Вкажіть зручний для вас час і подивіться список «Цей момент в інших містах». Для дзвінків між Європою та США найкраще підходить ранок у США — це вечір у Європі: 9:00 у Нью-Йорку — 16:00 у Києві."}}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Головна","item":"https://calc-space.online/uk/"},{"@type":"ListItem","position":2,"name":"Інші","item":"https://calc-space.online/uk/other/"},{"@type":"ListItem","position":3,"name":"Часові пояси"}]}
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1a6eb5">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header-inner">
+    <a href="/uk/" class="logo" aria-label="Головна CalcSpace">Calc<span>Space</span></a>
+    <nav class="nav" id="mainNav">
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/finance/"><span class="dot" style="background:#1a6eb5"></span>Фінанси</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/finance/mortgage/">🏠 Іпотека</a>
+          <a href="/uk/finance/credit/">💳 Кредит</a>
+          <a href="/uk/finance/deposit/">🏦 Депозит</a>
+          <a href="/uk/finance/salary/">💵 Зарплата</a>
+          <a href="/uk/finance/vat/">🧾 ПДВ</a>
+          <a href="/uk/finance/fop/">🧑‍💼 Податки ФОП</a>
+          <a href="/uk/finance/customs/">🚗 Розмитнення авто</a>
+          <a href="/uk/finance/" class="dropdown-all">Усі фінансові →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/health/"><span class="dot" style="background:#c0392b"></span>Здоров'я</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/health/bmi/">⚖️ ІМТ</a>
+          <a href="/uk/health/calories/">🥗 Калорії</a>
+          <a href="/uk/health/weight/">📏 Ідеальна вага</a>
+          <a href="/uk/health/body-fat/">💪 Відсоток жиру</a>
+          <a href="/uk/health/pregnancy/">🤰 Вагітність</a>
+          <a href="/uk/health/ovulation/">🌸 Овуляція</a>
+          <a href="/uk/health/" class="dropdown-all">Усі медичні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/construction/"><span class="dot" style="background:#d35400"></span>Будівництво</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/construction/tiles/">🏗️ Плитка</a>
+          <a href="/uk/construction/concrete/">🧱 Бетон</a>
+          <a href="/uk/construction/floor/">📐 Ламінат</a>
+          <a href="/uk/construction/wallpaper/">🖼️ Шпалери</a>
+          <a href="/uk/construction/plaster/">🪣 Штукатурка</a>
+          <a href="/uk/construction/drywall/">🧰 Гіпсокартон</a>
+          <a href="/uk/construction/" class="dropdown-all">Усі будівельні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/math/"><span class="dot" style="background:#6c3483"></span>Математика</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/math/percentage/">📊 Відсотки</a>
+          <a href="/uk/math/fractions/">➗ Дроби</a>
+          <a href="/uk/math/proportion/">⚖️ Пропорції</a>
+          <a href="/uk/math/quadratic/">🧮 Квадратні рівняння</a>
+          <a href="/uk/math/power/">⚡ Степені та корені</a>
+          <a href="/uk/math/" class="dropdown-all">Усі математичні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/converter/"><span class="dot" style="background:#0e7f6a"></span>Конвертери</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/converter/currency/">💱 Валюта (курс НБУ)</a>
+          <a href="/uk/converter/length/">📏 Довжина</a>
+          <a href="/uk/converter/weight/">⚖️ Вага</a>
+          <a href="/uk/converter/temperature/">🌡️ Температура</a>
+          <a href="/uk/converter/area/">📐 Площа</a>
+          <a href="/uk/converter/number-system/">💻 Системи числення</a>
+          <a href="/uk/converter/" class="dropdown-all">Усі конвертери →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/other/" aria-current="true"><span class="dot" style="background:#7d6608"></span>Інші</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/other/fuel/">⛽ Витрата палива</a>
+          <a href="/uk/other/electricity/">⚡ Електроенергія</a>
+          <a href="/uk/other/date/">📅 Дати</a>
+          <a href="/uk/other/workdays/">🗓️ Робочі дні</a>
+          <a href="/uk/other/time/">⏱️ Калькулятор часу</a>
+          <a href="/uk/other/discount/">🏷️ Знижка</a>
+          <a href="/uk/other/" class="dropdown-all">Усі інші →</a>
+        </div></div>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switcher">
+        <button type="button" class="lang-current" aria-haspopup="true" aria-expanded="false" aria-label="Мова"><span class="lang-flag">🇺🇦</span>УКР<span class="arrow">▼</span></button>
+        <div class="lang-dropdown"><div class="lang-dropdown-inner">
+          <a class="lang-btn active" href="/uk/other/timezone/" hreflang="uk" lang="uk"><span class="lang-flag">🇺🇦</span> Українська <span class="lang-check">✓</span></a>
+          <a class="lang-btn" href="/ru/other/timezone/" hreflang="ru" lang="ru"><span class="lang-flag">🇷🇺</span> Русский</a>
+        </div></div>
+      </div>
+      <button type="button" class="burger" id="burger" aria-label="Меню" aria-controls="mainNav" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="breadcrumb-bar">
+  <nav class="breadcrumb">
+    <a href="/uk/">Головна</a><span class="sep">›</span>
+    <a href="/uk/other/">Інші</a><span class="sep">›</span>
+    <span>Часові пояси</span>
+  </nav>
+</div>
+<div style="background:linear-gradient(135deg,var(--other-light),#fff);border-bottom:2px solid var(--other-primary);padding:36px 24px 28px;">
+  <div style="max-width:1152px;margin:0 auto;">
+    <div style="font-size:44px;margin-bottom:10px;">🌐</div>
+    <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--other-primary);margin-bottom:8px;">Конвертер часових поясів</h1>
+    <p style="font-size:16px;color:var(--text-mid);max-width:620px;">Котра година в іншому місті і яка різниця в часі — з урахуванням літнього часу</p>
+  </div>
+</div>
+<main class="main">
+  <div class="calc-layout">
+    <div class="calc-card"><h2>Параметри</h2>
+      <div class="form-group"><label for="zFrom">Місто, звідки</label><select id="zFrom"><option value="Europe/Kiev" selected>Київ</option><option value="Europe/Warsaw">Варшава</option><option value="Europe/Prague">Прага</option><option value="Europe/Berlin">Берлін</option><option value="Europe/Paris">Париж</option><option value="Europe/Rome">Рим</option><option value="Europe/Madrid">Мадрид</option><option value="Europe/London">Лондон</option><option value="Europe/Lisbon">Лісабон</option><option value="Europe/Istanbul">Стамбул</option><option value="Asia/Jerusalem">Тель-Авів</option><option value="Africa/Cairo">Каїр</option><option value="Asia/Tbilisi">Тбілісі</option><option value="Asia/Dubai">Дубай</option><option value="Asia/Kolkata">Делі</option><option value="Asia/Bangkok">Бангкок</option><option value="Asia/Shanghai">Пекін</option><option value="Asia/Seoul">Сеул</option><option value="Asia/Tokyo">Токіо</option><option value="Australia/Sydney">Сідней</option><option value="America/New_York">Нью-Йорк</option><option value="America/Toronto">Торонто</option><option value="America/Chicago">Чикаго</option><option value="America/Denver">Денвер</option><option value="America/Los_Angeles">Лос-Анджелес</option><option value="America/Vancouver">Ванкувер</option><option value="America/Sao_Paulo">Сан-Паулу</option><option value="UTC">UTC (всесвітній час)</option></select></div>
+      <div class="form-group"><label for="zDate">Дата</label><input type="date" id="zDate"></div>
+      <div class="form-group"><label for="zTime">Час</label><input type="time" id="zTime" value="12:00" ></div>
+      <div class="form-group"><label for="zTo">Місто, куди</label><select id="zTo"><option value="Europe/Kiev">Київ</option><option value="Europe/Warsaw">Варшава</option><option value="Europe/Prague">Прага</option><option value="Europe/Berlin">Берлін</option><option value="Europe/Paris">Париж</option><option value="Europe/Rome">Рим</option><option value="Europe/Madrid">Мадрид</option><option value="Europe/London">Лондон</option><option value="Europe/Lisbon">Лісабон</option><option value="Europe/Istanbul">Стамбул</option><option value="Asia/Jerusalem">Тель-Авів</option><option value="Africa/Cairo">Каїр</option><option value="Asia/Tbilisi">Тбілісі</option><option value="Asia/Dubai">Дубай</option><option value="Asia/Kolkata">Делі</option><option value="Asia/Bangkok">Бангкок</option><option value="Asia/Shanghai">Пекін</option><option value="Asia/Seoul">Сеул</option><option value="Asia/Tokyo">Токіо</option><option value="Australia/Sydney">Сідней</option><option value="America/New_York" selected>Нью-Йорк</option><option value="America/Toronto">Торонто</option><option value="America/Chicago">Чикаго</option><option value="America/Denver">Денвер</option><option value="America/Los_Angeles">Лос-Анджелес</option><option value="America/Vancouver">Ванкувер</option><option value="America/Sao_Paulo">Сан-Паулу</option><option value="UTC">UTC (всесвітній час)</option></select></div>
+      <div id="cErr" style="display:none;color:#c0392b;font-size:14px;margin:4px 0 12px;"></div>
+      <button class="calc-btn" style="background:linear-gradient(135deg,var(--other-primary),var(--other-accent))" onclick="calc()">Перевести час</button>
+    </div>
+    <div class="result-card"><h2>Результат</h2>
+      <div class="result-main" id="cResult" style="display:none;background:var(--other-light);color:var(--other-primary)">
+        <div class="result-label">Час у місті призначення</div>
+        <div class="result-value" id="zRes">—</div>
+      </div>
+      <div class="result-row"><span>Різниця в часі</span><span id="zDiff">—</span></div>
+      <div class="result-row"><span>Часовий пояс звідки</span><span id="zOffA">—</span></div>
+      <div class="result-row"><span>Часовий пояс куди</span><span id="zOffB">—</span></div>
+      <div id="zList" style="margin-top:16px;font-size:14px;"></div>
+    </div>
+  </div>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Часті запитання</h2>
+    <div class="faq-item">
+      <div class="faq-question">Яка різниця в часі між Києвом і Нью-Йорком?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Зазвичай 7 годин: Київ попереду. Коли в Києві 15:00, у Нью-Йорку 8:00. Кілька тижнів навесні та восени різниця становить 6 годин, бо США і Європа переходять на літній час у різні дати. Калькулятор враховує це автоматично.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Яка різниця в часі між Києвом і Лондоном, Варшавою, Берліном?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Лондон відстає від Києва на 2 години, Варшава, Берлін, Прага, Париж і Рим — на 1 годину. Різниця зберігається цілий рік, бо всі ці країни переходять на літній час в один день.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Чи враховується літній час?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Так. Калькулятор використовує базу часових поясів IANA, вбудовану у ваш браузер, — ту саму, що й смартфони та комп'ютери. Вона знає правила переходу на літній час для кожної країни на будь-яку дату.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Що таке UTC?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">UTC — всесвітній координований час, від якого відраховуються всі часові пояси. Наприклад, UTC+2 означає, що місцевий час на 2 години попереду UTC. Саме в UTC зазвичай вказують час авіарейсів, онлайн-подій і серверних логів.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Як запланувати дзвінок з людьми в різних країнах?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Вкажіть зручний для вас час і подивіться список «Цей момент в інших містах». Для дзвінків між Європою та США найкраще підходить ранок у США — це вечір у Європі: 9:00 у Нью-Йорку — 16:00 у Києві.</div>
+    </div>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Різниця в часі з Києвом</h2>
+    <div style="overflow-x:auto;margin-bottom:16px">
+      <table style="width:100%;border-collapse:collapse;font-size:14px">
+        <thead><tr style="background:var(--other-primary);color:#fff"><th style="padding:12px 16px;text-align:left">Місто</th><th style="padding:12px 16px;text-align:left">Різниця</th><th style="padding:12px 16px;text-align:left">Коли в Києві 12:00</th></tr></thead>
+        <tbody>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">Варшава, Берлін, Париж</td><td style="padding:11px 16px">−1 год</td><td style="padding:11px 16px">11:00</td></tr>
+          <tr style="background:var(--bg-page)"><td style="padding:11px 16px;font-weight:700">Лондон, Лісабон</td><td style="padding:11px 16px">−2 год</td><td style="padding:11px 16px">10:00</td></tr>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">Нью-Йорк, Торонто</td><td style="padding:11px 16px">−7 год</td><td style="padding:11px 16px">05:00</td></tr>
+          <tr style="background:var(--bg-page)"><td style="padding:11px 16px;font-weight:700">Лос-Анджелес</td><td style="padding:11px 16px">−10 год</td><td style="padding:11px 16px">02:00</td></tr>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">Дубай</td><td style="padding:11px 16px">+2 год</td><td style="padding:11px 16px">14:00</td></tr>
+          <tr style="background:var(--bg-page)"><td style="padding:11px 16px;font-weight:700">Пекін</td><td style="padding:11px 16px">+6 год</td><td style="padding:11px 16px">18:00</td></tr>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">Токіо</td><td style="padding:11px 16px">+7 год</td><td style="padding:11px 16px">19:00</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:14px;color:var(--text-light)">Типова різниця для зими. Коли країни переходять на літній час у різні дати, вона може тимчасово змінюватися на годину — точне значення для вашої дати покаже калькулятор.</p>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Як працює калькулятор</h2>
+    <p>Ви вказуєте місто, дату і час. Калькулятор переводить цей момент у всесвітній час UTC з урахуванням правил літнього часу для обраної дати, а потім показує, скільки буде на годиннику в місті призначення та в інших популярних містах.</p>
+  </section>
+  <h2 class="section-title">Схожі калькулятори</h2>
+  <div class="related-grid" style="margin-bottom:48px;">
+    <a href="/uk/other/time/" class="related-card">
+      <div class="related-icon">⏱️</div>
+      <div class="related-name">Калькулятор часу</div>
+    </a>
+    <a href="/uk/other/date/" class="related-card">
+      <div class="related-icon">📅</div>
+      <div class="related-name">Різниця дат</div>
+    </a>
+    <a href="/uk/other/workdays/" class="related-card">
+      <div class="related-icon">🗓️</div>
+      <div class="related-name">Робочі дні</div>
+    </a>
+    <a href="/uk/converter/time/" class="related-card">
+      <div class="related-icon">⏰</div>
+      <div class="related-name">Конвертер часу</div>
+    </a>
+  </div>
+  <section class="seo-block page-meta">
+    <p class="page-updated">Оновлено: <time datetime="2026-12-17">17 грудня 2026</time> · Команда CalcSpace</p>
+    <h3>Джерела та методика</h3>
+    <ul>
+      <li>Часові пояси та переходи на літній час — база IANA Time Zone Database, вбудована у ваш браузер</li>
+    </ul>
+  </section>
+</main>
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="logo">Calc<span>Space</span></div>
+        <p>Безкоштовні онлайн калькулятори для щоденних задач: фінанси, здоров'я, ремонт, навчання.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Популярні</h4>
+        <a href="/uk/converter/currency/">Валюта (курс НБУ)</a>
+        <a href="/uk/finance/mortgage/">Іпотека</a>
+        <a href="/uk/finance/salary/">Зарплата</a>
+        <a href="/uk/finance/fop/">Податки ФОП</a>
+        <a href="/uk/health/bmi/">ІМТ</a>
+        <a href="/uk/math/percentage/">Відсотки</a>
+        <a href="/uk/construction/tiles/">Плитка</a>
+      </div>
+      <div class="footer-col">
+        <h4>Категорії</h4>
+        <a href="/uk/finance/">Фінанси</a>
+        <a href="/uk/health/">Здоров'я</a>
+        <a href="/uk/construction/">Будівництво</a>
+        <a href="/uk/math/">Математика</a>
+        <a href="/uk/converter/">Конвертери</a>
+        <a href="/uk/other/">Інші</a>
+      </div>
+      <div class="footer-col">
+        <h4>Інформація</h4>
+        <a href="/uk/about/">Про нас</a>
+        <a href="/uk/contact/">Контакти</a>
+        <a href="/uk/privacy/">Конфіденційність</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CalcSpace. Усі права захищені.</span>
+      <div class="footer-langs"><a href="/uk/" hreflang="uk">🇺🇦 Українська</a><a href="/ru/" hreflang="ru">🇷🇺 Русский</a></div>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/main.js"></script>
+<script>
+var T={"err":"Вкажіть дату і час.","h":" год","m":" хв","same":"однаковий час","ahead":" (попереду)","behind":" (позаду)","all":"Цей момент в інших містах:","C":{"Europe/Kiev":"Київ","Europe/Warsaw":"Варшава","Europe/Prague":"Прага","Europe/Berlin":"Берлін","Europe/Paris":"Париж","Europe/Rome":"Рим","Europe/Madrid":"Мадрид","Europe/London":"Лондон","Europe/Lisbon":"Лісабон","Europe/Istanbul":"Стамбул","Asia/Jerusalem":"Тель-Авів","Africa/Cairo":"Каїр","Asia/Tbilisi":"Тбілісі","Asia/Dubai":"Дубай","Asia/Kolkata":"Делі","Asia/Bangkok":"Бангкок","Asia/Shanghai":"Пекін","Asia/Seoul":"Сеул","Asia/Tokyo":"Токіо","Australia/Sydney":"Сідней","America/New_York":"Нью-Йорк","America/Toronto":"Торонто","America/Chicago":"Чикаго","America/Denver":"Денвер","America/Los_Angeles":"Лос-Анджелес","America/Vancouver":"Ванкувер","America/Sao_Paulo":"Сан-Паулу","UTC":"UTC (всесвітній час)"}};
+var LOC='uk-UA';
+function fmt(n,d){d=d||0;return Number(n).toLocaleString(LOC,{minimumFractionDigits:d,maximumFractionDigits:d});}
+function val(id){var e=document.getElementById(id);return e?parseFloat(String(e.value).replace(',','.')):NaN;}
+function setT(id,t){var e=document.getElementById(id);if(e)e.textContent=t;}
+function show(id,on){var e=document.getElementById(id);if(e)e.style.display=on?'':'none';}
+function err(msg){var e=document.getElementById('cErr');e.textContent=msg||'';e.style.display=msg?'block':'none';if(msg)document.getElementById('cResult').style.display='none';return !msg;}
+function done(){document.getElementById('cResult').style.display='block';}
+function gv(id){return document.getElementById(id).value;}
+
+var DTF={};
+function off(tz,t){var f=DTF[tz]||(DTF[tz]=new Intl.DateTimeFormat('en-US',{timeZone:tz,hourCycle:'h23',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit'}));
+  var p={};f.formatToParts(new Date(t)).forEach(function(x){p[x.type]=x.value;});
+  return Date.UTC(+p.year,+p.month-1,+p.day,(+p.hour)%24,+p.minute,+p.second)-Math.floor(t/1000)*1000;}
+function utcs(o){var s=o<0?'−':'+',a=Math.abs(o)/60000,h=Math.floor(a/60),m=a%60;return 'UTC'+s+h+(m?':'+('0'+m).slice(-2):'');}
+function hm(ms){var s=ms<0?'−':'+',a=Math.abs(ms)/60000,h=Math.floor(a/60),m=a%60;return s+h+T.h+(m?' '+m+T.m:'');}
+function show_(tz,t){return new Intl.DateTimeFormat(LOC,{timeZone:tz,weekday:'short',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'}).format(new Date(t));}
+function calc(){
+  var A=gv('zFrom'),B=gv('zTo'),de=document.getElementById('zDate');
+  if(!de.value){var p={};new Intl.DateTimeFormat('en-US',{timeZone:A,year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value;});de.value=p.year+'-'+p.month+'-'+p.day;}
+  var d=de.value.split('-'),tm=gv('zTime').split(':');
+  if(d.length!==3||tm.length<2||isNaN(+tm[0]))return err(T.err);
+  err('');done();
+  var g=Date.UTC(+d[0],+d[1]-1,+d[2],+tm[0],+tm[1]),t=g-off(A,g);t=g-off(A,t);
+  var oa=off(A,t),ob=off(B,t),df=ob-oa;
+  setT('zRes',show_(B,t));
+  setT('zDiff',df===0?T.same:hm(df)+(df>0?T.ahead:T.behind));
+  setT('zOffA',T.C[A]+': '+utcs(oa));setT('zOffB',T.C[B]+': '+utcs(ob));
+  var rows=Object.keys(T.C).map(function(k){return [off(k,t),k];}).sort(function(x,y){return x[0]-y[0];});
+  var h='<div style="font-weight:600;margin-bottom:6px;">'+T.all+'</div>';
+  rows.forEach(function(r){h+='<div class="result-row"><span>'+T.C[r[1]]+' <span style="color:var(--text-light)">'+utcs(r[0])+'</span></span><span>'+show_(r[1],t)+'</span></div>';});
+  document.getElementById('zList').innerHTML=h;
+}
+</script>
+</body>
+</html>
