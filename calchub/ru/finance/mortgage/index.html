@@ -3,8 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ипотечный калькулятор онлайн — платёж по ипотеке | CalcSpace</title>
-  <meta name="description" content="Рассчитайте ежемесячный платёж, переплату и график выплат по ипотеке. Программа єОселя 3-7%. Аннуитет и дифференцированный платёж.">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MZZGBCQ4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <title>Калькулятор ипотеки онлайн — рассчитать платёж | CalcSpace</title>
+  <meta name="description" content="Калькулятор ипотеки онлайн: расчёт кредита на жильё с первым взносом — ежемесячный платёж, переплата и график выплат. Программа єОселя 3–7%.">
   <link rel="canonical" href="https://calc-space.online/ru/finance/mortgage/">
   <link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/finance/mortgage/">
   <link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/finance/mortgage/">
@@ -20,7 +26,7 @@
   <meta property="og:image:alt" content="Ипотечный калькулятор онлайн">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"WebApplication", "dateModified":"2026-12-16", "publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},"name":"Ипотечный калькулятор онлайн",
+  {"@context":"https://schema.org","@type":"WebApplication", "dateModified":"2026-12-17", "publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},"name":"Ипотечный калькулятор онлайн",
   "url":"https://calc-space.online/ru/finance/mortgage/",
   "applicationCategory":"FinanceApplication","inLanguage":"ru",
   "isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0"}}
@@ -150,7 +156,7 @@
 <div style="background:linear-gradient(135deg,var(--finance-light),#fff);border-bottom:2px solid var(--finance-primary);padding:36px 24px 28px;">
   <div style="max-width:1152px;margin:0 auto;">
     <div style="font-size:44px;margin-bottom:10px;">🏠</div>
-    <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--finance-primary);margin-bottom:8px;">Ипотечный калькулятор онлайн</h1>
+    <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--finance-primary);margin-bottom:8px;">Калькулятор ипотеки онлайн</h1>
     <p style="font-size:16px;color:var(--text-mid);max-width:580px;">Рассчитайте ежемесячный платёж, переплату и график выплат по ипотеке</p>
   </div>
 </div>
@@ -161,33 +167,39 @@
     <div class="calc-card">
       <h2>Параметры ипотеки</h2>
       <div class="form-group">
-        <label>Сумма кредита (₴)</label>
-        <input type="number" id="mAmount" value="2000000" min="10000">
+        <label for="mPrice">Стоимость жилья (₴)</label>
+        <input type="number" id="mPrice" value="2500000" min="10000">
       </div>
       <div class="form-group">
-        <label>Процентная ставка (% годовых)</label>
+        <label for="mDown">Первый взнос (%)</label>
+        <input type="number" id="mDown" value="20" min="0" max="99" step="1">
+      </div>
+      <div class="form-group">
+        <label for="mRate">Процентная ставка (% годовых)</label>
         <input type="number" id="mRate" value="15" min="0.1" max="100" step="0.1">
       </div>
       <div class="form-group">
-        <label>Срок кредита (лет)</label>
+        <label for="mTerm">Срок кредита (лет)</label>
         <input type="number" id="mTerm" value="20" min="1" max="30">
       </div>
       <div class="form-group">
-        <label>Тип платежа</label>
+        <label for="mType">Тип платежа</label>
         <select id="mType">
           <option value="annuity">Аннуитетный (одинаковые каждый месяц)</option>
           <option value="diff">Дифференцированный (уменьшаются)</option>
         </select>
       </div>
+      <div id="mError" style="display:none;color:#c0392b;font-size:14px;margin-top:4px;"></div>
       <button class="calc-btn calc-btn-finance" onclick="calcMortgage()">Рассчитать ипотеку</button>
     </div>
 
     <div class="result-card">
       <h2>Результат расчёта</h2>
       <div class="result-main result-finance" id="mResult" style="display:none">
-        <div class="result-label">Ежемесячный платёж</div>
+        <div class="result-label" id="mMonthlyLabel">Ежемесячный платёж</div>
         <div class="result-value" id="mMonthly">—</div>
       </div>
+      <div class="result-row" id="rowMDown"><span>Первый взнос</span><span id="mDownRes">—</span></div>
       <div class="result-row"><span>Сумма кредита</span><span id="mAmountRes">—</span></div>
       <div class="result-row"><span>Общая сумма выплат</span><span id="mTotal">—</span></div>
       <div class="result-row"><span>Переплата</span><span id="mOver" style="color:var(--health-primary)">—</span></div>
@@ -381,7 +393,7 @@
     <a href="/ru/finance/investment/" class="related-card"><div class="related-icon">📈</div><div class="related-name">Калькулятор инвестиций</div></a>
   </div>
   <section class="seo-block page-meta">
-    <p class="page-updated">Обновлено: <time datetime="2026-12-16">16 декабря 2026</time> · Команда CalcSpace</p>
+    <p class="page-updated">Обновлено: <time datetime="2026-12-17">17 декабря 2026</time> · Команда CalcSpace</p>
     <h3>Источники и методика</h3>
     <ul>
       <li>Стандартные формулы аннуитетного и дифференцированного платежа</li>
@@ -431,17 +443,39 @@
 </footer>
 <script src="/assets/js/main.js"></script>
 <script>
+function plRu(n, f1, f2, f5) {
+  var a = n % 10, b = n % 100;
+  if (b >= 11 && b <= 14) return f5;
+  if (a === 1) return f1;
+  if (a >= 2 && a <= 4) return f2;
+  return f5;
+}
 function calcMortgage() {
-  var amount = parseFloat(document.getElementById('mAmount').value) || 0;
-  var rate = parseFloat(document.getElementById('mRate').value) || 0;
-  var term = parseFloat(document.getElementById('mTerm').value) || 0;
+  var errEl = document.getElementById('mError');
+  errEl.style.display = 'none';
+  errEl.textContent = '';
+  var price = parseFloat(document.getElementById('mPrice').value);
+  var downPct = parseFloat(document.getElementById('mDown').value) || 0;
+  var rate = parseFloat(document.getElementById('mRate').value);
+  var term = parseFloat(document.getElementById('mTerm').value);
   var type = document.getElementById('mType').value;
-  if (!amount || !rate || !term) { alert('Заполните все поля'); return; }
-  var months = term * 12;
+  if (downPct < 0 || downPct >= 100) {
+    errEl.textContent = 'Первый взнос должен быть от 0 до 99% стоимости жилья.';
+    errEl.style.display = 'block';
+    return;
+  }
+  var down = price * downPct / 100;
+  var amount = price - down;
+  if (!(amount > 0) || !(rate > 0) || !(term > 0)) {
+    errEl.textContent = 'Заполните все поля корректными значениями: стоимость, ставка и срок должны быть больше нуля.';
+    errEl.style.display = 'block';
+    return;
+  }
+  var months = Math.round(term * 12);
   var r = rate / 100 / 12;
   var monthly, total;
   if (type === 'annuity') {
-    monthly = amount * (r * Math.pow(1+r,months)) / (Math.pow(1+r,months) - 1);
+    monthly = amount * (r * Math.pow(1 + r, months)) / (Math.pow(1 + r, months) - 1);
     total = monthly * months;
   } else {
     var principal = amount / months;
@@ -449,14 +483,17 @@ function calcMortgage() {
     total = amount + (amount * r * (months + 1) / 2);
   }
   var over = total - amount;
-  var yrs = Math.floor(term);
-  var yrLabel = 'л.';
+  var yrs = Math.floor(months / 12), ml = months % 12;
+  var termText = yrs + ' ' + plRu(yrs, 'год', 'года', 'лет') + (ml ? ' ' + ml + ' ' + plRu(ml, 'месяц', 'месяца', 'месяцев') : '');
   document.getElementById('mResult').style.display = 'block';
+  document.getElementById('mMonthlyLabel').textContent = type === 'annuity' ? 'Ежемесячный платёж' : 'Первый платёж (наибольший)';
   document.getElementById('mMonthly').textContent = formatNumber(monthly) + ' ₴';
+  document.getElementById('rowMDown').style.display = down > 0 ? '' : 'none';
+  document.getElementById('mDownRes').textContent = formatNumber(down) + ' ₴ (' + downPct + '%)';
   document.getElementById('mAmountRes').textContent = formatNumber(amount) + ' ₴';
   document.getElementById('mTotal').textContent = formatNumber(total) + ' ₴';
   document.getElementById('mOver').textContent = formatNumber(over) + ' ₴';
-  document.getElementById('mTermRes').textContent = yrs + ' ' + yrLabel;
+  document.getElementById('mTermRes').textContent = termText;
   buildSchedule(amount, r, months, type);
   document.getElementById('mScheduleSection').style.display = 'block';
 }

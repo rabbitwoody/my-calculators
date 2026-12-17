@@ -3,8 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Іпотечний калькулятор онлайн — платіж по іпотеці | CalcSpace</title>
-  <meta name="description" content="Іпотечний калькулятор онлайн: розрахуйте щомісячний платіж, переплату та графік виплат. Програма єОселя 3-7%. Ануїтет vs диференційований платіж. Безкоштовно.">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MZZGBCQ4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <title>Іпотечний калькулятор онлайн — кредит на житло | CalcSpace</title>
+  <meta name="description" content="Іпотечний калькулятор онлайн: розрахунок кредиту на житло з першим внеском — щомісячний платіж, переплата і графік виплат. Програма єОселя 3–7%.">
   <link rel="canonical" href="https://calc-space.online/uk/finance/mortgage/">
   <link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/finance/mortgage/">
   <link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/finance/mortgage/">
@@ -21,7 +27,7 @@
   <meta property="og:site_name" content="CalcSpace">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"WebApplication", "dateModified":"2026-12-16", "publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},"name":"Іпотечний калькулятор онлайн",
+  {"@context":"https://schema.org","@type":"WebApplication", "dateModified":"2026-12-17", "publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},"name":"Іпотечний калькулятор онлайн",
   "url":"https://calc-space.online/uk/finance/mortgage/",
   "applicationCategory":"FinanceApplication","inLanguage":"uk",
   "isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0"}}
@@ -151,7 +157,7 @@
 <div style="background:linear-gradient(135deg,var(--finance-light),#fff);border-bottom:2px solid var(--finance-primary);padding:36px 24px 28px;">
   <div style="max-width:1152px;margin:0 auto;">
     <div style="font-size:44px;margin-bottom:10px;">🏠</div>
-    <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--finance-primary);margin-bottom:8px;">Іпотечний калькулятор онлайн</h1>
+    <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--finance-primary);margin-bottom:8px;">Іпотечний калькулятор — кредит на житло</h1>
     <p style="font-size:16px;color:var(--text-mid);max-width:580px;">Розрахуйте щомісячний платіж, переплату та графік виплат по іпотеці</p>
   </div>
 </div>
@@ -162,8 +168,12 @@
     <div class="calc-card">
       <h2>Параметри іпотеки</h2>
       <div class="form-group">
-        <label for="mAmount">Сума кредиту (₴)</label>
-        <input type="number" id="mAmount" value="2000000" min="10000">
+        <label for="mPrice">Вартість житла (₴)</label>
+        <input type="number" id="mPrice" value="2500000" min="10000">
+      </div>
+      <div class="form-group">
+        <label for="mDown">Перший внесок (%)</label>
+        <input type="number" id="mDown" value="20" min="0" max="99" step="1">
       </div>
       <div class="form-group">
         <label for="mRate">Відсоткова ставка (% річних)</label>
@@ -190,6 +200,7 @@
         <div class="result-label" id="mMonthlyLabel">Щомісячний платіж</div>
         <div class="result-value" id="mMonthly">—</div>
       </div>
+      <div class="result-row" id="rowMDown"><span>Перший внесок</span><span id="mDownRes">—</span></div>
       <div class="result-row"><span>Сума кредиту</span><span id="mAmountRes">—</span></div>
       <div class="result-row"><span>Загальна сума виплат</span><span id="mTotal">—</span></div>
       <div class="result-row"><span>Переплата</span><span id="mOver" style="color:var(--health-primary)">—</span></div>
@@ -384,7 +395,7 @@
     <a href="/uk/finance/investment/" class="related-card"><div class="related-icon">📈</div><div class="related-name">Калькулятор інвестицій</div></a>
   </div>
   <section class="seo-block page-meta">
-    <p class="page-updated">Оновлено: <time datetime="2026-12-16">16 грудня 2026</time> · Команда CalcSpace</p>
+    <p class="page-updated">Оновлено: <time datetime="2026-12-17">17 грудня 2026</time> · Команда CalcSpace</p>
     <h3>Джерела та методика</h3>
     <ul>
       <li>Стандартні формули ануїтетного та диференційованого платежу</li>
@@ -439,13 +450,21 @@ function calcMortgage() {
   errEl.style.display = 'none';
   errEl.textContent = '';
 
-  var amount = parseFloat(document.getElementById('mAmount').value);
+  var price = parseFloat(document.getElementById('mPrice').value);
+  var downPct = parseFloat(document.getElementById('mDown').value) || 0;
+  if (downPct < 0 || downPct >= 100) {
+    errEl.textContent = 'Перший внесок має бути від 0 до 99% вартості житла.';
+    errEl.style.display = 'block';
+    return;
+  }
+  var down = price * downPct / 100;
+  var amount = price - down;
   var rate = parseFloat(document.getElementById('mRate').value);
   var term = parseFloat(document.getElementById('mTerm').value);
   var type = document.getElementById('mType').value;
 
   if (!(amount > 0) || !(rate > 0) || !(term > 0)) {
-    errEl.textContent = 'Заповніть усі поля коректними значеннями: сума, ставка та строк мають бути більше нуля.';
+    errEl.textContent = 'Заповніть усі поля коректними значеннями: вартість, ставка та строк мають бути більше нуля.';
     errEl.style.display = 'block';
     return;
   }
@@ -473,6 +492,8 @@ function calcMortgage() {
   document.getElementById('mMonthlyLabel').textContent = type === 'annuity' ? 'Щомісячний платіж' : 'Перший платіж (найбільший)';
   document.getElementById('mMonthly').textContent = formatNumber(monthly) + ' ₴';
   document.getElementById('mAmountRes').textContent = formatNumber(amount) + ' ₴';
+  document.getElementById('rowMDown').style.display = down > 0 ? '' : 'none';
+  document.getElementById('mDownRes').textContent = formatNumber(down) + ' ₴ (' + downPct + '%)';
   document.getElementById('mTotal').textContent = formatNumber(total) + ' ₴';
   document.getElementById('mOver').textContent = formatNumber(over) + ' ₴';
   document.getElementById('mTermRes').textContent = termText;

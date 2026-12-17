@@ -3,8 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Калькулятор депозита онлайн — доход от вклада | CalcSpace</title>
-  <meta name="description" content="Калькулятор депозита онлайн: рассчитайте доход от вклада с капитализацией. Ставки депозитов в Украине 2026. Бесплатно.">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MZZGBCQ4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <title>Калькулятор депозита — проценты по вкладу с налогами | CalcSpace</title>
+  <meta name="description" content="Калькулятор депозита онлайн: проценты по вкладу с капитализацией, пополнением и налогом 23%. Чистый доход за любой срок. Ставки банков Украины 2026.">
   <link rel="canonical" href="https://calc-space.online/ru/finance/deposit/">
   <link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/finance/deposit/">
   <link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/finance/deposit/">
@@ -20,7 +26,7 @@
   <meta property="og:image:alt" content="Калькулятор депозита онлайн">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"WebApplication", "dateModified":"2026-12-16", "publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},"name":"Калькулятор депозита онлайн",
+  {"@context":"https://schema.org","@type":"WebApplication", "dateModified":"2026-12-17", "publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},"name":"Калькулятор депозита онлайн",
   "url":"https://calc-space.online/ru/finance/deposit/",
   "applicationCategory":"FinanceApplication","inLanguage":"ru",
   "isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0"}}
@@ -29,7 +35,7 @@
   {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
     {"@type":"Question","name":"Какая ставка по депозитам в Украине 2026?","acceptedAnswer":{"@type":"Answer","text":"В 2026 году украинские банки предлагают ставки от 10% до 17% годовых в зависимости от срока, суммы и условий. Самые высокие ставки — на срочных депозитах от 6 до 12 месяцев."}},
     {"@type":"Question","name":"Что такое капитализация процентов и почему она выгодна?","acceptedAnswer":{"@type":"Answer","text":"Капитализация — это добавление начисленных процентов к сумме депозита, после чего проценты начисляются на увеличенную сумму. Например, 14% годовых с ежемесячной капитализацией дают эффективную ставку 14.93%."}},
-    {"@type":"Question","name":"Облагается ли доход по депозиту налогом?","acceptedAnswer":{"@type":"Answer","text":"Да. С дохода по депозиту банк автоматически удерживает НДФЛ 18% и военный сбор 5% — всего 23%. Калькулятор показывает доход до налогообложения."}},
+    {"@type":"Question","name":"Облагается ли доход по депозиту налогом?","acceptedAnswer":{"@type":"Answer","text":"Да. С дохода по депозиту банк автоматически удерживает НДФЛ 18% и военный сбор 5% — всего 23%. Калькулятор учитывает эти налоги автоматически."}},
     {"@type":"Question","name":"Какая максимальная сумма депозита защищена ФГВФО?","acceptedAnswer":{"@type":"Answer","text":"Фонд гарантирования вкладов физических лиц гарантирует возмещение до 600 000 грн на одно лицо в одном банке."}},
     {"@type":"Question","name":"Что выгоднее — депозит или ОВГЗ?","acceptedAnswer":{"@type":"Answer","text":"ОВГЗ в 2026 году дают 15–18% годовых и не облагаются ни НДФЛ, ни военным сбором, поэтому при сопоставимых ставках они выгоднее депозитов, но менее ликвидны."}}
   ]}
@@ -149,7 +155,7 @@
   <div style="max-width:1152px;margin:0 auto;">
     <div style="font-size:44px;margin-bottom:10px;">🏦</div>
     <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--finance-primary);margin-bottom:8px;">Калькулятор депозита онлайн</h1>
-    <p style="font-size:16px;color:var(--text-mid);max-width:580px;">Рассчитайте доход от банковского вклада с капитализацией или без</p>
+    <p style="font-size:16px;color:var(--text-mid);max-width:580px;">Рассчитайте чистый доход по вкладу: капитализация, ежемесячное пополнение и налоги 23%</p>
   </div>
 </div>
 <main class="main">
@@ -159,6 +165,13 @@
       <div class="form-group"><label for="depAmount">Сумма депозита (₴)</label><input type="number" id="depAmount" value="100000" min="100"></div>
       <div class="form-group"><label for="depRate">Процентная ставка (% годовых)</label><input type="number" id="depRate" value="14" min="0.1" max="50" step="0.1"></div>
       <div class="form-group"><label for="depTerm">Срок (месяцев)</label><input type="number" id="depTerm" value="12" min="1" max="120"></div>
+      <div class="form-group"><label for="depAdd">Ежемесячное пополнение (₴)</label><input type="number" id="depAdd" value="0" min="0" step="100"></div>
+      <div class="form-group"><label for="depTax">Налоги</label>
+        <select id="depTax">
+          <option value="yes">Удержать 23% (НДФЛ 18% + военный сбор 5%)</option>
+          <option value="no">Не учитывать (доход до налогообложения)</option>
+        </select>
+      </div>
       <div class="form-group"><label for="depType">Тип начисления</label>
         <select id="depType">
           <option value="simple">Простой (без капитализации)</option>
@@ -174,8 +187,10 @@
         <div class="result-label">Сумма в конце срока</div>
         <div class="result-value" id="depTotal">—</div>
       </div>
-      <div class="result-row"><span>Начальная сумма</span><span id="depInit">—</span></div>
-      <div class="result-row"><span>Доход от депозита</span><span id="depIncome" style="color:var(--finance-primary);font-weight:700">—</span></div>
+      <div class="result-row"><span>Внесено собственных средств</span><span id="depInit">—</span></div>
+      <div class="result-row"><span>Начисленные проценты</span><span id="depGross">—</span></div>
+      <div class="result-row" id="rowDepTax"><span>Налоги (23%)</span><span id="depTaxRes">—</span></div>
+      <div class="result-row"><span>Чистый доход</span><span id="depIncome" style="color:var(--finance-primary);font-weight:700">—</span></div>
       <div class="result-row"><span>Эффективная ставка</span><span id="depEff">—</span></div>
       <div class="result-row"><span>Срок</span><span id="depTermRes">—</span></div>
     </div>
@@ -273,6 +288,7 @@
     <p style="font-size:14px;color:var(--text-light)">
       💡 Ежемесячная капитализация выгоднее на 934 грн по сравнению с обычным депозитом. На больших суммах и длинных сроках разница значительно больше.
     </p>
+    <p>Это суммы до налогообложения. После удержания 23% налогов чистый доход составляет 10 780 ₴ без капитализации, 11 224 ₴ с ежеквартальной и 11 329 ₴ с ежемесячной капитализацией: налог удерживается с каждого начисления процентов, поэтому капитализируются уже чистые проценты.</p>
   </section>
 
   <!-- SEO БЛОК 4 — FAQ -->
@@ -291,7 +307,7 @@
 
     <div class="faq-item">
       <div class="faq-question">Облагается ли доход по депозиту налогом?<span class="faq-arrow">▼</span></div>
-      <div class="faq-answer">Да. На Украине с дохода по депозиту банк автоматически удерживает: НДФЛ 18% + военный сбор 5% = итого 23% (ставка военного сбора действует с 1 декабря 2024 года). То есть из 14 000 ₴ дохода вы получите на руки около 10 780 ₴. Наш калькулятор показывает доход до налогообложения — учитывайте это при планировании.</div>
+      <div class="faq-answer">Да. На Украине с дохода по депозиту банк автоматически удерживает: НДФЛ 18% + военный сбор 5% = итого 23% (ставка военного сбора действует с 1 декабря 2024 года). То есть из 14 000 ₴ дохода вы получите на руки около 10 780 ₴. Наш калькулятор учитывает эти налоги автоматически — их можно отключить в поле «Налоги».</div>
     </div>
 
     <div class="faq-item">
@@ -365,7 +381,7 @@
     <a href="/ru/math/percentage/" class="related-card"><div class="related-icon">📊</div><div class="related-name">Проценты</div></a>
   </div>
   <section class="seo-block page-meta">
-    <p class="page-updated">Обновлено: <time datetime="2026-12-16">16 декабря 2026</time> · Команда CalcSpace</p>
+    <p class="page-updated">Обновлено: <time datetime="2026-12-17">17 декабря 2026</time> · Команда CalcSpace</p>
     <h3>Источники и методика</h3>
     <ul>
       <li>Формулы простых и сложных процентов</li>
@@ -429,30 +445,34 @@ function calcDeposit() {
   var r = parseFloat(document.getElementById('depRate').value);
   var n = parseInt(document.getElementById('depTerm').value, 10);
   var type = document.getElementById('depType').value;
+  var add = parseFloat(document.getElementById('depAdd').value) || 0;
+  var tax = document.getElementById('depTax').value === 'yes' ? 0.23 : 0;
 
-  if (!(p > 0) || isNaN(r) || r < 0 || !(n > 0)) return;
+  if (!(p > 0) || isNaN(r) || r < 0 || !(n > 0) || add < 0) return;
 
-  var total, eff;
-  if (type === 'simple') {
-    total = p * (1 + r / 100 * n / 12);
-    eff = r;
-  } else if (type === 'monthly') {
-    total = p * Math.pow(1 + r / 100 / 12, n);
-    eff = (Math.pow(1 + r / 100 / 12, 12) - 1) * 100;
-  } else {
-    var fullQuarters = Math.floor(n / 3);
-    var remMonths = n % 3;
-    total = p * Math.pow(1 + r / 100 / 4, fullQuarters) * (1 + r / 100 / 12 * remMonths);
-    eff = (Math.pow(1 + r / 100 / 4, 4) - 1) * 100;
+  // Відсотки нараховуються щомісяця; податок утримується з кожного нарахування.
+  var mr = r / 100 / 12, bal = p, pend = 0, paid = 0, gross = 0, taxSum = 0, contrib = p;
+  for (var m = 1; m <= n; m++) {
+    if (m > 1 && add > 0) { bal += add; contrib += add; }
+    var i = bal * mr, tx = i * tax, net = i - tx;
+    gross += i; taxSum += tx;
+    if (type === 'monthly') bal += net;
+    else if (type === 'quarterly') { pend += net; if (m % 3 === 0) { bal += pend; pend = 0; } }
+    else paid += net;
   }
-
-  var income = total - p;
+  var total = bal + pend + paid;
+  var eff = type === 'simple' ? r : type === 'monthly'
+    ? (Math.pow(1 + r / 100 / 12, 12) - 1) * 100
+    : (Math.pow(1 + r / 100 / 4, 4) - 1) * 100;
   var mo = pluralizeMonthsRu(n);
 
   document.getElementById('depResult').style.display = 'block';
   document.getElementById('depTotal').textContent = formatNumber(total) + ' ₴';
-  document.getElementById('depInit').textContent = formatNumber(p) + ' ₴';
-  document.getElementById('depIncome').textContent = '+' + formatNumber(income) + ' ₴';
+  document.getElementById('depInit').textContent = formatNumber(contrib) + ' ₴';
+  document.getElementById('depGross').textContent = formatNumber(gross) + ' ₴';
+  document.getElementById('rowDepTax').style.display = tax ? '' : 'none';
+  document.getElementById('depTaxRes').textContent = '−' + formatNumber(taxSum) + ' ₴';
+  document.getElementById('depIncome').textContent = '+' + formatNumber(total - contrib) + ' ₴';
   document.getElementById('depEff').textContent = eff.toFixed(2) + '%';
   document.getElementById('depTermRes').textContent = n + ' ' + mo;
 }
