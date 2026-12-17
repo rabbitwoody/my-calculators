@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Калькулятор треугольника онлайн — стороны, углы, площадь</title>
+  <meta name="description" content="Решите треугольник онлайн: по трём сторонам, двум сторонам и углу, стороне и двум углам или по катетам (теорема Пифагора). Площадь, углы, высоты, радиусы.">
+  <link rel="canonical" href="https://calc-space.online/ru/math/triangle/">
+  <link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/math/triangle/">
+  <link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/math/triangle/">
+  <link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/math/triangle/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Калькулятор треугольника">
+  <meta property="og:description" content="Решите треугольник онлайн: по трём сторонам, двум сторонам и углу, стороне и двум углам или по катетам (теорема Пифагора). Площадь, углы, высоты, радиусы.">
+  <meta property="og:url" content="https://calc-space.online/ru/math/triangle/">
+  <meta property="og:site_name" content="CalcSpace">
+  <meta property="og:locale" content="ru_UA">
+  <meta property="og:image" content="https://calc-space.online/assets/img/og/ru-math-triangle.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Калькулятор треугольника">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","dateModified":"2026-12-17","publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},"name":"Калькулятор треугольника","url":"https://calc-space.online/ru/math/triangle/","description":"Решите треугольник онлайн: по трём сторонам, двум сторонам и углу, стороне и двум углам или по катетам (теорема Пифагора). Площадь, углы, высоты, радиусы.","applicationCategory":"EducationalApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript","inLanguage":"ru","isAccessibleForFree":true,"featureList":["Теорема Пифагора","Теорема косинусов и синусов","Формула Герона","Высоты, радиусы R и r","Вид треугольника"],"offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Как найти гипотенузу по катетам?","acceptedAnswer":{"@type":"Answer","text":"По теореме Пифагора: c = √(a² + b²). Например, для катетов 3 и 4 гипотенуза равна √(9 + 16) = 5. Выберите режим «Прямоугольный: два катета», и калькулятор также покажет углы, площадь и высоты."}},{"@type":"Question","name":"Как найти углы треугольника по трём сторонам?","acceptedAnswer":{"@type":"Answer","text":"По теореме косинусов: cos α = (b² + c² − a²) / (2bc). Аналогично для β, а γ = 180° − α − β. Калькулятор делает это автоматически и определяет, остроугольный треугольник, прямоугольный или тупоугольный."}},{"@type":"Question","name":"Как вычислить площадь треугольника по трём сторонам?","acceptedAnswer":{"@type":"Answer","text":"По формуле Герона: S = √(p(p − a)(p − b)(p − c)), где p — полупериметр (a + b + c) / 2. Для сторон 3, 4, 5: p = 6, S = √(6 × 3 × 2 × 1) = 6."}},{"@type":"Question","name":"Когда треугольник не существует?","acceptedAnswer":{"@type":"Answer","text":"Когда одна из сторон больше или равна сумме двух других (неравенство треугольника), или когда сумма двух углов составляет 180° или больше. В таких случаях калькулятор покажет сообщение об ошибке."}},{"@type":"Question","name":"Что такое радиусы вписанной и описанной окружности?","acceptedAnswer":{"@type":"Answer","text":"Радиус описанной окружности R = abc / (4S) — окружность проходит через все три вершины. Радиус вписанной окружности r = S / p — окружность касается всех трёх сторон. У прямоугольного треугольника R равен половине гипотенузы."}}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://calc-space.online/ru/"},{"@type":"ListItem","position":2,"name":"Математика","item":"https://calc-space.online/ru/math/"},{"@type":"ListItem","position":3,"name":"Треугольник"}]}
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1a6eb5">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header-inner">
+    <a href="/ru/" class="logo" aria-label="Главная CalcSpace">Calc<span>Space</span></a>
+    <nav class="nav" id="mainNav">
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/finance/"><span class="dot" style="background:#1a6eb5"></span>Финансы</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/finance/mortgage/">🏠 Ипотека</a>
+          <a href="/ru/finance/credit/">💳 Кредит</a>
+          <a href="/ru/finance/deposit/">🏦 Депозит</a>
+          <a href="/ru/finance/salary/">💵 Зарплата</a>
+          <a href="/ru/finance/vat/">🧾 НДС</a>
+          <a href="/ru/finance/fop/">🧑‍💼 Налоги ФЛП</a>
+          <a href="/ru/finance/customs/">🚗 Растаможка авто</a>
+          <a href="/ru/finance/" class="dropdown-all">Все финансовые →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/health/"><span class="dot" style="background:#c0392b"></span>Здоровье</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/health/bmi/">⚖️ ИМТ</a>
+          <a href="/ru/health/calories/">🥗 Калории</a>
+          <a href="/ru/health/weight/">📏 Идеальный вес</a>
+          <a href="/ru/health/body-fat/">💪 Процент жира</a>
+          <a href="/ru/health/pregnancy/">🤰 Беременность</a>
+          <a href="/ru/health/ovulation/">🌸 Овуляция</a>
+          <a href="/ru/health/" class="dropdown-all">Все медицинские →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/construction/"><span class="dot" style="background:#d35400"></span>Строительство</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/construction/tiles/">🏗️ Плитка</a>
+          <a href="/ru/construction/concrete/">🧱 Бетон</a>
+          <a href="/ru/construction/floor/">📐 Ламинат</a>
+          <a href="/ru/construction/wallpaper/">🖼️ Обои</a>
+          <a href="/ru/construction/plaster/">🪣 Штукатурка</a>
+          <a href="/ru/construction/drywall/">🧰 Гипсокартон</a>
+          <a href="/ru/construction/" class="dropdown-all">Все строительные →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/math/" aria-current="true"><span class="dot" style="background:#6c3483"></span>Математика</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/math/percentage/">📊 Проценты</a>
+          <a href="/ru/math/fractions/">➗ Дроби</a>
+          <a href="/ru/math/proportion/">⚖️ Пропорции</a>
+          <a href="/ru/math/quadratic/">🧮 Квадратные уравнения</a>
+          <a href="/ru/math/power/">⚡ Степени и корни</a>
+          <a href="/ru/math/" class="dropdown-all">Все математические →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/converter/"><span class="dot" style="background:#0e7f6a"></span>Конвертеры</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/converter/currency/">💱 Валюта (курс НБУ)</a>
+          <a href="/ru/converter/length/">📏 Длина</a>
+          <a href="/ru/converter/weight/">⚖️ Вес</a>
+          <a href="/ru/converter/temperature/">🌡️ Температура</a>
+          <a href="/ru/converter/area/">📐 Площадь</a>
+          <a href="/ru/converter/number-system/">💻 Системы счисления</a>
+          <a href="/ru/converter/" class="dropdown-all">Все конвертеры →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/other/"><span class="dot" style="background:#7d6608"></span>Другие</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/other/fuel/">⛽ Расход топлива</a>
+          <a href="/ru/other/electricity/">⚡ Электроэнергия</a>
+          <a href="/ru/other/date/">📅 Даты</a>
+          <a href="/ru/other/workdays/">🗓️ Рабочие дни</a>
+          <a href="/ru/other/time/">⏱️ Калькулятор времени</a>
+          <a href="/ru/other/discount/">🏷️ Скидка</a>
+          <a href="/ru/other/" class="dropdown-all">Все другие →</a>
+        </div></div>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switcher">
+        <button type="button" class="lang-current" aria-haspopup="true" aria-expanded="false" aria-label="Язык"><span class="lang-flag">🇷🇺</span>РУС<span class="arrow">▼</span></button>
+        <div class="lang-dropdown"><div class="lang-dropdown-inner">
+          <a class="lang-btn" href="/uk/math/triangle/" hreflang="uk" lang="uk"><span class="lang-flag">🇺🇦</span> Українська</a>
+          <a class="lang-btn active" href="/ru/math/triangle/" hreflang="ru" lang="ru"><span class="lang-flag">🇷🇺</span> Русский <span class="lang-check">✓</span></a>
+        </div></div>
+      </div>
+      <button type="button" class="burger" id="burger" aria-label="Меню" aria-controls="mainNav" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="breadcrumb-bar">
+  <nav class="breadcrumb">
+    <a href="/ru/">Главная</a><span class="sep">›</span>
+    <a href="/ru/math/">Математика</a><span class="sep">›</span>
+    <span>Треугольник</span>
+  </nav>
+</div>
+<div style="background:linear-gradient(135deg,var(--math-light),#fff);border-bottom:2px solid var(--math-primary);padding:36px 24px 28px;">
+  <div style="max-width:1152px;margin:0 auto;">
+    <div style="font-size:44px;margin-bottom:10px;">📐</div>
+    <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--math-primary);margin-bottom:8px;">Калькулятор треугольника</h1>
+    <p style="font-size:16px;color:var(--text-mid);max-width:620px;">Найдите все стороны, углы, площадь, высоты и радиусы окружностей по известным элементам</p>
+  </div>
+</div>
+<main class="main">
+  <div class="calc-layout">
+    <div class="calc-card"><h2>Параметры</h2>
+      <div class="form-group"><label for="tMode">Что известно</label><select id="tMode"><option value="sss" selected>Три стороны</option><option value="sas">Две стороны и угол между ними</option><option value="asa">Сторона и два прилежащих угла</option><option value="right">Прямоугольный: два катета</option><option value="hyp">Прямоугольный: катет и гипотенуза</option></select></div>
+      <div class="form-group" id="grptX"><label for="tX">Сторона a</label><input type="number" id="tX" value="3" min="0" step="any"></div>
+      <div class="form-group" id="grptY"><label for="tY">Сторона b</label><input type="number" id="tY" value="4" min="0" step="any"></div>
+      <div class="form-group" id="grptZ"><label for="tZ">Сторона c</label><input type="number" id="tZ" value="5" min="0" step="any"></div>
+      <p id="tNote" style="font-size:13px;color:var(--text-light);margin:-8px 0 16px;">Угол α лежит напротив стороны a, β — напротив b, γ — напротив c. Углы вводятся в градусах.</p>
+      <div id="cErr" style="display:none;color:#c0392b;font-size:14px;margin:4px 0 12px;"></div>
+      <button class="calc-btn" style="background:linear-gradient(135deg,var(--math-primary),var(--math-accent))" onclick="calc()">Решить треугольник</button>
+    </div>
+    <div class="result-card"><h2>Результат</h2>
+      <div class="result-main" id="cResult" style="display:none;background:var(--math-light);color:var(--math-primary)">
+        <div class="result-label">Площадь</div>
+        <div class="result-value" id="tArea">—</div>
+      </div>
+      <div class="result-row"><span>Стороны</span><span id="tSides">—</span></div>
+      <div class="result-row"><span>Углы</span><span id="tAngles">—</span></div>
+      <div class="result-row"><span>Периметр</span><span id="tPer">—</span></div>
+      <div class="result-row"><span>Высоты</span><span id="tH">—</span></div>
+      <div class="result-row"><span>Радиус описанной окружности R</span><span id="tR">—</span></div>
+      <div class="result-row"><span>Радиус вписанной окружности r</span><span id="tr">—</span></div>
+      <div class="result-row"><span>Вид треугольника</span><span id="tType">—</span></div>
+
+    </div>
+  </div>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Частые вопросы</h2>
+    <div class="faq-item">
+      <div class="faq-question">Как найти гипотенузу по катетам?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">По теореме Пифагора: c = √(a² + b²). Например, для катетов 3 и 4 гипотенуза равна √(9 + 16) = 5. Выберите режим «Прямоугольный: два катета», и калькулятор также покажет углы, площадь и высоты.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Как найти углы треугольника по трём сторонам?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">По теореме косинусов: cos α = (b² + c² − a²) / (2bc). Аналогично для β, а γ = 180° − α − β. Калькулятор делает это автоматически и определяет, остроугольный треугольник, прямоугольный или тупоугольный.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Как вычислить площадь треугольника по трём сторонам?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">По формуле Герона: S = √(p(p − a)(p − b)(p − c)), где p — полупериметр (a + b + c) / 2. Для сторон 3, 4, 5: p = 6, S = √(6 × 3 × 2 × 1) = 6.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Когда треугольник не существует?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Когда одна из сторон больше или равна сумме двух других (неравенство треугольника), или когда сумма двух углов составляет 180° или больше. В таких случаях калькулятор покажет сообщение об ошибке.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Что такое радиусы вписанной и описанной окружности?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Радиус описанной окружности R = abc / (4S) — окружность проходит через все три вершины. Радиус вписанной окружности r = S / p — окружность касается всех трёх сторон. У прямоугольного треугольника R равен половине гипотенузы.</div>
+    </div>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Основные формулы</h2>
+    <p><strong>Теорема Пифагора:</strong> c² = a² + b² (для прямоугольного треугольника).<br>
+    <strong>Теорема косинусов:</strong> c² = a² + b² − 2ab·cos γ.<br>
+    <strong>Теорема синусов:</strong> a / sin α = b / sin β = c / sin γ = 2R.<br>
+    <strong>Площадь:</strong> S = ½·a·b·sin γ = √(p(p − a)(p − b)(p − c)).</p>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Пифагоровы тройки</h2>
+    <p>Прямоугольные треугольники с целыми сторонами: 3–4–5, 5–12–13, 8–15–17, 7–24–25, 20–21–29. Строители пользуются тройкой 3–4–5, чтобы проверить прямой угол: если отложить 3 м и 4 м по сторонам угла, диагональ должна быть ровно 5 м.</p>
+  </section>
+  <h2 class="section-title">Похожие калькуляторы</h2>
+  <div class="related-grid" style="margin-bottom:48px;">
+    <a href="/ru/math/shapes/" class="related-card">
+      <div class="related-icon">🔷</div>
+      <div class="related-name">Площадь фигур</div>
+    </a>
+    <a href="/ru/math/power/" class="related-card">
+      <div class="related-icon">²</div>
+      <div class="related-name">Степени и корни</div>
+    </a>
+    <a href="/ru/math/quadratic/" class="related-card">
+      <div class="related-icon">📈</div>
+      <div class="related-name">Квадратные уравнения</div>
+    </a>
+    <a href="/ru/math/proportion/" class="related-card">
+      <div class="related-icon">⚖️</div>
+      <div class="related-name">Пропорции</div>
+    </a>
+  </div>
+  <section class="seo-block page-meta">
+    <p class="page-updated">Обновлено: <time datetime="2026-12-17">17 декабря 2026</time> · Команда CalcSpace</p>
+  </section>
+</main>
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="logo">Calc<span>Space</span></div>
+        <p>Бесплатные онлайн калькуляторы для повседневных задач: финансы, здоровье, ремонт, учёба.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Популярные</h4>
+        <a href="/ru/converter/currency/">Валюта (курс НБУ)</a>
+        <a href="/ru/finance/mortgage/">Ипотека</a>
+        <a href="/ru/finance/salary/">Зарплата</a>
+        <a href="/ru/finance/fop/">Налоги ФЛП</a>
+        <a href="/ru/health/bmi/">ИМТ</a>
+        <a href="/ru/math/percentage/">Проценты</a>
+        <a href="/ru/construction/tiles/">Плитка</a>
+      </div>
+      <div class="footer-col">
+        <h4>Категории</h4>
+        <a href="/ru/finance/">Финансы</a>
+        <a href="/ru/health/">Здоровье</a>
+        <a href="/ru/construction/">Строительство</a>
+        <a href="/ru/math/">Математика</a>
+        <a href="/ru/converter/">Конвертеры</a>
+        <a href="/ru/other/">Другие</a>
+      </div>
+      <div class="footer-col">
+        <h4>Информация</h4>
+        <a href="/ru/about/">О нас</a>
+        <a href="/ru/contact/">Контакты</a>
+        <a href="/ru/privacy/">Конфиденциальность</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CalcSpace. Все права защищены.</span>
+      <div class="footer-langs"><a href="/uk/" hreflang="uk">🇺🇦 Українська</a><a href="/ru/" hreflang="ru">🇷🇺 Русский</a></div>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/main.js"></script>
+<script>
+var T={"err":"Введите положительные значения.","errTri":"Треугольник с такими сторонами не существует: каждая сторона должна быть меньше суммы двух других.","errAng":"Сумма углов должна быть меньше 180°.","errHyp":"Гипотенуза должна быть больше катета.","L":{"sss":["Сторона a","Сторона b","Сторона c"],"sas":["Сторона a","Сторона b","Угол γ между ними (°)"],"asa":["Сторона c","Угол α (°)","Угол β (°)"],"right":["Катет a","Катет b",null],"hyp":["Катет a","Гипотенуза c",null]},"D":{"sss":[3,4,5],"sas":[5,7,60],"asa":[10,45,60],"right":[3,4,null],"hyp":[3,5,null]},"eq":"равносторонний","iso":"равнобедренный","sc":"разносторонний","ac":"остроугольный","to":"к","rt":"прямоугольный","ob":"тупоугольный"};
+var LOC='ru-RU';
+function fmt(n,d){d=d||0;return Number(n).toLocaleString(LOC,{minimumFractionDigits:d,maximumFractionDigits:d});}
+function val(id){var e=document.getElementById(id);return e?parseFloat(String(e.value).replace(',','.')):NaN;}
+function setT(id,t){var e=document.getElementById(id);if(e)e.textContent=t;}
+function show(id,on){var e=document.getElementById(id);if(e)e.style.display=on?'':'none';}
+function err(msg){var e=document.getElementById('cErr');e.textContent=msg||'';e.style.display=msg?'block':'none';if(msg)document.getElementById('cResult').style.display='none';return !msg;}
+function done(){document.getElementById('cResult').style.display='block';}
+function gv(id){return document.getElementById(id).value;}
+
+var TID=['tX','tY','tZ'],lastM=null;
+function nf(x){return Number(x).toLocaleString(LOC,{maximumFractionDigits:4});}
+function calc(){
+  var md=gv('tMode'),L=T.L[md];
+  if(md!==lastM){var D=T.D[md];TID.forEach(function(id,i){var on=!!L[i];show('grp'+id,on);if(on){document.querySelector('label[for="'+id+'"]').textContent=L[i];if(lastM!==null)document.getElementById(id).value=D[i];}});lastM=md;}
+  var x=val('tX'),y=val('tY'),z=val('tZ'),R=Math.PI/180,a,b,c;
+  function pos(){for(var i=0;i<arguments.length;i++)if(!(arguments[i]>0))return false;return true;}
+  if(md==='sss'){if(!pos(x,y,z))return err(T.err);a=x;b=y;c=z;}
+  else if(md==='sas'){if(!pos(x,y,z))return err(T.err);if(z>=180)return err(T.errAng);a=x;b=y;c=Math.sqrt(a*a+b*b-2*a*b*Math.cos(z*R));}
+  else if(md==='asa'){if(!pos(x,y,z))return err(T.err);if(y+z>=180)return err(T.errAng);c=x;var g=180-y-z;a=c*Math.sin(y*R)/Math.sin(g*R);b=c*Math.sin(z*R)/Math.sin(g*R);}
+  else if(md==='right'){if(!pos(x,y))return err(T.err);a=x;b=y;c=Math.sqrt(a*a+b*b);}
+  else{if(!pos(x,y))return err(T.err);if(y<=x)return err(T.errHyp);a=x;c=y;b=Math.sqrt(c*c-a*a);}
+  if(a+b<=c||a+c<=b||b+c<=a)return err(T.errTri);
+  err('');done();
+  function ang(p,q,r){return Math.acos(Math.max(-1,Math.min(1,(q*q+r*r-p*p)/(2*q*r))))/R;}
+  var A=ang(a,b,c),B=ang(b,a,c),C=180-A-B,s=(a+b+c)/2,S=(md==='right'||md==='hyp')?a*b/2:Math.sqrt(Math.max(0,s*(s-a)*(s-b)*(s-c)));
+  if(md==='right'||md==='hyp')C=90;
+  if(md==='asa'){A=y;B=z;C=180-y-z;}
+  function eq(u,v){return Math.abs(u-v)<=1e-9*Math.max(u,v);}
+  var bySide=eq(a,b)&&eq(b,c)?T.eq:(eq(a,b)||eq(b,c)||eq(a,c)?T.iso:T.sc),mx=Math.max(A,B,C);
+  var byAng=Math.abs(mx-90)<1e-7?T.rt:(mx>90?T.ob:T.ac);
+  setT('tArea',nf(S));
+  setT('tSides','a = '+nf(a)+'; b = '+nf(b)+'; c = '+nf(c));
+  setT('tAngles','α = '+nf(A)+'°; β = '+nf(B)+'°; γ = '+nf(C)+'°');
+  setT('tPer',nf(a+b+c));
+  setT('tH',T.to+' a: '+nf(2*S/a)+'; '+T.to+' b: '+nf(2*S/b)+'; '+T.to+' c: '+nf(2*S/c));
+  setT('tR',nf(a*b*c/(4*S)));setT('tr',nf(S/s));
+  setT('tType',bySide+', '+byAng);
+}
+</script>
+</body>
+</html>

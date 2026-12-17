@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Калькулятор ROI онлайн — рентабельність інвестицій</title>
+  <meta name="description" content="Розрахуйте ROI онлайн: рентабельність інвестицій у відсотках, чистий прибуток, річна дохідність (CAGR) і мультиплікатор з урахуванням комісій та податків.">
+  <link rel="canonical" href="https://calc-space.online/uk/finance/roi/">
+  <link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/finance/roi/">
+  <link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/finance/roi/">
+  <link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/finance/roi/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Калькулятор ROI">
+  <meta property="og:description" content="Розрахуйте ROI онлайн: рентабельність інвестицій у відсотках, чистий прибуток, річна дохідність (CAGR) і мультиплікатор з урахуванням комісій та податків.">
+  <meta property="og:url" content="https://calc-space.online/uk/finance/roi/">
+  <meta property="og:site_name" content="CalcSpace">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://calc-space.online/assets/img/og/uk-finance-roi.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Калькулятор ROI">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","dateModified":"2026-12-17","publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},"name":"Калькулятор ROI","url":"https://calc-space.online/uk/finance/roi/","description":"Розрахуйте ROI онлайн: рентабельність інвестицій у відсотках, чистий прибуток, річна дохідність (CAGR) і мультиплікатор з урахуванням комісій та податків.","applicationCategory":"FinanceApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript","inLanguage":"uk","isAccessibleForFree":true,"featureList":["ROI у відсотках","Річна дохідність CAGR","Облік комісій і податків","Мультиплікатор вкладень"],"offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Що таке ROI?","acceptedAnswer":{"@type":"Answer","text":"ROI (Return on Investment) — рентабельність інвестицій: скільки відсотків прибутку принесла кожна вкладена гривня. ROI = (отримано − вкладено) / вкладено × 100%. Якщо вклали 100 000 ₴ і отримали 130 000 ₴, ROI = 30%."}},{"@type":"Question","name":"Чим ROI відрізняється від річної дохідності?","acceptedAnswer":{"@type":"Answer","text":"ROI показує загальний результат за весь термін, а річна дохідність (CAGR) — середній приріст за рік зі складними відсотками. ROI 30% за 2 роки — це близько 14% річних, а не 15%, бо прибуток першого року теж «працює» у другому."}},{"@type":"Question","name":"Чи враховувати комісії та податки?","acceptedAnswer":{"@type":"Answer","text":"Так. Комісії брокера, банку, податки та інші витрати збільшують фактичну суму вкладень і зменшують ROI. Введіть їх у поле «Додаткові витрати», щоб побачити реальну рентабельність."}},{"@type":"Question","name":"Який ROI вважається хорошим?","acceptedAnswer":{"@type":"Answer","text":"Залежить від ризику та терміну. Орієнтир — дохідність без ризику: депозити та ОВДП в гривні. Якщо ROI інвестиції за рік нижчий, ніж дав би депозит, а ризик вищий, вкладення невигідне. Також порівнюйте з інфляцією: реальна дохідність = номінальна мінус інфляція."}},{"@type":"Question","name":"Як рахують ROI в маркетингу?","acceptedAnswer":{"@type":"Answer","text":"Для реклами використовують ROMI: (дохід від кампанії − витрати на кампанію) / витрати × 100%. Дохід краще брати як валовий прибуток (виручка мінус собівартість), а не всю виручку, інакше ROMI буде завищеним."}}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Головна","item":"https://calc-space.online/uk/"},{"@type":"ListItem","position":2,"name":"Фінанси","item":"https://calc-space.online/uk/finance/"},{"@type":"ListItem","position":3,"name":"ROI"}]}
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1a6eb5">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header-inner">
+    <a href="/uk/" class="logo" aria-label="Головна CalcSpace">Calc<span>Space</span></a>
+    <nav class="nav" id="mainNav">
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/finance/" aria-current="true"><span class="dot" style="background:#1a6eb5"></span>Фінанси</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/finance/mortgage/">🏠 Іпотека</a>
+          <a href="/uk/finance/credit/">💳 Кредит</a>
+          <a href="/uk/finance/deposit/">🏦 Депозит</a>
+          <a href="/uk/finance/salary/">💵 Зарплата</a>
+          <a href="/uk/finance/vat/">🧾 ПДВ</a>
+          <a href="/uk/finance/fop/">🧑‍💼 Податки ФОП</a>
+          <a href="/uk/finance/customs/">🚗 Розмитнення авто</a>
+          <a href="/uk/finance/" class="dropdown-all">Усі фінансові →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/health/"><span class="dot" style="background:#c0392b"></span>Здоров'я</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/health/bmi/">⚖️ ІМТ</a>
+          <a href="/uk/health/calories/">🥗 Калорії</a>
+          <a href="/uk/health/weight/">📏 Ідеальна вага</a>
+          <a href="/uk/health/body-fat/">💪 Відсоток жиру</a>
+          <a href="/uk/health/pregnancy/">🤰 Вагітність</a>
+          <a href="/uk/health/ovulation/">🌸 Овуляція</a>
+          <a href="/uk/health/" class="dropdown-all">Усі медичні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/construction/"><span class="dot" style="background:#d35400"></span>Будівництво</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/construction/tiles/">🏗️ Плитка</a>
+          <a href="/uk/construction/concrete/">🧱 Бетон</a>
+          <a href="/uk/construction/floor/">📐 Ламінат</a>
+          <a href="/uk/construction/wallpaper/">🖼️ Шпалери</a>
+          <a href="/uk/construction/plaster/">🪣 Штукатурка</a>
+          <a href="/uk/construction/drywall/">🧰 Гіпсокартон</a>
+          <a href="/uk/construction/" class="dropdown-all">Усі будівельні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/math/"><span class="dot" style="background:#6c3483"></span>Математика</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/math/percentage/">📊 Відсотки</a>
+          <a href="/uk/math/fractions/">➗ Дроби</a>
+          <a href="/uk/math/proportion/">⚖️ Пропорції</a>
+          <a href="/uk/math/quadratic/">🧮 Квадратні рівняння</a>
+          <a href="/uk/math/power/">⚡ Степені та корені</a>
+          <a href="/uk/math/" class="dropdown-all">Усі математичні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/converter/"><span class="dot" style="background:#0e7f6a"></span>Конвертери</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/converter/currency/">💱 Валюта (курс НБУ)</a>
+          <a href="/uk/converter/length/">📏 Довжина</a>
+          <a href="/uk/converter/weight/">⚖️ Вага</a>
+          <a href="/uk/converter/temperature/">🌡️ Температура</a>
+          <a href="/uk/converter/area/">📐 Площа</a>
+          <a href="/uk/converter/number-system/">💻 Системи числення</a>
+          <a href="/uk/converter/" class="dropdown-all">Усі конвертери →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/other/"><span class="dot" style="background:#7d6608"></span>Інші</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/other/fuel/">⛽ Витрата палива</a>
+          <a href="/uk/other/electricity/">⚡ Електроенергія</a>
+          <a href="/uk/other/date/">📅 Дати</a>
+          <a href="/uk/other/workdays/">🗓️ Робочі дні</a>
+          <a href="/uk/other/time/">⏱️ Калькулятор часу</a>
+          <a href="/uk/other/discount/">🏷️ Знижка</a>
+          <a href="/uk/other/" class="dropdown-all">Усі інші →</a>
+        </div></div>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switcher">
+        <button type="button" class="lang-current" aria-haspopup="true" aria-expanded="false" aria-label="Мова"><span class="lang-flag">🇺🇦</span>УКР<span class="arrow">▼</span></button>
+        <div class="lang-dropdown"><div class="lang-dropdown-inner">
+          <a class="lang-btn active" href="/uk/finance/roi/" hreflang="uk" lang="uk"><span class="lang-flag">🇺🇦</span> Українська <span class="lang-check">✓</span></a>
+          <a class="lang-btn" href="/ru/finance/roi/" hreflang="ru" lang="ru"><span class="lang-flag">🇷🇺</span> Русский</a>
+        </div></div>
+      </div>
+      <button type="button" class="burger" id="burger" aria-label="Меню" aria-controls="mainNav" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="breadcrumb-bar">
+  <nav class="breadcrumb">
+    <a href="/uk/">Головна</a><span class="sep">›</span>
+    <a href="/uk/finance/">Фінанси</a><span class="sep">›</span>
+    <span>ROI</span>
+  </nav>
+</div>
+<div style="background:linear-gradient(135deg,var(--finance-light),#fff);border-bottom:2px solid var(--finance-primary);padding:36px 24px 28px;">
+  <div style="max-width:1152px;margin:0 auto;">
+    <div style="font-size:44px;margin-bottom:10px;">📊</div>
+    <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--finance-primary);margin-bottom:8px;">Калькулятор ROI</h1>
+    <p style="font-size:16px;color:var(--text-mid);max-width:620px;">Рентабельність інвестицій, чистий прибуток і річна дохідність з урахуванням витрат</p>
+  </div>
+</div>
+<main class="main">
+  <div class="calc-layout">
+    <div class="calc-card"><h2>Параметри</h2>
+      <div class="form-group"><label for="rInv">Вкладено (₴)</label><input type="number" id="rInv" value="100000" min="0" step="any"></div>
+      <div class="form-group"><label for="rFee">Додаткові витрати: комісії, податки (₴)</label><input type="number" id="rFee" value="0" min="0" step="any"></div>
+      <div class="form-group"><label for="rRet">Отримано або поточна вартість (₴)</label><input type="number" id="rRet" value="130000" min="0" step="any"></div>
+      <div class="form-group"><label for="rYears">Термін інвестиції (років)</label><input type="number" id="rYears" value="2" min="0" step="0.1"></div>
+      <div id="cErr" style="display:none;color:#c0392b;font-size:14px;margin:4px 0 12px;"></div>
+      <button class="calc-btn" style="background:linear-gradient(135deg,var(--finance-primary),var(--finance-accent))" onclick="calc()">Розрахувати ROI</button>
+    </div>
+    <div class="result-card"><h2>Результат</h2>
+      <div class="result-main" id="cResult" style="display:none;background:var(--finance-light);color:var(--finance-primary)">
+        <div class="result-label">Рентабельність інвестицій (ROI)</div>
+        <div class="result-value" id="rRoi">—</div>
+      </div>
+      <div class="result-row"><span>Чистий прибуток</span><span id="rProfit">—</span></div>
+      <div class="result-row"><span>Річна дохідність (CAGR)</span><span id="rAnnual">—</span></div>
+      <div class="result-row"><span>Мультиплікатор</span><span id="rMult">—</span></div>
+      <div class="result-row"><span>Усього вкладено з витратами</span><span id="rTotal">—</span></div>
+
+    </div>
+  </div>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Часті запитання</h2>
+    <div class="faq-item">
+      <div class="faq-question">Що таке ROI?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">ROI (Return on Investment) — рентабельність інвестицій: скільки відсотків прибутку принесла кожна вкладена гривня. ROI = (отримано − вкладено) / вкладено × 100%. Якщо вклали 100 000 ₴ і отримали 130 000 ₴, ROI = 30%.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Чим ROI відрізняється від річної дохідності?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">ROI показує загальний результат за весь термін, а річна дохідність (CAGR) — середній приріст за рік зі складними відсотками. ROI 30% за 2 роки — це близько 14% річних, а не 15%, бо прибуток першого року теж «працює» у другому.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Чи враховувати комісії та податки?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Так. Комісії брокера, банку, податки та інші витрати збільшують фактичну суму вкладень і зменшують ROI. Введіть їх у поле «Додаткові витрати», щоб побачити реальну рентабельність.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Який ROI вважається хорошим?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Залежить від ризику та терміну. Орієнтир — дохідність без ризику: депозити та ОВДП в гривні. Якщо ROI інвестиції за рік нижчий, ніж дав би депозит, а ризик вищий, вкладення невигідне. Також порівнюйте з інфляцією: реальна дохідність = номінальна мінус інфляція.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Як рахують ROI в маркетингу?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Для реклами використовують ROMI: (дохід від кампанії − витрати на кампанію) / витрати × 100%. Дохід краще брати як валовий прибуток (виручка мінус собівартість), а не всю виручку, інакше ROMI буде завищеним.</div>
+    </div>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Формули розрахунку</h2>
+    <p><strong>ROI</strong> = (Отримано − Вкладено − Витрати) / (Вкладено + Витрати) × 100%.<br>
+    <strong>Річна дохідність (CAGR)</strong> = (Отримано / (Вкладено + Витрати))<sup>1/років</sup> − 1.<br>
+    <strong>Мультиплікатор</strong> = Отримано / (Вкладено + Витрати) — у скільки разів зросли вкладення.</p>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Приклад</h2>
+    <p>Ви купили акції на 100 000 ₴, заплатили 1 000 ₴ комісії і через 2 роки продали за 130 000 ₴. Чистий прибуток — 29 000 ₴, ROI = 29 000 / 101 000 = 28,71%. Річна дохідність — 13,45%. Якщо інфляція за цей час була 10% на рік, реальний приріст купівельної спроможності — лише близько 3% на рік.</p>
+  </section>
+  <h2 class="section-title">Схожі калькулятори</h2>
+  <div class="related-grid" style="margin-bottom:48px;">
+    <a href="/uk/finance/investment/" class="related-card">
+      <div class="related-icon">📈</div>
+      <div class="related-name">Інвестиції</div>
+    </a>
+    <a href="/uk/finance/deposit/" class="related-card">
+      <div class="related-icon">🏦</div>
+      <div class="related-name">Депозит</div>
+    </a>
+    <a href="/uk/finance/inflation/" class="related-card">
+      <div class="related-icon">📉</div>
+      <div class="related-name">Інфляція</div>
+    </a>
+    <a href="/uk/finance/markup/" class="related-card">
+      <div class="related-icon">💹</div>
+      <div class="related-name">Націнка і маржа</div>
+    </a>
+  </div>
+  <section class="seo-block page-meta">
+    <p class="page-updated">Оновлено: <time datetime="2026-12-17">17 грудня 2026</time> · Команда CalcSpace</p>
+    <p class="page-disclaimer">Результати мають довідковий характер. Точні суми уточнюйте в бухгалтерії, податковій або в митного брокера.</p>
+  </section>
+</main>
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="logo">Calc<span>Space</span></div>
+        <p>Безкоштовні онлайн калькулятори для щоденних задач: фінанси, здоров'я, ремонт, навчання.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Популярні</h4>
+        <a href="/uk/converter/currency/">Валюта (курс НБУ)</a>
+        <a href="/uk/finance/mortgage/">Іпотека</a>
+        <a href="/uk/finance/salary/">Зарплата</a>
+        <a href="/uk/finance/fop/">Податки ФОП</a>
+        <a href="/uk/health/bmi/">ІМТ</a>
+        <a href="/uk/math/percentage/">Відсотки</a>
+        <a href="/uk/construction/tiles/">Плитка</a>
+      </div>
+      <div class="footer-col">
+        <h4>Категорії</h4>
+        <a href="/uk/finance/">Фінанси</a>
+        <a href="/uk/health/">Здоров'я</a>
+        <a href="/uk/construction/">Будівництво</a>
+        <a href="/uk/math/">Математика</a>
+        <a href="/uk/converter/">Конвертери</a>
+        <a href="/uk/other/">Інші</a>
+      </div>
+      <div class="footer-col">
+        <h4>Інформація</h4>
+        <a href="/uk/about/">Про нас</a>
+        <a href="/uk/contact/">Контакти</a>
+        <a href="/uk/privacy/">Конфіденційність</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CalcSpace. Усі права захищені.</span>
+      <div class="footer-langs"><a href="/uk/" hreflang="uk">🇺🇦 Українська</a><a href="/ru/" hreflang="ru">🇷🇺 Русский</a></div>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/main.js"></script>
+<script>
+var T={"err":"Вкажіть вкладену й отриману суму.","cur":" ₴","noY":"вкажіть термін"};
+var LOC='uk-UA';
+function fmt(n,d){d=d||0;return Number(n).toLocaleString(LOC,{minimumFractionDigits:d,maximumFractionDigits:d});}
+function val(id){var e=document.getElementById(id);return e?parseFloat(String(e.value).replace(',','.')):NaN;}
+function setT(id,t){var e=document.getElementById(id);if(e)e.textContent=t;}
+function show(id,on){var e=document.getElementById(id);if(e)e.style.display=on?'':'none';}
+function err(msg){var e=document.getElementById('cErr');e.textContent=msg||'';e.style.display=msg?'block':'none';if(msg)document.getElementById('cResult').style.display='none';return !msg;}
+function done(){document.getElementById('cResult').style.display='block';}
+
+function sg(x){return (x>0?'+':'')+x;}
+function calc(){
+  var a=val('rInv'),f=val('rFee')||0,b=val('rRet'),y=val('rYears');
+  if(!(a>0)||!(b>=0))return err(T.err);
+  err('');done();
+  var inv=a+f,p=b-inv,roi=p/inv*100;
+  setT('rRoi',sg(fmt(roi,2))+'%');
+  setT('rProfit',sg(fmt(p,2))+T.cur);
+  setT('rAnnual',y>0?sg(fmt((Math.pow(b/inv,1/y)-1)*100,2))+'%':T.noY);
+  setT('rMult','× '+fmt(b/inv,3));
+  setT('rTotal',fmt(inv,2)+T.cur);
+}
+</script>
+</body>
+</html>

@@ -381,6 +381,42 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://calc-space.online/uk/finance/property-tax/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/finance/property-tax/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/finance/property-tax/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/finance/property-tax/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://calc-space.online/ru/finance/property-tax/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/finance/property-tax/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/finance/property-tax/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/finance/property-tax/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://calc-space.online/uk/finance/roi/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/finance/roi/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/finance/roi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/finance/roi/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://calc-space.online/ru/finance/roi/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/finance/roi/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/finance/roi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/finance/roi/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://calc-space.online/uk/health/bmi/</loc>
     <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/health/bmi/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/health/bmi/"/>
@@ -538,6 +574,60 @@
     <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/health/ovulation/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/health/ovulation/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/health/ovulation/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://calc-space.online/uk/health/alcohol/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/health/alcohol/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/health/alcohol/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/health/alcohol/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://calc-space.online/ru/health/alcohol/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/health/alcohol/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/health/alcohol/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/health/alcohol/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://calc-space.online/uk/health/sleep/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/health/sleep/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/health/sleep/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/health/sleep/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://calc-space.online/ru/health/sleep/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/health/sleep/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/health/sleep/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/health/sleep/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://calc-space.online/uk/health/macros/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/health/macros/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/health/macros/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/health/macros/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://calc-space.online/ru/health/macros/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/health/macros/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/health/macros/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/health/macros/"/>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1119,6 +1209,42 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://calc-space.online/uk/converter/data/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/converter/data/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/converter/data/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/converter/data/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://calc-space.online/ru/converter/data/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/converter/data/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/converter/data/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/converter/data/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://calc-space.online/uk/converter/power/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/converter/power/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/converter/power/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/converter/power/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://calc-space.online/ru/converter/power/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/converter/power/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/converter/power/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/converter/power/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://calc-space.online/uk/math/prime/</loc>
     <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/math/prime/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/math/prime/"/>
@@ -1168,6 +1294,42 @@
     <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/math/shapes/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/math/shapes/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/math/shapes/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://calc-space.online/uk/math/triangle/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/math/triangle/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/math/triangle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/math/triangle/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://calc-space.online/ru/math/triangle/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/math/triangle/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/math/triangle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/math/triangle/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://calc-space.online/uk/math/gcd-lcm/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/math/gcd-lcm/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/math/gcd-lcm/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/math/gcd-lcm/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://calc-space.online/ru/math/gcd-lcm/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/math/gcd-lcm/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/math/gcd-lcm/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/math/gcd-lcm/"/>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1240,6 +1402,24 @@
     <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/other/workdays/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/other/workdays/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/other/workdays/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://calc-space.online/uk/other/random/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/other/random/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/other/random/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/other/random/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://calc-space.online/ru/other/random/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/other/random/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/other/random/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/other/random/"/>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

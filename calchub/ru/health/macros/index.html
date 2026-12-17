@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Калькулятор БЖУ онлайн — белки, жиры, углеводы в день</title>
+  <meta name="description" content="Рассчитайте норму БЖУ в день: сколько граммов белков, жиров и углеводов нужно для похудения, поддержания веса или набора мышц. Формула Миффлина — Сан Жеора.">
+  <link rel="canonical" href="https://calc-space.online/ru/health/macros/">
+  <link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/health/macros/">
+  <link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/health/macros/">
+  <link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/health/macros/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Калькулятор БЖУ">
+  <meta property="og:description" content="Рассчитайте норму БЖУ в день: сколько граммов белков, жиров и углеводов нужно для похудения, поддержания веса или набора мышц. Формула Миффлина — Сан Жеора.">
+  <meta property="og:url" content="https://calc-space.online/ru/health/macros/">
+  <meta property="og:site_name" content="CalcSpace">
+  <meta property="og:locale" content="ru_UA">
+  <meta property="og:image" content="https://calc-space.online/assets/img/og/ru-health-macros.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Калькулятор БЖУ">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","dateModified":"2026-12-17","publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},"name":"Калькулятор БЖУ","url":"https://calc-space.online/ru/health/macros/","description":"Рассчитайте норму БЖУ в день: сколько граммов белков, жиров и углеводов нужно для похудения, поддержания веса или набора мышц. Формула Миффлина — Сан Жеора.","applicationCategory":"HealthApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript","inLanguage":"ru","isAccessibleForFree":true,"featureList":["Формула Миффлина — Сан Жеора","Похудение, поддержание, набор массы","Белки в г на кг веса","Граммы, ккал и проценты"],"offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Что такое БЖУ?","acceptedAnswer":{"@type":"Answer","text":"БЖУ — это белки, жиры и углеводы, три макронутриента, из которых складывается энергетическая ценность пищи. 1 г белков или углеводов даёт 4 ккал, 1 г жиров — 9 ккал. Правильное соотношение БЖУ важно не меньше, чем общая калорийность."}},{"@type":"Question","name":"Как калькулятор рассчитывает БЖУ?","acceptedAnswer":{"@type":"Answer","text":"Сначала по формуле Миффлина — Сан Жеора определяется базовый обмен, затем он умножается на коэффициент активности. Для похудения калорийность уменьшается на 15%, для набора массы — увеличивается на 10%. Белки считаются от веса (1,6–2 г/кг), жиры — 30% калорий, остальное — углеводы."}},{"@type":"Question","name":"Сколько белка нужно в день?","acceptedAnswer":{"@type":"Answer","text":"Людям без тренировок достаточно 0,8–1 г на кг веса. Тем, кто тренируется, рекомендуют 1,4–2 г/кг. Во время похудения белка стоит есть больше (около 2 г/кг), чтобы сохранить мышцы на дефиците калорий."}},{"@type":"Question","name":"Можно ли есть меньше жиров?","acceptedAnswer":{"@type":"Answer","text":"Не рекомендуется опускаться ниже 20–25% калорий или примерно 0,8 г жира на кг веса: жиры нужны для гормонов и усвоения витаминов A, D, E, K. Отдавайте предпочтение рыбе, орехам, оливковому маслу, авокадо."}},{"@type":"Question","name":"Как быстро можно похудеть с дефицитом 15%?","acceptedAnswer":{"@type":"Answer","text":"Обычно 0,5–1% веса в неделю, то есть 0,4–0,8 кг для человека весом 75 кг. Если вес стоит 2–3 недели, пересчитайте норму с новым весом или немного увеличьте активность."}}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://calc-space.online/ru/"},{"@type":"ListItem","position":2,"name":"Здоровье","item":"https://calc-space.online/ru/health/"},{"@type":"ListItem","position":3,"name":"БЖУ"}]}
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1a6eb5">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header-inner">
+    <a href="/ru/" class="logo" aria-label="Главная CalcSpace">Calc<span>Space</span></a>
+    <nav class="nav" id="mainNav">
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/finance/"><span class="dot" style="background:#1a6eb5"></span>Финансы</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/finance/mortgage/">🏠 Ипотека</a>
+          <a href="/ru/finance/credit/">💳 Кредит</a>
+          <a href="/ru/finance/deposit/">🏦 Депозит</a>
+          <a href="/ru/finance/salary/">💵 Зарплата</a>
+          <a href="/ru/finance/vat/">🧾 НДС</a>
+          <a href="/ru/finance/fop/">🧑‍💼 Налоги ФЛП</a>
+          <a href="/ru/finance/customs/">🚗 Растаможка авто</a>
+          <a href="/ru/finance/" class="dropdown-all">Все финансовые →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/health/" aria-current="true"><span class="dot" style="background:#c0392b"></span>Здоровье</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/health/bmi/">⚖️ ИМТ</a>
+          <a href="/ru/health/calories/">🥗 Калории</a>
+          <a href="/ru/health/weight/">📏 Идеальный вес</a>
+          <a href="/ru/health/body-fat/">💪 Процент жира</a>
+          <a href="/ru/health/pregnancy/">🤰 Беременность</a>
+          <a href="/ru/health/ovulation/">🌸 Овуляция</a>
+          <a href="/ru/health/" class="dropdown-all">Все медицинские →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/construction/"><span class="dot" style="background:#d35400"></span>Строительство</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/construction/tiles/">🏗️ Плитка</a>
+          <a href="/ru/construction/concrete/">🧱 Бетон</a>
+          <a href="/ru/construction/floor/">📐 Ламинат</a>
+          <a href="/ru/construction/wallpaper/">🖼️ Обои</a>
+          <a href="/ru/construction/plaster/">🪣 Штукатурка</a>
+          <a href="/ru/construction/drywall/">🧰 Гипсокартон</a>
+          <a href="/ru/construction/" class="dropdown-all">Все строительные →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/math/"><span class="dot" style="background:#6c3483"></span>Математика</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/math/percentage/">📊 Проценты</a>
+          <a href="/ru/math/fractions/">➗ Дроби</a>
+          <a href="/ru/math/proportion/">⚖️ Пропорции</a>
+          <a href="/ru/math/quadratic/">🧮 Квадратные уравнения</a>
+          <a href="/ru/math/power/">⚡ Степени и корни</a>
+          <a href="/ru/math/" class="dropdown-all">Все математические →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/converter/"><span class="dot" style="background:#0e7f6a"></span>Конвертеры</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/converter/currency/">💱 Валюта (курс НБУ)</a>
+          <a href="/ru/converter/length/">📏 Длина</a>
+          <a href="/ru/converter/weight/">⚖️ Вес</a>
+          <a href="/ru/converter/temperature/">🌡️ Температура</a>
+          <a href="/ru/converter/area/">📐 Площадь</a>
+          <a href="/ru/converter/number-system/">💻 Системы счисления</a>
+          <a href="/ru/converter/" class="dropdown-all">Все конвертеры →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/other/"><span class="dot" style="background:#7d6608"></span>Другие</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/other/fuel/">⛽ Расход топлива</a>
+          <a href="/ru/other/electricity/">⚡ Электроэнергия</a>
+          <a href="/ru/other/date/">📅 Даты</a>
+          <a href="/ru/other/workdays/">🗓️ Рабочие дни</a>
+          <a href="/ru/other/time/">⏱️ Калькулятор времени</a>
+          <a href="/ru/other/discount/">🏷️ Скидка</a>
+          <a href="/ru/other/" class="dropdown-all">Все другие →</a>
+        </div></div>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switcher">
+        <button type="button" class="lang-current" aria-haspopup="true" aria-expanded="false" aria-label="Язык"><span class="lang-flag">🇷🇺</span>РУС<span class="arrow">▼</span></button>
+        <div class="lang-dropdown"><div class="lang-dropdown-inner">
+          <a class="lang-btn" href="/uk/health/macros/" hreflang="uk" lang="uk"><span class="lang-flag">🇺🇦</span> Українська</a>
+          <a class="lang-btn active" href="/ru/health/macros/" hreflang="ru" lang="ru"><span class="lang-flag">🇷🇺</span> Русский <span class="lang-check">✓</span></a>
+        </div></div>
+      </div>
+      <button type="button" class="burger" id="burger" aria-label="Меню" aria-controls="mainNav" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="breadcrumb-bar">
+  <nav class="breadcrumb">
+    <a href="/ru/">Главная</a><span class="sep">›</span>
+    <a href="/ru/health/">Здоровье</a><span class="sep">›</span>
+    <span>БЖУ</span>
+  </nav>
+</div>
+<div style="background:linear-gradient(135deg,var(--health-light),#fff);border-bottom:2px solid var(--health-primary);padding:36px 24px 28px;">
+  <div style="max-width:1152px;margin:0 auto;">
+    <div style="font-size:44px;margin-bottom:10px;">🥗</div>
+    <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--health-primary);margin-bottom:8px;">Калькулятор БЖУ</h1>
+    <p style="font-size:16px;color:var(--text-mid);max-width:620px;">Дневная норма калорий, белков, жиров и углеводов под вашу цель</p>
+  </div>
+</div>
+<main class="main">
+  <div class="calc-layout">
+    <div class="calc-card"><h2>Параметры</h2>
+      <div class="form-group"><label for="mSex">Пол</label><select id="mSex"><option value="m" selected>Мужчина</option><option value="f">Женщина</option></select></div>
+      <div class="form-group"><label for="mAge">Возраст (лет)</label><input type="number" id="mAge" value="30" min="14" max="100" step="1"></div>
+      <div class="form-group"><label for="mHeight">Рост (см)</label><input type="number" id="mHeight" value="175" min="100" max="250" step="any"></div>
+      <div class="form-group"><label for="mWeight">Вес (кг)</label><input type="number" id="mWeight" value="75" min="30" max="300" step="any"></div>
+      <div class="form-group"><label for="mAct">Физическая активность</label><select id="mAct"><option value="1.2">Минимальная (сидячая работа)</option><option value="1.375" selected>Лёгкая (1–3 тренировки в неделю)</option><option value="1.55">Средняя (3–5 тренировок)</option><option value="1.725">Высокая (6–7 тренировок)</option><option value="1.9">Очень высокая (физическая работа + спорт)</option></select></div>
+      <div class="form-group"><label for="mGoal">Цель</label><select id="mGoal"><option value="lose">Похудеть</option><option value="keep" selected>Поддерживать вес</option><option value="gain">Набрать мышечную массу</option></select></div>
+      <div id="cErr" style="display:none;color:#c0392b;font-size:14px;margin:4px 0 12px;"></div>
+      <button class="calc-btn" style="background:linear-gradient(135deg,var(--health-primary),var(--health-accent))" onclick="calc()">Рассчитать БЖУ</button>
+    </div>
+    <div class="result-card"><h2>Результат</h2>
+      <div class="result-main" id="cResult" style="display:none;background:var(--health-light);color:var(--health-primary)">
+        <div class="result-label">Калорий в день</div>
+        <div class="result-value" id="mKcal">—</div>
+      </div>
+      <div class="result-row"><span>Белки</span><span id="mP">—</span></div>
+      <div class="result-row"><span>Жиры</span><span id="mF">—</span></div>
+      <div class="result-row"><span>Углеводы</span><span id="mC">—</span></div>
+      <div class="result-row"><span>Базовый обмен (BMR)</span><span id="mBmr">—</span></div>
+      <div class="result-row"><span>Расход с активностью</span><span id="mTdee">—</span></div>
+
+    </div>
+  </div>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Частые вопросы</h2>
+    <div class="faq-item">
+      <div class="faq-question">Что такое БЖУ?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">БЖУ — это белки, жиры и углеводы, три макронутриента, из которых складывается энергетическая ценность пищи. 1 г белков или углеводов даёт 4 ккал, 1 г жиров — 9 ккал. Правильное соотношение БЖУ важно не меньше, чем общая калорийность.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Как калькулятор рассчитывает БЖУ?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Сначала по формуле Миффлина — Сан Жеора определяется базовый обмен, затем он умножается на коэффициент активности. Для похудения калорийность уменьшается на 15%, для набора массы — увеличивается на 10%. Белки считаются от веса (1,6–2 г/кг), жиры — 30% калорий, остальное — углеводы.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Сколько белка нужно в день?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Людям без тренировок достаточно 0,8–1 г на кг веса. Тем, кто тренируется, рекомендуют 1,4–2 г/кг. Во время похудения белка стоит есть больше (около 2 г/кг), чтобы сохранить мышцы на дефиците калорий.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Можно ли есть меньше жиров?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Не рекомендуется опускаться ниже 20–25% калорий или примерно 0,8 г жира на кг веса: жиры нужны для гормонов и усвоения витаминов A, D, E, K. Отдавайте предпочтение рыбе, орехам, оливковому маслу, авокадо.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Как быстро можно похудеть с дефицитом 15%?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Обычно 0,5–1% веса в неделю, то есть 0,4–0,8 кг для человека весом 75 кг. Если вес стоит 2–3 недели, пересчитайте норму с новым весом или немного увеличьте активность.</div>
+    </div>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Как распределяются БЖУ в зависимости от цели</h2>
+    <div style="overflow-x:auto;margin-bottom:16px">
+      <table style="width:100%;border-collapse:collapse;font-size:14px">
+        <thead><tr style="background:var(--health-primary);color:#fff"><th style="padding:12px 16px;text-align:left">Цель</th><th style="padding:12px 16px;text-align:left">Калории</th><th style="padding:12px 16px;text-align:left">Белки</th><th style="padding:12px 16px;text-align:left">Жиры</th><th style="padding:12px 16px;text-align:left">Углеводы</th></tr></thead>
+        <tbody>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">Похудение</td><td style="padding:11px 16px">−15%</td><td style="padding:11px 16px">2 г/кг</td><td style="padding:11px 16px">30% калорий</td><td style="padding:11px 16px">остальное</td></tr>
+          <tr style="background:var(--bg-page)"><td style="padding:11px 16px;font-weight:700">Поддержание веса</td><td style="padding:11px 16px">норма</td><td style="padding:11px 16px">1,6 г/кг</td><td style="padding:11px 16px">30% калорий</td><td style="padding:11px 16px">остальное</td></tr>
+          <tr style="background:var(--bg-white)"><td style="padding:11px 16px;font-weight:700">Набор массы</td><td style="padding:11px 16px">+10%</td><td style="padding:11px 16px">1,8 г/кг</td><td style="padding:11px 16px">30% калорий</td><td style="padding:11px 16px">остальное</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Пример</h2>
+    <p>Мужчина 30 лет, 175 см, 75 кг, 1–3 тренировки в неделю. Базовый обмен — 1 699 ккал, с активностью — 2 336 ккал. Для поддержания веса: 120 г белков (21%), 78 г жиров (30%) и 289 г углеводов (49%).</p>
+  </section>
+  <h2 class="section-title">Похожие калькуляторы</h2>
+  <div class="related-grid" style="margin-bottom:48px;">
+    <a href="/ru/health/calories/" class="related-card">
+      <div class="related-icon">🔥</div>
+      <div class="related-name">Калории</div>
+    </a>
+    <a href="/ru/health/bmi/" class="related-card">
+      <div class="related-icon">⚖️</div>
+      <div class="related-name">ИМТ</div>
+    </a>
+    <a href="/ru/health/body-fat/" class="related-card">
+      <div class="related-icon">📏</div>
+      <div class="related-name">% жира</div>
+    </a>
+    <a href="/ru/health/water/" class="related-card">
+      <div class="related-icon">💧</div>
+      <div class="related-name">Норма воды</div>
+    </a>
+  </div>
+  <section class="seo-block page-meta">
+    <p class="page-updated">Обновлено: <time datetime="2026-12-17">17 декабря 2026</time> · Команда CalcSpace</p>
+    <h3>Источники и методика</h3>
+    <ul>
+      <li>Формула Миффлина — Сан Жеора (1990) для базового обмена веществ; коэффициенты активности 1,2–1,9</li>
+      <li>Позиция International Society of Sports Nutrition: 1,4–2,0 г белка на кг массы тела для физически активных людей</li>
+      <li>Энергетическая ценность: 1 г белков и углеводов — 4 ккал, 1 г жиров — 9 ккал</li>
+    </ul>
+    <p class="page-disclaimer">Результаты носят справочный характер и не заменяют консультацию врача.</p>
+  </section>
+</main>
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="logo">Calc<span>Space</span></div>
+        <p>Бесплатные онлайн калькуляторы для повседневных задач: финансы, здоровье, ремонт, учёба.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Популярные</h4>
+        <a href="/ru/converter/currency/">Валюта (курс НБУ)</a>
+        <a href="/ru/finance/mortgage/">Ипотека</a>
+        <a href="/ru/finance/salary/">Зарплата</a>
+        <a href="/ru/finance/fop/">Налоги ФЛП</a>
+        <a href="/ru/health/bmi/">ИМТ</a>
+        <a href="/ru/math/percentage/">Проценты</a>
+        <a href="/ru/construction/tiles/">Плитка</a>
+      </div>
+      <div class="footer-col">
+        <h4>Категории</h4>
+        <a href="/ru/finance/">Финансы</a>
+        <a href="/ru/health/">Здоровье</a>
+        <a href="/ru/construction/">Строительство</a>
+        <a href="/ru/math/">Математика</a>
+        <a href="/ru/converter/">Конвертеры</a>
+        <a href="/ru/other/">Другие</a>
+      </div>
+      <div class="footer-col">
+        <h4>Информация</h4>
+        <a href="/ru/about/">О нас</a>
+        <a href="/ru/contact/">Контакты</a>
+        <a href="/ru/privacy/">Конфиденциальность</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CalcSpace. Все права защищены.</span>
+      <div class="footer-langs"><a href="/uk/" hreflang="uk">🇺🇦 Українська</a><a href="/ru/" hreflang="ru">🇷🇺 Русский</a></div>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/main.js"></script>
+<script>
+var T={"err":"Укажите возраст, рост и вес.","kcal":" ккал","g":" г"};
+var LOC='ru-RU';
+function fmt(n,d){d=d||0;return Number(n).toLocaleString(LOC,{minimumFractionDigits:d,maximumFractionDigits:d});}
+function val(id){var e=document.getElementById(id);return e?parseFloat(String(e.value).replace(',','.')):NaN;}
+function setT(id,t){var e=document.getElementById(id);if(e)e.textContent=t;}
+function show(id,on){var e=document.getElementById(id);if(e)e.style.display=on?'':'none';}
+function err(msg){var e=document.getElementById('cErr');e.textContent=msg||'';e.style.display=msg?'block':'none';if(msg)document.getElementById('cResult').style.display='none';return !msg;}
+function done(){document.getElementById('cResult').style.display='block';}
+function gv(id){return document.getElementById(id).value;}
+
+function calc(){
+  var m=gv('mSex')==='m',a=val('mAge'),h=val('mHeight'),w=val('mWeight'),act=+gv('mAct'),g=gv('mGoal');
+  if(!(a>0&&h>0&&w>0))return err(T.err);
+  err('');done();
+  var bmr=10*w+6.25*h-5*a+(m?5:-161),tdee=bmr*act,kcal=tdee*{lose:0.85,keep:1,gain:1.1}[g];
+  var pg=w*{lose:2,keep:1.6,gain:1.8}[g],fg=kcal*0.3/9,cg=Math.max(0,(kcal-pg*4-fg*9)/4);
+  function row(gr,k){return fmt(gr)+T.g+' · '+fmt(gr*k)+T.kcal+' · '+fmt(gr*k/kcal*100)+'%';}
+  setT('mKcal',fmt(kcal)+T.kcal);setT('mP',row(pg,4));setT('mF',row(fg,9));setT('mC',row(cg,4));
+  setT('mBmr',fmt(bmr)+T.kcal);setT('mTdee',fmt(tdee)+T.kcal);
+}
+</script>
+</body>
+</html>

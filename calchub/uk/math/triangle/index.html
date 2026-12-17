@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Калькулятор трикутника онлайн — сторони, кути, площа</title>
+  <meta name="description" content="Розв&#x27;яжіть трикутник: за трьома сторонами, двома сторонами й кутом, стороною і двома кутами або за катетами (теорема Піфагора). Площа, кути, висоти, радіуси.">
+  <link rel="canonical" href="https://calc-space.online/uk/math/triangle/">
+  <link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/math/triangle/">
+  <link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/math/triangle/">
+  <link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/math/triangle/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Калькулятор трикутника">
+  <meta property="og:description" content="Розв&#x27;яжіть трикутник: за трьома сторонами, двома сторонами й кутом, стороною і двома кутами або за катетами (теорема Піфагора). Площа, кути, висоти, радіуси.">
+  <meta property="og:url" content="https://calc-space.online/uk/math/triangle/">
+  <meta property="og:site_name" content="CalcSpace">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://calc-space.online/assets/img/og/uk-math-triangle.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Калькулятор трикутника">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","dateModified":"2026-12-17","publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},"name":"Калькулятор трикутника","url":"https://calc-space.online/uk/math/triangle/","description":"Розв'яжіть трикутник: за трьома сторонами, двома сторонами й кутом, стороною і двома кутами або за катетами (теорема Піфагора). Площа, кути, висоти, радіуси.","applicationCategory":"EducationalApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript","inLanguage":"uk","isAccessibleForFree":true,"featureList":["Теорема Піфагора","Теорема косинусів і синусів","Формула Герона","Висоти, радіуси R і r","Вид трикутника"],"offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Як знайти гіпотенузу за катетами?","acceptedAnswer":{"@type":"Answer","text":"За теоремою Піфагора: c = √(a² + b²). Наприклад, для катетів 3 і 4 гіпотенуза дорівнює √(9 + 16) = 5. Виберіть режим «Прямокутний: два катети», і калькулятор також покаже кути, площу та висоти."}},{"@type":"Question","name":"Як знайти кути трикутника за трьома сторонами?","acceptedAnswer":{"@type":"Answer","text":"За теоремою косинусів: cos α = (b² + c² − a²) / (2bc). Аналогічно для β, а γ = 180° − α − β. Калькулятор робить це автоматично і визначає, чи трикутник гострокутний, прямокутний або тупокутний."}},{"@type":"Question","name":"Як обчислити площу трикутника за трьома сторонами?","acceptedAnswer":{"@type":"Answer","text":"За формулою Герона: S = √(p(p − a)(p − b)(p − c)), де p — півпериметр (a + b + c) / 2. Для сторін 3, 4, 5: p = 6, S = √(6 × 3 × 2 × 1) = 6."}},{"@type":"Question","name":"Коли трикутник не існує?","acceptedAnswer":{"@type":"Answer","text":"Коли одна зі сторін більша або дорівнює сумі двох інших (нерівність трикутника), або коли сума двох кутів становить 180° чи більше. У таких випадках калькулятор покаже повідомлення про помилку."}},{"@type":"Question","name":"Що таке радіуси вписаного і описаного кола?","acceptedAnswer":{"@type":"Answer","text":"Радіус описаного кола R = abc / (4S) — коло проходить через усі три вершини. Радіус вписаного кола r = S / p — коло торкається всіх трьох сторін. У прямокутного трикутника R дорівнює половині гіпотенузи."}}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Головна","item":"https://calc-space.online/uk/"},{"@type":"ListItem","position":2,"name":"Математика","item":"https://calc-space.online/uk/math/"},{"@type":"ListItem","position":3,"name":"Трикутник"}]}
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1a6eb5">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header-inner">
+    <a href="/uk/" class="logo" aria-label="Головна CalcSpace">Calc<span>Space</span></a>
+    <nav class="nav" id="mainNav">
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/finance/"><span class="dot" style="background:#1a6eb5"></span>Фінанси</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/finance/mortgage/">🏠 Іпотека</a>
+          <a href="/uk/finance/credit/">💳 Кредит</a>
+          <a href="/uk/finance/deposit/">🏦 Депозит</a>
+          <a href="/uk/finance/salary/">💵 Зарплата</a>
+          <a href="/uk/finance/vat/">🧾 ПДВ</a>
+          <a href="/uk/finance/fop/">🧑‍💼 Податки ФОП</a>
+          <a href="/uk/finance/customs/">🚗 Розмитнення авто</a>
+          <a href="/uk/finance/" class="dropdown-all">Усі фінансові →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/health/"><span class="dot" style="background:#c0392b"></span>Здоров'я</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/health/bmi/">⚖️ ІМТ</a>
+          <a href="/uk/health/calories/">🥗 Калорії</a>
+          <a href="/uk/health/weight/">📏 Ідеальна вага</a>
+          <a href="/uk/health/body-fat/">💪 Відсоток жиру</a>
+          <a href="/uk/health/pregnancy/">🤰 Вагітність</a>
+          <a href="/uk/health/ovulation/">🌸 Овуляція</a>
+          <a href="/uk/health/" class="dropdown-all">Усі медичні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/construction/"><span class="dot" style="background:#d35400"></span>Будівництво</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/construction/tiles/">🏗️ Плитка</a>
+          <a href="/uk/construction/concrete/">🧱 Бетон</a>
+          <a href="/uk/construction/floor/">📐 Ламінат</a>
+          <a href="/uk/construction/wallpaper/">🖼️ Шпалери</a>
+          <a href="/uk/construction/plaster/">🪣 Штукатурка</a>
+          <a href="/uk/construction/drywall/">🧰 Гіпсокартон</a>
+          <a href="/uk/construction/" class="dropdown-all">Усі будівельні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/math/" aria-current="true"><span class="dot" style="background:#6c3483"></span>Математика</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/math/percentage/">📊 Відсотки</a>
+          <a href="/uk/math/fractions/">➗ Дроби</a>
+          <a href="/uk/math/proportion/">⚖️ Пропорції</a>
+          <a href="/uk/math/quadratic/">🧮 Квадратні рівняння</a>
+          <a href="/uk/math/power/">⚡ Степені та корені</a>
+          <a href="/uk/math/" class="dropdown-all">Усі математичні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/converter/"><span class="dot" style="background:#0e7f6a"></span>Конвертери</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/converter/currency/">💱 Валюта (курс НБУ)</a>
+          <a href="/uk/converter/length/">📏 Довжина</a>
+          <a href="/uk/converter/weight/">⚖️ Вага</a>
+          <a href="/uk/converter/temperature/">🌡️ Температура</a>
+          <a href="/uk/converter/area/">📐 Площа</a>
+          <a href="/uk/converter/number-system/">💻 Системи числення</a>
+          <a href="/uk/converter/" class="dropdown-all">Усі конвертери →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/other/"><span class="dot" style="background:#7d6608"></span>Інші</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/other/fuel/">⛽ Витрата палива</a>
+          <a href="/uk/other/electricity/">⚡ Електроенергія</a>
+          <a href="/uk/other/date/">📅 Дати</a>
+          <a href="/uk/other/workdays/">🗓️ Робочі дні</a>
+          <a href="/uk/other/time/">⏱️ Калькулятор часу</a>
+          <a href="/uk/other/discount/">🏷️ Знижка</a>
+          <a href="/uk/other/" class="dropdown-all">Усі інші →</a>
+        </div></div>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switcher">
+        <button type="button" class="lang-current" aria-haspopup="true" aria-expanded="false" aria-label="Мова"><span class="lang-flag">🇺🇦</span>УКР<span class="arrow">▼</span></button>
+        <div class="lang-dropdown"><div class="lang-dropdown-inner">
+          <a class="lang-btn active" href="/uk/math/triangle/" hreflang="uk" lang="uk"><span class="lang-flag">🇺🇦</span> Українська <span class="lang-check">✓</span></a>
+          <a class="lang-btn" href="/ru/math/triangle/" hreflang="ru" lang="ru"><span class="lang-flag">🇷🇺</span> Русский</a>
+        </div></div>
+      </div>
+      <button type="button" class="burger" id="burger" aria-label="Меню" aria-controls="mainNav" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="breadcrumb-bar">
+  <nav class="breadcrumb">
+    <a href="/uk/">Головна</a><span class="sep">›</span>
+    <a href="/uk/math/">Математика</a><span class="sep">›</span>
+    <span>Трикутник</span>
+  </nav>
+</div>
+<div style="background:linear-gradient(135deg,var(--math-light),#fff);border-bottom:2px solid var(--math-primary);padding:36px 24px 28px;">
+  <div style="max-width:1152px;margin:0 auto;">
+    <div style="font-size:44px;margin-bottom:10px;">📐</div>
+    <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--math-primary);margin-bottom:8px;">Калькулятор трикутника</h1>
+    <p style="font-size:16px;color:var(--text-mid);max-width:620px;">Знайдіть усі сторони, кути, площу, висоти та радіуси кіл за відомими елементами</p>
+  </div>
+</div>
+<main class="main">
+  <div class="calc-layout">
+    <div class="calc-card"><h2>Параметри</h2>
+      <div class="form-group"><label for="tMode">Що відомо</label><select id="tMode"><option value="sss" selected>Три сторони</option><option value="sas">Дві сторони і кут між ними</option><option value="asa">Сторона і два прилеглі кути</option><option value="right">Прямокутний: два катети</option><option value="hyp">Прямокутний: катет і гіпотенуза</option></select></div>
+      <div class="form-group" id="grptX"><label for="tX">Сторона a</label><input type="number" id="tX" value="3" min="0" step="any"></div>
+      <div class="form-group" id="grptY"><label for="tY">Сторона b</label><input type="number" id="tY" value="4" min="0" step="any"></div>
+      <div class="form-group" id="grptZ"><label for="tZ">Сторона c</label><input type="number" id="tZ" value="5" min="0" step="any"></div>
+      <p id="tNote" style="font-size:13px;color:var(--text-light);margin:-8px 0 16px;">Кут α лежить навпроти сторони a, β — навпроти b, γ — навпроти c. Кути вводяться в градусах.</p>
+      <div id="cErr" style="display:none;color:#c0392b;font-size:14px;margin:4px 0 12px;"></div>
+      <button class="calc-btn" style="background:linear-gradient(135deg,var(--math-primary),var(--math-accent))" onclick="calc()">Розв'язати трикутник</button>
+    </div>
+    <div class="result-card"><h2>Результат</h2>
+      <div class="result-main" id="cResult" style="display:none;background:var(--math-light);color:var(--math-primary)">
+        <div class="result-label">Площа</div>
+        <div class="result-value" id="tArea">—</div>
+      </div>
+      <div class="result-row"><span>Сторони</span><span id="tSides">—</span></div>
+      <div class="result-row"><span>Кути</span><span id="tAngles">—</span></div>
+      <div class="result-row"><span>Периметр</span><span id="tPer">—</span></div>
+      <div class="result-row"><span>Висоти</span><span id="tH">—</span></div>
+      <div class="result-row"><span>Радіус описаного кола R</span><span id="tR">—</span></div>
+      <div class="result-row"><span>Радіус вписаного кола r</span><span id="tr">—</span></div>
+      <div class="result-row"><span>Вид трикутника</span><span id="tType">—</span></div>
+
+    </div>
+  </div>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Часті запитання</h2>
+    <div class="faq-item">
+      <div class="faq-question">Як знайти гіпотенузу за катетами?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">За теоремою Піфагора: c = √(a² + b²). Наприклад, для катетів 3 і 4 гіпотенуза дорівнює √(9 + 16) = 5. Виберіть режим «Прямокутний: два катети», і калькулятор також покаже кути, площу та висоти.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Як знайти кути трикутника за трьома сторонами?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">За теоремою косинусів: cos α = (b² + c² − a²) / (2bc). Аналогічно для β, а γ = 180° − α − β. Калькулятор робить це автоматично і визначає, чи трикутник гострокутний, прямокутний або тупокутний.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Як обчислити площу трикутника за трьома сторонами?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">За формулою Герона: S = √(p(p − a)(p − b)(p − c)), де p — півпериметр (a + b + c) / 2. Для сторін 3, 4, 5: p = 6, S = √(6 × 3 × 2 × 1) = 6.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Коли трикутник не існує?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Коли одна зі сторін більша або дорівнює сумі двох інших (нерівність трикутника), або коли сума двох кутів становить 180° чи більше. У таких випадках калькулятор покаже повідомлення про помилку.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Що таке радіуси вписаного і описаного кола?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Радіус описаного кола R = abc / (4S) — коло проходить через усі три вершини. Радіус вписаного кола r = S / p — коло торкається всіх трьох сторін. У прямокутного трикутника R дорівнює половині гіпотенузи.</div>
+    </div>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Основні формули</h2>
+    <p><strong>Теорема Піфагора:</strong> c² = a² + b² (для прямокутного трикутника).<br>
+    <strong>Теорема косинусів:</strong> c² = a² + b² − 2ab·cos γ.<br>
+    <strong>Теорема синусів:</strong> a / sin α = b / sin β = c / sin γ = 2R.<br>
+    <strong>Площа:</strong> S = ½·a·b·sin γ = √(p(p − a)(p − b)(p − c)).</p>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Піфагорові трійки</h2>
+    <p>Прямокутні трикутники з цілими сторонами: 3–4–5, 5–12–13, 8–15–17, 7–24–25, 20–21–29. Будівельники користуються трійкою 3–4–5, щоб перевірити прямий кут: якщо відкласти 3 м і 4 м по сторонах кута, діагональ має бути рівно 5 м.</p>
+  </section>
+  <h2 class="section-title">Схожі калькулятори</h2>
+  <div class="related-grid" style="margin-bottom:48px;">
+    <a href="/uk/math/shapes/" class="related-card">
+      <div class="related-icon">🔷</div>
+      <div class="related-name">Площа фігур</div>
+    </a>
+    <a href="/uk/math/power/" class="related-card">
+      <div class="related-icon">²</div>
+      <div class="related-name">Степені та корені</div>
+    </a>
+    <a href="/uk/math/quadratic/" class="related-card">
+      <div class="related-icon">📈</div>
+      <div class="related-name">Квадратні рівняння</div>
+    </a>
+    <a href="/uk/math/proportion/" class="related-card">
+      <div class="related-icon">⚖️</div>
+      <div class="related-name">Пропорції</div>
+    </a>
+  </div>
+  <section class="seo-block page-meta">
+    <p class="page-updated">Оновлено: <time datetime="2026-12-17">17 грудня 2026</time> · Команда CalcSpace</p>
+  </section>
+</main>
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="logo">Calc<span>Space</span></div>
+        <p>Безкоштовні онлайн калькулятори для щоденних задач: фінанси, здоров'я, ремонт, навчання.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Популярні</h4>
+        <a href="/uk/converter/currency/">Валюта (курс НБУ)</a>
+        <a href="/uk/finance/mortgage/">Іпотека</a>
+        <a href="/uk/finance/salary/">Зарплата</a>
+        <a href="/uk/finance/fop/">Податки ФОП</a>
+        <a href="/uk/health/bmi/">ІМТ</a>
+        <a href="/uk/math/percentage/">Відсотки</a>
+        <a href="/uk/construction/tiles/">Плитка</a>
+      </div>
+      <div class="footer-col">
+        <h4>Категорії</h4>
+        <a href="/uk/finance/">Фінанси</a>
+        <a href="/uk/health/">Здоров'я</a>
+        <a href="/uk/construction/">Будівництво</a>
+        <a href="/uk/math/">Математика</a>
+        <a href="/uk/converter/">Конвертери</a>
+        <a href="/uk/other/">Інші</a>
+      </div>
+      <div class="footer-col">
+        <h4>Інформація</h4>
+        <a href="/uk/about/">Про нас</a>
+        <a href="/uk/contact/">Контакти</a>
+        <a href="/uk/privacy/">Конфіденційність</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CalcSpace. Усі права захищені.</span>
+      <div class="footer-langs"><a href="/uk/" hreflang="uk">🇺🇦 Українська</a><a href="/ru/" hreflang="ru">🇷🇺 Русский</a></div>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/main.js"></script>
+<script>
+var T={"err":"Введіть додатні значення.","errTri":"Трикутник з такими сторонами не існує: кожна сторона має бути меншою за суму двох інших.","errAng":"Сума кутів має бути меншою за 180°.","errHyp":"Гіпотенуза має бути більшою за катет.","L":{"sss":["Сторона a","Сторона b","Сторона c"],"sas":["Сторона a","Сторона b","Кут γ між ними (°)"],"asa":["Сторона c","Кут α (°)","Кут β (°)"],"right":["Катет a","Катет b",null],"hyp":["Катет a","Гіпотенуза c",null]},"D":{"sss":[3,4,5],"sas":[5,7,60],"asa":[10,45,60],"right":[3,4,null],"hyp":[3,5,null]},"eq":"рівносторонній","iso":"рівнобедрений","sc":"різносторонній","ac":"гострокутний","to":"до","rt":"прямокутний","ob":"тупокутний"};
+var LOC='uk-UA';
+function fmt(n,d){d=d||0;return Number(n).toLocaleString(LOC,{minimumFractionDigits:d,maximumFractionDigits:d});}
+function val(id){var e=document.getElementById(id);return e?parseFloat(String(e.value).replace(',','.')):NaN;}
+function setT(id,t){var e=document.getElementById(id);if(e)e.textContent=t;}
+function show(id,on){var e=document.getElementById(id);if(e)e.style.display=on?'':'none';}
+function err(msg){var e=document.getElementById('cErr');e.textContent=msg||'';e.style.display=msg?'block':'none';if(msg)document.getElementById('cResult').style.display='none';return !msg;}
+function done(){document.getElementById('cResult').style.display='block';}
+function gv(id){return document.getElementById(id).value;}
+
+var TID=['tX','tY','tZ'],lastM=null;
+function nf(x){return Number(x).toLocaleString(LOC,{maximumFractionDigits:4});}
+function calc(){
+  var md=gv('tMode'),L=T.L[md];
+  if(md!==lastM){var D=T.D[md];TID.forEach(function(id,i){var on=!!L[i];show('grp'+id,on);if(on){document.querySelector('label[for="'+id+'"]').textContent=L[i];if(lastM!==null)document.getElementById(id).value=D[i];}});lastM=md;}
+  var x=val('tX'),y=val('tY'),z=val('tZ'),R=Math.PI/180,a,b,c;
+  function pos(){for(var i=0;i<arguments.length;i++)if(!(arguments[i]>0))return false;return true;}
+  if(md==='sss'){if(!pos(x,y,z))return err(T.err);a=x;b=y;c=z;}
+  else if(md==='sas'){if(!pos(x,y,z))return err(T.err);if(z>=180)return err(T.errAng);a=x;b=y;c=Math.sqrt(a*a+b*b-2*a*b*Math.cos(z*R));}
+  else if(md==='asa'){if(!pos(x,y,z))return err(T.err);if(y+z>=180)return err(T.errAng);c=x;var g=180-y-z;a=c*Math.sin(y*R)/Math.sin(g*R);b=c*Math.sin(z*R)/Math.sin(g*R);}
+  else if(md==='right'){if(!pos(x,y))return err(T.err);a=x;b=y;c=Math.sqrt(a*a+b*b);}
+  else{if(!pos(x,y))return err(T.err);if(y<=x)return err(T.errHyp);a=x;c=y;b=Math.sqrt(c*c-a*a);}
+  if(a+b<=c||a+c<=b||b+c<=a)return err(T.errTri);
+  err('');done();
+  function ang(p,q,r){return Math.acos(Math.max(-1,Math.min(1,(q*q+r*r-p*p)/(2*q*r))))/R;}
+  var A=ang(a,b,c),B=ang(b,a,c),C=180-A-B,s=(a+b+c)/2,S=(md==='right'||md==='hyp')?a*b/2:Math.sqrt(Math.max(0,s*(s-a)*(s-b)*(s-c)));
+  if(md==='right'||md==='hyp')C=90;
+  if(md==='asa'){A=y;B=z;C=180-y-z;}
+  function eq(u,v){return Math.abs(u-v)<=1e-9*Math.max(u,v);}
+  var bySide=eq(a,b)&&eq(b,c)?T.eq:(eq(a,b)||eq(b,c)||eq(a,c)?T.iso:T.sc),mx=Math.max(A,B,C);
+  var byAng=Math.abs(mx-90)<1e-7?T.rt:(mx>90?T.ob:T.ac);
+  setT('tArea',nf(S));
+  setT('tSides','a = '+nf(a)+'; b = '+nf(b)+'; c = '+nf(c));
+  setT('tAngles','α = '+nf(A)+'°; β = '+nf(B)+'°; γ = '+nf(C)+'°');
+  setT('tPer',nf(a+b+c));
+  setT('tH',T.to+' a: '+nf(2*S/a)+'; '+T.to+' b: '+nf(2*S/b)+'; '+T.to+' c: '+nf(2*S/c));
+  setT('tR',nf(a*b*c/(4*S)));setT('tr',nf(S/s));
+  setT('tType',bySide+', '+byAng);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Генератор случайных чисел онлайн — без повторов</title>
+  <meta name="description" content="Генератор случайных чисел онлайн: одно или несколько чисел в любом диапазоне, с повторами или без. Для розыгрышей, лотерей и жеребьёвки. Честный алгоритм.">
+  <link rel="canonical" href="https://calc-space.online/ru/other/random/">
+  <link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/other/random/">
+  <link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/other/random/">
+  <link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/other/random/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Генератор случайных чисел">
+  <meta property="og:description" content="Генератор случайных чисел онлайн: одно или несколько чисел в любом диапазоне, с повторами или без. Для розыгрышей, лотерей и жеребьёвки. Честный алгоритм.">
+  <meta property="og:url" content="https://calc-space.online/ru/other/random/">
+  <meta property="og:site_name" content="CalcSpace">
+  <meta property="og:locale" content="ru_UA">
+  <meta property="og:image" content="https://calc-space.online/assets/img/og/ru-other-random.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Генератор случайных чисел">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","dateModified":"2026-12-17","publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},"name":"Генератор случайных чисел","url":"https://calc-space.online/ru/other/random/","description":"Генератор случайных чисел онлайн: одно или несколько чисел в любом диапазоне, с повторами или без. Для розыгрышей, лотерей и жеребьёвки. Честный алгоритм.","applicationCategory":"UtilitiesApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript","inLanguage":"ru","isAccessibleForFree":true,"featureList":["Любой диапазон","До 1000 чисел за раз","Без повторов или с повторами","Криптографический генератор браузера"],"offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Насколько случайны эти числа?","acceptedAnswer":{"@type":"Answer","text":"Генератор использует crypto.getRandomValues — криптографически стойкий генератор вашего браузера, тот же, что применяется для создания паролей и ключей шифрования. Каждое число в диапазоне имеет одинаковый шанс выпасть, без перекосов."}},{"@type":"Question","name":"Как провести розыгрыш в соцсетях?","acceptedAnswer":{"@type":"Answer","text":"Пронумеруйте участников (например, комментарии по порядку), укажите диапазон от 1 до количества участников и количество победителей, режим «Без повторов». Для прозрачности запишите экран во время генерации."}},{"@type":"Question","name":"Что означает «без повторов»?","acceptedAnswer":{"@type":"Answer","text":"Каждое число появится не больше одного раза — как при вытаскивании шаров из лототрона. Если разрешить повторы, это похоже на бросание кубика: одно и то же число может выпасть несколько раз."}},{"@type":"Question","name":"Как сгенерировать комбинацию для лотереи?","acceptedAnswer":{"@type":"Answer","text":"Для лотереи «6 из 52» укажите диапазон от 1 до 52, количество — 6, без повторов и по возрастанию. Помните, что ни одна комбинация не имеет больше шансов, чем другая: вероятность выигрыша джекпота — 1 из 20 358 520."}},{"@type":"Question","name":"Можно ли получить отрицательные числа?","acceptedAnswer":{"@type":"Answer","text":"Да, границы могут быть отрицательными, например от −50 до 50. Если перепутать «от» и «до», калькулятор сам поменяет их местами."}}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://calc-space.online/ru/"},{"@type":"ListItem","position":2,"name":"Другие","item":"https://calc-space.online/ru/other/"},{"@type":"ListItem","position":3,"name":"Случайные числа"}]}
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1a6eb5">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header-inner">
+    <a href="/ru/" class="logo" aria-label="Главная CalcSpace">Calc<span>Space</span></a>
+    <nav class="nav" id="mainNav">
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/finance/"><span class="dot" style="background:#1a6eb5"></span>Финансы</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/finance/mortgage/">🏠 Ипотека</a>
+          <a href="/ru/finance/credit/">💳 Кредит</a>
+          <a href="/ru/finance/deposit/">🏦 Депозит</a>
+          <a href="/ru/finance/salary/">💵 Зарплата</a>
+          <a href="/ru/finance/vat/">🧾 НДС</a>
+          <a href="/ru/finance/fop/">🧑‍💼 Налоги ФЛП</a>
+          <a href="/ru/finance/customs/">🚗 Растаможка авто</a>
+          <a href="/ru/finance/" class="dropdown-all">Все финансовые →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/health/"><span class="dot" style="background:#c0392b"></span>Здоровье</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/health/bmi/">⚖️ ИМТ</a>
+          <a href="/ru/health/calories/">🥗 Калории</a>
+          <a href="/ru/health/weight/">📏 Идеальный вес</a>
+          <a href="/ru/health/body-fat/">💪 Процент жира</a>
+          <a href="/ru/health/pregnancy/">🤰 Беременность</a>
+          <a href="/ru/health/ovulation/">🌸 Овуляция</a>
+          <a href="/ru/health/" class="dropdown-all">Все медицинские →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/construction/"><span class="dot" style="background:#d35400"></span>Строительство</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/construction/tiles/">🏗️ Плитка</a>
+          <a href="/ru/construction/concrete/">🧱 Бетон</a>
+          <a href="/ru/construction/floor/">📐 Ламинат</a>
+          <a href="/ru/construction/wallpaper/">🖼️ Обои</a>
+          <a href="/ru/construction/plaster/">🪣 Штукатурка</a>
+          <a href="/ru/construction/drywall/">🧰 Гипсокартон</a>
+          <a href="/ru/construction/" class="dropdown-all">Все строительные →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/math/"><span class="dot" style="background:#6c3483"></span>Математика</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/math/percentage/">📊 Проценты</a>
+          <a href="/ru/math/fractions/">➗ Дроби</a>
+          <a href="/ru/math/proportion/">⚖️ Пропорции</a>
+          <a href="/ru/math/quadratic/">🧮 Квадратные уравнения</a>
+          <a href="/ru/math/power/">⚡ Степени и корни</a>
+          <a href="/ru/math/" class="dropdown-all">Все математические →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/converter/"><span class="dot" style="background:#0e7f6a"></span>Конвертеры</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/converter/currency/">💱 Валюта (курс НБУ)</a>
+          <a href="/ru/converter/length/">📏 Длина</a>
+          <a href="/ru/converter/weight/">⚖️ Вес</a>
+          <a href="/ru/converter/temperature/">🌡️ Температура</a>
+          <a href="/ru/converter/area/">📐 Площадь</a>
+          <a href="/ru/converter/number-system/">💻 Системы счисления</a>
+          <a href="/ru/converter/" class="dropdown-all">Все конвертеры →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/ru/other/" aria-current="true"><span class="dot" style="background:#7d6608"></span>Другие</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/ru/other/fuel/">⛽ Расход топлива</a>
+          <a href="/ru/other/electricity/">⚡ Электроэнергия</a>
+          <a href="/ru/other/date/">📅 Даты</a>
+          <a href="/ru/other/workdays/">🗓️ Рабочие дни</a>
+          <a href="/ru/other/time/">⏱️ Калькулятор времени</a>
+          <a href="/ru/other/discount/">🏷️ Скидка</a>
+          <a href="/ru/other/" class="dropdown-all">Все другие →</a>
+        </div></div>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switcher">
+        <button type="button" class="lang-current" aria-haspopup="true" aria-expanded="false" aria-label="Язык"><span class="lang-flag">🇷🇺</span>РУС<span class="arrow">▼</span></button>
+        <div class="lang-dropdown"><div class="lang-dropdown-inner">
+          <a class="lang-btn" href="/uk/other/random/" hreflang="uk" lang="uk"><span class="lang-flag">🇺🇦</span> Українська</a>
+          <a class="lang-btn active" href="/ru/other/random/" hreflang="ru" lang="ru"><span class="lang-flag">🇷🇺</span> Русский <span class="lang-check">✓</span></a>
+        </div></div>
+      </div>
+      <button type="button" class="burger" id="burger" aria-label="Меню" aria-controls="mainNav" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="breadcrumb-bar">
+  <nav class="breadcrumb">
+    <a href="/ru/">Главная</a><span class="sep">›</span>
+    <a href="/ru/other/">Другие</a><span class="sep">›</span>
+    <span>Случайные числа</span>
+  </nav>
+</div>
+<div style="background:linear-gradient(135deg,var(--other-light),#fff);border-bottom:2px solid var(--other-primary);padding:36px 24px 28px;">
+  <div style="max-width:1152px;margin:0 auto;">
+    <div style="font-size:44px;margin-bottom:10px;">🎲</div>
+    <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--other-primary);margin-bottom:8px;">Генератор случайных чисел</h1>
+    <p style="font-size:16px;color:var(--text-mid);max-width:620px;">Случайное число или список чисел в любом диапазоне — для розыгрышей, игр и жеребьёвки</p>
+  </div>
+</div>
+<main class="main">
+  <div class="calc-layout">
+    <div class="calc-card"><h2>Параметры</h2>
+      <div class="form-group"><label for="rMin">От</label><input type="number" id="rMin" value="1" step="1"></div>
+      <div class="form-group"><label for="rMax">До</label><input type="number" id="rMax" value="100" step="1"></div>
+      <div class="form-group"><label for="rCount">Сколько чисел</label><input type="number" id="rCount" value="1" min="1" max="1000" step="1"></div>
+      <div class="form-group"><label for="rUniq">Повторы</label><select id="rUniq"><option value="yes" selected>Без повторов</option><option value="no">Могут повторяться</option></select></div>
+      <div class="form-group"><label for="rSort">Порядок</label><select id="rSort"><option value="no" selected>Как выпали</option><option value="asc">По возрастанию</option></select></div>
+      <div id="cErr" style="display:none;color:#c0392b;font-size:14px;margin:4px 0 12px;"></div>
+      <button class="calc-btn" style="background:linear-gradient(135deg,var(--other-primary),var(--other-accent))" onclick="calc()">Сгенерировать</button>
+    </div>
+    <div class="result-card"><h2>Результат</h2>
+      <div class="result-main" id="cResult" style="display:none;background:var(--other-light);color:var(--other-primary)">
+        <div class="result-label">Выпало</div>
+        <div class="result-value" id="rNum">—</div>
+      </div>
+      <div class="result-row"><span>Диапазон</span><span id="rRange">—</span></div>
+      <div class="result-row"><span>Шанс, что конкретное число выпадет</span><span id="rProb">—</span></div>
+      <div id="rList" style="margin-top:16px;font-size:18px;font-weight:600;line-height:1.7;word-break:break-word;"></div>
+    </div>
+  </div>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Частые вопросы</h2>
+    <div class="faq-item">
+      <div class="faq-question">Насколько случайны эти числа?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Генератор использует crypto.getRandomValues — криптографически стойкий генератор вашего браузера, тот же, что применяется для создания паролей и ключей шифрования. Каждое число в диапазоне имеет одинаковый шанс выпасть, без перекосов.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Как провести розыгрыш в соцсетях?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Пронумеруйте участников (например, комментарии по порядку), укажите диапазон от 1 до количества участников и количество победителей, режим «Без повторов». Для прозрачности запишите экран во время генерации.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Что означает «без повторов»?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Каждое число появится не больше одного раза — как при вытаскивании шаров из лототрона. Если разрешить повторы, это похоже на бросание кубика: одно и то же число может выпасть несколько раз.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Как сгенерировать комбинацию для лотереи?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Для лотереи «6 из 52» укажите диапазон от 1 до 52, количество — 6, без повторов и по возрастанию. Помните, что ни одна комбинация не имеет больше шансов, чем другая: вероятность выигрыша джекпота — 1 из 20 358 520.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Можно ли получить отрицательные числа?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Да, границы могут быть отрицательными, например от −50 до 50. Если перепутать «от» и «до», калькулятор сам поменяет их местами.</div>
+    </div>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Для чего используют генератор</h2>
+    <p>Определить победителя конкурса, распределить участников по командам, выбрать очерёдность выступлений, провести жеребьёвку в спорте, придумать PIN-код или сгенерировать тестовые данные. Для кубика укажите диапазон 1–6, для монетки — 1–2.</p>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Вероятности</h2>
+    <p>Шанс, что конкретное число выпадет в одной попытке, равен 1 / количество чисел в диапазоне. Если вы генерируете несколько чисел без повторов, шанс растёт пропорционально: в розыгрыше 3 призов среди 100 участников у каждого 3% шанса на выигрыш.</p>
+  </section>
+  <h2 class="section-title">Похожие калькуляторы</h2>
+  <div class="related-grid" style="margin-bottom:48px;">
+    <a href="/ru/other/date/" class="related-card">
+      <div class="related-icon">📅</div>
+      <div class="related-name">Разница дат</div>
+    </a>
+    <a href="/ru/math/average/" class="related-card">
+      <div class="related-icon">📊</div>
+      <div class="related-name">Среднее значение</div>
+    </a>
+    <a href="/ru/math/percentage/" class="related-card">
+      <div class="related-icon">%</div>
+      <div class="related-name">Проценты</div>
+    </a>
+    <a href="/ru/math/prime/" class="related-card">
+      <div class="related-icon">🔍</div>
+      <div class="related-name">Простые числа</div>
+    </a>
+  </div>
+  <section class="seo-block page-meta">
+    <p class="page-updated">Обновлено: <time datetime="2026-12-17">17 декабря 2026</time> · Команда CalcSpace</p>
+  </section>
+</main>
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="logo">Calc<span>Space</span></div>
+        <p>Бесплатные онлайн калькуляторы для повседневных задач: финансы, здоровье, ремонт, учёба.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Популярные</h4>
+        <a href="/ru/converter/currency/">Валюта (курс НБУ)</a>
+        <a href="/ru/finance/mortgage/">Ипотека</a>
+        <a href="/ru/finance/salary/">Зарплата</a>
+        <a href="/ru/finance/fop/">Налоги ФЛП</a>
+        <a href="/ru/health/bmi/">ИМТ</a>
+        <a href="/ru/math/percentage/">Проценты</a>
+        <a href="/ru/construction/tiles/">Плитка</a>
+      </div>
+      <div class="footer-col">
+        <h4>Категории</h4>
+        <a href="/ru/finance/">Финансы</a>
+        <a href="/ru/health/">Здоровье</a>
+        <a href="/ru/construction/">Строительство</a>
+        <a href="/ru/math/">Математика</a>
+        <a href="/ru/converter/">Конвертеры</a>
+        <a href="/ru/other/">Другие</a>
+      </div>
+      <div class="footer-col">
+        <h4>Информация</h4>
+        <a href="/ru/about/">О нас</a>
+        <a href="/ru/contact/">Контакты</a>
+        <a href="/ru/privacy/">Конфиденциальность</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CalcSpace. Все права защищены.</span>
+      <div class="footer-langs"><a href="/uk/" hreflang="uk">🇺🇦 Українська</a><a href="/ru/" hreflang="ru">🇷🇺 Русский</a></div>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/main.js"></script>
+<script>
+var T={"err":"Укажите границы диапазона и количество.","errMax":"Не более 1000 чисел за раз.","errUniq":"В диапазоне меньше чисел, чем нужно без повторов.","errBig":"Границы — до 1 000 000 000 000 000 по модулю.","tot":"всего","many":"чисел — см. ниже"};
+var LOC='ru-RU';
+function fmt(n,d){d=d||0;return Number(n).toLocaleString(LOC,{minimumFractionDigits:d,maximumFractionDigits:d});}
+function val(id){var e=document.getElementById(id);return e?parseFloat(String(e.value).replace(',','.')):NaN;}
+function setT(id,t){var e=document.getElementById(id);if(e)e.textContent=t;}
+function show(id,on){var e=document.getElementById(id);if(e)e.style.display=on?'':'none';}
+function err(msg){var e=document.getElementById('cErr');e.textContent=msg||'';e.style.display=msg?'block':'none';if(msg)document.getElementById('cResult').style.display='none';return !msg;}
+function done(){document.getElementById('cResult').style.display='block';}
+function gv(id){return document.getElementById(id).value;}
+
+function rnd(n){
+  var c=window.crypto||(typeof crypto!=='undefined'?crypto:null);
+  if(c&&c.getRandomValues&&n<=4294967296){var lim=Math.floor(4294967296/n)*n,a=new Uint32Array(1);do{c.getRandomValues(a);}while(a[0]>=lim);return a[0]%n;}
+  return Math.floor(Math.random()*n);}
+function calc(){
+  var lo=Math.ceil(val('rMin')),hi=Math.floor(val('rMax')),c=Math.round(val('rCount')),u=gv('rUniq')==='yes',i;
+  if(!isFinite(lo)||!isFinite(hi)||!(c>=1))return err(T.err);
+  if(lo>hi){i=lo;lo=hi;hi=i;}
+  if(Math.abs(lo)>1e15||Math.abs(hi)>1e15)return err(T.errBig);
+  var n=hi-lo+1;
+  if(c>1000)return err(T.errMax);
+  if(u&&c>n)return err(T.errUniq);
+  err('');done();
+  var out=[];
+  if(u&&n<=100000&&c>n/3){var arr=[];for(i=0;i<n;i++)arr.push(lo+i);for(i=0;i<c;i++){var j=i+rnd(n-i),t=arr[i];arr[i]=arr[j];arr[j]=t;}out=arr.slice(0,c);}
+  else if(u){var seen={};while(out.length<c){var x=lo+rnd(n);if(!seen[x]){seen[x]=1;out.push(x);}}}
+  else for(i=0;i<c;i++)out.push(lo+rnd(n));
+  if(gv('rSort')==='asc')out.sort(function(a,b){return a-b;});
+  setT('rNum',c<=5?out.join(', '):c+' '+T.many);
+  document.getElementById('rList').textContent=c>5?out.join(', '):'';
+  setT('rRange',lo+' … '+hi+' ('+T.tot+' '+n.toLocaleString(LOC)+')');
+  var p=u?c/n:1-Math.pow(1-1/n,c);
+  setT('rProb',Number((p*100).toPrecision(4)).toLocaleString(LOC,{maximumFractionDigits:6})+'%');
+}
+</script>
+</body>
+</html>

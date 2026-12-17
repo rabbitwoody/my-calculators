@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>НСД і НСК онлайн — калькулятор з розв'язком</title>
+  <meta name="description" content="Знайдіть найбільший спільний дільник (НСД) і найменше спільне кратне (НСК) кількох чисел онлайн з розкладом на прості множники та алгоритмом Евкліда.">
+  <link rel="canonical" href="https://calc-space.online/uk/math/gcd-lcm/">
+  <link rel="alternate" hreflang="uk" href="https://calc-space.online/uk/math/gcd-lcm/">
+  <link rel="alternate" hreflang="ru" href="https://calc-space.online/ru/math/gcd-lcm/">
+  <link rel="alternate" hreflang="x-default" href="https://calc-space.online/uk/math/gcd-lcm/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Калькулятор НСД і НСК">
+  <meta property="og:description" content="Знайдіть найбільший спільний дільник (НСД) і найменше спільне кратне (НСК) кількох чисел онлайн з розкладом на прості множники та алгоритмом Евкліда.">
+  <meta property="og:url" content="https://calc-space.online/uk/math/gcd-lcm/">
+  <meta property="og:site_name" content="CalcSpace">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://calc-space.online/assets/img/og/uk-math-gcd-lcm.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Калькулятор НСД і НСК">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","dateModified":"2026-12-17","publisher":{"@type":"Organization","name":"CalcSpace","url":"https://calc-space.online/"},"name":"Калькулятор НСД і НСК","url":"https://calc-space.online/uk/math/gcd-lcm/","description":"Знайдіть найбільший спільний дільник (НСД) і найменше спільне кратне (НСК) кількох чисел онлайн з розкладом на прості множники та алгоритмом Евкліда.","applicationCategory":"EducationalApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript","inLanguage":"uk","isAccessibleForFree":true,"featureList":["НСД і НСК до 20 чисел","Розклад на прості множники","Алгоритм Евкліда покроково","Великі числа до 30 цифр"],"offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Що таке НСД?","acceptedAnswer":{"@type":"Answer","text":"Найбільший спільний дільник — найбільше натуральне число, на яке діляться без остачі всі задані числа. Наприклад, НСД(12, 18, 30) = 6. НСД використовують для скорочення дробів: 18/30 = 3/5 після ділення на 6."}},{"@type":"Question","name":"Що таке НСК?","acceptedAnswer":{"@type":"Answer","text":"Найменше спільне кратне — найменше натуральне число, яке ділиться на кожне із заданих чисел. НСК(12, 18, 30) = 180. НСК потрібне, щоб звести дроби до спільного знаменника."}},{"@type":"Question","name":"Як знайти НСД за допомогою розкладу на множники?","acceptedAnswer":{"@type":"Answer","text":"Розкладіть числа на прості множники і перемножте спільні множники з найменшими степенями. 12 = 2² × 3, 18 = 2 × 3², 30 = 2 × 3 × 5. Спільні — 2 і 3 у першому степені, тож НСД = 6. Для НСК беруть усі множники з найбільшими степенями: 2² × 3² × 5 = 180."}},{"@type":"Question","name":"Що таке алгоритм Евкліда?","acceptedAnswer":{"@type":"Answer","text":"Це швидкий спосіб знайти НСД двох чисел: більше число ділять на менше з остачею, потім дільник — на остачу, і так доти, доки остача не стане нулем. Остання ненульова остача і є НСД. Метод працює навіть для дуже великих чисел."}},{"@type":"Question","name":"Як пов'язані НСД і НСК?","acceptedAnswer":{"@type":"Answer","text":"Для двох чисел НСД(a, b) × НСК(a, b) = a × b. Наприклад, НСД(12, 18) = 6, НСК(12, 18) = 36, і 6 × 36 = 216 = 12 × 18. Якщо НСД дорівнює 1, числа називають взаємно простими, а їхнє НСК дорівнює добутку."}}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Головна","item":"https://calc-space.online/uk/"},{"@type":"ListItem","position":2,"name":"Математика","item":"https://calc-space.online/uk/math/"},{"@type":"ListItem","position":3,"name":"НСД і НСК"}]}
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1a6eb5">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header-inner">
+    <a href="/uk/" class="logo" aria-label="Головна CalcSpace">Calc<span>Space</span></a>
+    <nav class="nav" id="mainNav">
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/finance/"><span class="dot" style="background:#1a6eb5"></span>Фінанси</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/finance/mortgage/">🏠 Іпотека</a>
+          <a href="/uk/finance/credit/">💳 Кредит</a>
+          <a href="/uk/finance/deposit/">🏦 Депозит</a>
+          <a href="/uk/finance/salary/">💵 Зарплата</a>
+          <a href="/uk/finance/vat/">🧾 ПДВ</a>
+          <a href="/uk/finance/fop/">🧑‍💼 Податки ФОП</a>
+          <a href="/uk/finance/customs/">🚗 Розмитнення авто</a>
+          <a href="/uk/finance/" class="dropdown-all">Усі фінансові →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/health/"><span class="dot" style="background:#c0392b"></span>Здоров'я</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/health/bmi/">⚖️ ІМТ</a>
+          <a href="/uk/health/calories/">🥗 Калорії</a>
+          <a href="/uk/health/weight/">📏 Ідеальна вага</a>
+          <a href="/uk/health/body-fat/">💪 Відсоток жиру</a>
+          <a href="/uk/health/pregnancy/">🤰 Вагітність</a>
+          <a href="/uk/health/ovulation/">🌸 Овуляція</a>
+          <a href="/uk/health/" class="dropdown-all">Усі медичні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/construction/"><span class="dot" style="background:#d35400"></span>Будівництво</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/construction/tiles/">🏗️ Плитка</a>
+          <a href="/uk/construction/concrete/">🧱 Бетон</a>
+          <a href="/uk/construction/floor/">📐 Ламінат</a>
+          <a href="/uk/construction/wallpaper/">🖼️ Шпалери</a>
+          <a href="/uk/construction/plaster/">🪣 Штукатурка</a>
+          <a href="/uk/construction/drywall/">🧰 Гіпсокартон</a>
+          <a href="/uk/construction/" class="dropdown-all">Усі будівельні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/math/" aria-current="true"><span class="dot" style="background:#6c3483"></span>Математика</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/math/percentage/">📊 Відсотки</a>
+          <a href="/uk/math/fractions/">➗ Дроби</a>
+          <a href="/uk/math/proportion/">⚖️ Пропорції</a>
+          <a href="/uk/math/quadratic/">🧮 Квадратні рівняння</a>
+          <a href="/uk/math/power/">⚡ Степені та корені</a>
+          <a href="/uk/math/" class="dropdown-all">Усі математичні →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/converter/"><span class="dot" style="background:#0e7f6a"></span>Конвертери</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/converter/currency/">💱 Валюта (курс НБУ)</a>
+          <a href="/uk/converter/length/">📏 Довжина</a>
+          <a href="/uk/converter/weight/">⚖️ Вага</a>
+          <a href="/uk/converter/temperature/">🌡️ Температура</a>
+          <a href="/uk/converter/area/">📐 Площа</a>
+          <a href="/uk/converter/number-system/">💻 Системи числення</a>
+          <a href="/uk/converter/" class="dropdown-all">Усі конвертери →</a>
+        </div></div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/uk/other/"><span class="dot" style="background:#7d6608"></span>Інші</a>
+        <div class="dropdown"><div class="dropdown-inner">
+          <a href="/uk/other/fuel/">⛽ Витрата палива</a>
+          <a href="/uk/other/electricity/">⚡ Електроенергія</a>
+          <a href="/uk/other/date/">📅 Дати</a>
+          <a href="/uk/other/workdays/">🗓️ Робочі дні</a>
+          <a href="/uk/other/time/">⏱️ Калькулятор часу</a>
+          <a href="/uk/other/discount/">🏷️ Знижка</a>
+          <a href="/uk/other/" class="dropdown-all">Усі інші →</a>
+        </div></div>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switcher">
+        <button type="button" class="lang-current" aria-haspopup="true" aria-expanded="false" aria-label="Мова"><span class="lang-flag">🇺🇦</span>УКР<span class="arrow">▼</span></button>
+        <div class="lang-dropdown"><div class="lang-dropdown-inner">
+          <a class="lang-btn active" href="/uk/math/gcd-lcm/" hreflang="uk" lang="uk"><span class="lang-flag">🇺🇦</span> Українська <span class="lang-check">✓</span></a>
+          <a class="lang-btn" href="/ru/math/gcd-lcm/" hreflang="ru" lang="ru"><span class="lang-flag">🇷🇺</span> Русский</a>
+        </div></div>
+      </div>
+      <button type="button" class="burger" id="burger" aria-label="Меню" aria-controls="mainNav" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="breadcrumb-bar">
+  <nav class="breadcrumb">
+    <a href="/uk/">Головна</a><span class="sep">›</span>
+    <a href="/uk/math/">Математика</a><span class="sep">›</span>
+    <span>НСД і НСК</span>
+  </nav>
+</div>
+<div style="background:linear-gradient(135deg,var(--math-light),#fff);border-bottom:2px solid var(--math-primary);padding:36px 24px 28px;">
+  <div style="max-width:1152px;margin:0 auto;">
+    <div style="font-size:44px;margin-bottom:10px;">🔢</div>
+    <h1 style="font-size:clamp(24px,4vw,38px);font-weight:800;color:var(--math-primary);margin-bottom:8px;">Калькулятор НСД і НСК</h1>
+    <p style="font-size:16px;color:var(--text-mid);max-width:620px;">Найбільший спільний дільник і найменше спільне кратне для 2–20 чисел з покроковим розв'язком</p>
+  </div>
+</div>
+<main class="main">
+  <div class="calc-layout">
+    <div class="calc-card"><h2>Параметри</h2>
+      <div class="form-group"><label for="gNums">Числа через кому або пробіл</label><input type="text" id="gNums" value="12, 18, 30" inputmode="numeric" autocomplete="off"></div>
+      <div id="cErr" style="display:none;color:#c0392b;font-size:14px;margin:4px 0 12px;"></div>
+      <button class="calc-btn" style="background:linear-gradient(135deg,var(--math-primary),var(--math-accent))" onclick="calc()">Знайти НСД і НСК</button>
+    </div>
+    <div class="result-card"><h2>Результат</h2>
+      <div class="result-main" id="cResult" style="display:none;background:var(--math-light);color:var(--math-primary)">
+        <div class="result-label">Найбільший спільний дільник (НСД)</div>
+        <div class="result-value" id="gG">—</div>
+      </div>
+      <div class="result-row"><span>Найменше спільне кратне (НСК)</span><span id="gL">—</span></div>
+      <div class="result-row"><span>Взаємно прості</span><span id="gCo">—</span></div>
+      <div id="gFact" style="margin-top:16px;font-size:14px;line-height:1.7;"></div>
+    </div>
+  </div>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Часті запитання</h2>
+    <div class="faq-item">
+      <div class="faq-question">Що таке НСД?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Найбільший спільний дільник — найбільше натуральне число, на яке діляться без остачі всі задані числа. Наприклад, НСД(12, 18, 30) = 6. НСД використовують для скорочення дробів: 18/30 = 3/5 після ділення на 6.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Що таке НСК?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Найменше спільне кратне — найменше натуральне число, яке ділиться на кожне із заданих чисел. НСК(12, 18, 30) = 180. НСК потрібне, щоб звести дроби до спільного знаменника.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Як знайти НСД за допомогою розкладу на множники?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Розкладіть числа на прості множники і перемножте спільні множники з найменшими степенями. 12 = 2² × 3, 18 = 2 × 3², 30 = 2 × 3 × 5. Спільні — 2 і 3 у першому степені, тож НСД = 6. Для НСК беруть усі множники з найбільшими степенями: 2² × 3² × 5 = 180.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Що таке алгоритм Евкліда?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Це швидкий спосіб знайти НСД двох чисел: більше число ділять на менше з остачею, потім дільник — на остачу, і так доти, доки остача не стане нулем. Остання ненульова остача і є НСД. Метод працює навіть для дуже великих чисел.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Як пов'язані НСД і НСК?<span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">Для двох чисел НСД(a, b) × НСК(a, b) = a × b. Наприклад, НСД(12, 18) = 6, НСК(12, 18) = 36, і 6 × 36 = 216 = 12 × 18. Якщо НСД дорівнює 1, числа називають взаємно простими, а їхнє НСК дорівнює добутку.</div>
+    </div>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Приклад розв'язку</h2>
+    <p>Знайдемо НСД і НСК чисел 24 і 36. Розклад: 24 = 2³ × 3, 36 = 2² × 3². НСД = 2² × 3 = 12, НСК = 2³ × 3² = 72. Алгоритм Евкліда: 36 = 1 × 24 + 12, 24 = 2 × 12 + 0 — остання ненульова остача 12.</p>
+  </section>
+  <section class="seo-block" style="margin-bottom:40px;">
+    <h2>Де застосовують НСД і НСК</h2>
+    <p>У математиці — для скорочення дробів і зведення до спільного знаменника. У житті — для задач на кшталт «через скільки днів два автобуси знову одночасно виїдуть з депо» (НСК інтервалів) або «на скільки однакових наборів можна розділити 24 яблука і 36 груш» (НСД).</p>
+  </section>
+  <h2 class="section-title">Схожі калькулятори</h2>
+  <div class="related-grid" style="margin-bottom:48px;">
+    <a href="/uk/math/prime/" class="related-card">
+      <div class="related-icon">🔍</div>
+      <div class="related-name">Прості числа</div>
+    </a>
+    <a href="/uk/math/fractions/" class="related-card">
+      <div class="related-icon">➗</div>
+      <div class="related-name">Дроби</div>
+    </a>
+    <a href="/uk/math/average/" class="related-card">
+      <div class="related-icon">📊</div>
+      <div class="related-name">Середнє значення</div>
+    </a>
+    <a href="/uk/converter/number-system/" class="related-card">
+      <div class="related-icon">💻</div>
+      <div class="related-name">Системи числення</div>
+    </a>
+  </div>
+  <section class="seo-block page-meta">
+    <p class="page-updated">Оновлено: <time datetime="2026-12-17">17 грудня 2026</time> · Команда CalcSpace</p>
+  </section>
+</main>
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="logo">Calc<span>Space</span></div>
+        <p>Безкоштовні онлайн калькулятори для щоденних задач: фінанси, здоров'я, ремонт, навчання.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Популярні</h4>
+        <a href="/uk/converter/currency/">Валюта (курс НБУ)</a>
+        <a href="/uk/finance/mortgage/">Іпотека</a>
+        <a href="/uk/finance/salary/">Зарплата</a>
+        <a href="/uk/finance/fop/">Податки ФОП</a>
+        <a href="/uk/health/bmi/">ІМТ</a>
+        <a href="/uk/math/percentage/">Відсотки</a>
+        <a href="/uk/construction/tiles/">Плитка</a>
+      </div>
+      <div class="footer-col">
+        <h4>Категорії</h4>
+        <a href="/uk/finance/">Фінанси</a>
+        <a href="/uk/health/">Здоров'я</a>
+        <a href="/uk/construction/">Будівництво</a>
+        <a href="/uk/math/">Математика</a>
+        <a href="/uk/converter/">Конвертери</a>
+        <a href="/uk/other/">Інші</a>
+      </div>
+      <div class="footer-col">
+        <h4>Інформація</h4>
+        <a href="/uk/about/">Про нас</a>
+        <a href="/uk/contact/">Контакти</a>
+        <a href="/uk/privacy/">Конфіденційність</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CalcSpace. Усі права захищені.</span>
+      <div class="footer-langs"><a href="/uk/" hreflang="uk">🇺🇦 Українська</a><a href="/ru/" hreflang="ru">🇷🇺 Русский</a></div>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/main.js"></script>
+<script>
+var T={"err":"Введіть щонайменше два натуральні числа.","errMany":"Не більше 20 чисел.","errZero":"Числа мають бути більшими за нуль.","errLong":"Числа до 30 цифр.","yes":"так","no":"ні","fact":"Розклад на прості множники:","prime":"просте число","big":"занадто велике для розкладу","eu":"Алгоритм Евкліда для перших двох чисел:"};
+var LOC='uk-UA';
+function fmt(n,d){d=d||0;return Number(n).toLocaleString(LOC,{minimumFractionDigits:d,maximumFractionDigits:d});}
+function val(id){var e=document.getElementById(id);return e?parseFloat(String(e.value).replace(',','.')):NaN;}
+function setT(id,t){var e=document.getElementById(id);if(e)e.textContent=t;}
+function show(id,on){var e=document.getElementById(id);if(e)e.style.display=on?'':'none';}
+function err(msg){var e=document.getElementById('cErr');e.textContent=msg||'';e.style.display=msg?'block':'none';if(msg)document.getElementById('cResult').style.display='none';return !msg;}
+function done(){document.getElementById('cResult').style.display='block';}
+function gv(id){return document.getElementById(id).value;}
+
+function bg(s){return BigInt(s);}
+function gcd(a,b){while(b>bg(0)){var t=a%b;a=b;b=t;}return a;}
+function nfb(x){return x.toLocaleString(LOC);}
+function factor(n){var f=[],p=2;while(p*p<=n){var k=0;while(n%p===0){n/=p;k++;}if(k)f.push([p,k]);p+=p===2?1:2;}if(n>1)f.push([n,1]);return f;}
+function calc(){
+  var m=gv('gNums').match(/\d+/g);
+  if(!m||m.length<2)return err(T.err);
+  if(m.length>20)return err(T.errMany);
+  if(m.some(function(x){return x.replace(/^0+/,'').length>30;}))return err(T.errLong);
+  var ns=m.map(bg);
+  if(ns.some(function(x){return x===bg(0);}))return err(T.errZero);
+  err('');done();
+  var g=ns[0],l=ns[0];
+  for(var i=1;i<ns.length;i++){g=gcd(g,ns[i]);l=l/gcd(l,ns[i])*ns[i];}
+  setT('gG',nfb(g));setT('gL',nfb(l));setT('gCo',g===bg(1)?T.yes:T.no);
+  var h='<strong>'+T.fact+'</strong><br>';
+  ns.forEach(function(x){
+    if(x>bg(1e12)){h+=nfb(x)+' — '+T.big+'<br>';return;}
+    var n=Number(x),f=factor(n);
+    h+=nfb(x)+' = '+(n===1?'1':f.map(function(q){return q[0]+(q[1]>1?'<sup>'+q[1]+'</sup>':'');}).join(' × '))+(f.length===1&&f[0][1]===1?' ('+T.prime+')':'')+'<br>';});
+  var a=ns[0]>ns[1]?ns[0]:ns[1],b=ns[0]>ns[1]?ns[1]:ns[0],st=0;
+  h+='<strong style="display:block;margin-top:10px;">'+T.eu+'</strong>';
+  while(b>bg(0)&&st<30){var q=a/b,r=a%b;h+=nfb(a)+' = '+nfb(q)+' × '+nfb(b)+' + '+nfb(r)+'<br>';a=b;b=r;st++;}
+  document.getElementById('gFact').innerHTML=h;
+}
+</script>
+</body>
+</html>
